@@ -4,9 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>芊潯の手帳 · 花樣年華的巴黎冬天（Version 2.1）</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%239B2335'/%3E%3Crect x='5' y='5' width='54' height='54' rx='7' fill='none' stroke='%23F7F1E6' stroke-width='2.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='30' font-family='serif' fill='%23F7F1E6'%3E%E8%8A%8A%3C/text%3E%3C/svg%3E" />
   <meta name="robots" content="noindex, nofollow" />
   <meta property="og:title" content="芊潯の手帳 · 花樣年華的巴黎冬天 (2026.12.25–12.28)" />
-    <meta property="og:url" content="https://chadchap.github.io/paris-techo-7x4m9q/" />
+  <meta property="og:url" content="https://chadchap.github.io/paris-techo-7x4m9q/" />
   <meta property="og:image" content="https://chadchap.github.io/paris-techo-7x4m9q/og-cover.jpg" />
   <meta property="og:type" content="website" />
   <meta property="og:description" content="巴黎冬日四日慢遊預演手帳：蒙馬特日落、羅浮宮、凡爾賽、聖禮拜堂、廚具與左岸爵士。" />
@@ -174,10 +175,13 @@ Check your Browserslist config to be sure that your targets are set up correctly
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
-    .tategaki {
-      writing-mode: vertical-rl;
-      text-orientation: upright;
-      letter-spacing: 0.24em;
+    @media (min-width: 768px) {
+      .spine-tategaki {
+        writing-mode: vertical-rl;
+        text-orientation: upright;
+        letter-spacing: 0.24em;
+        white-space: nowrap;
+      }
     }
 
     .preview-stamp {
@@ -634,7 +638,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
           { time: "21:00", icon: "hotel", title: "返酒店", isHotelReturn: true, feel: "聽日要早起去凡爾賽，今晚唔捱夜。", detail: "M1 Bastille 起程（酒店待補）" }
         ],
         photos: [
-          { src: PHOTOS.D26_ANGELINA, kind: "polaroid", tape: "stripe", caption: "08:45 · Angelina 熱朱古力與蒙布朗（高還原真人樣貌版）", alt: "芊潯戴金絲復古眼鏡喺 Angelina 品嚐熱朱古力" },
+          { src: PHOTOS.D26_ANGELINA, kind: "polaroid", tape: "stripe", caption: "08:45 · Angelina 熱朱古力與蒙布朗", alt: "芊潯戴金絲復古眼鏡喺 Angelina 品嚐熱朱古力" },
           { src: PHOTOS.D26_LOUVRE, kind: "plain", tape: "sage", caption: "09:30 · 羅浮宮玻璃金字塔冬日晨光", alt: "芊潯喺羅浮宮玻璃金字塔前自然漫步回眸" },
           { src: PHOTOS.D26_BAZAR, kind: "film", tape: "dots", caption: "17:45 · Bazar d'Électricité 藍調時刻櫥窗", alt: "芊潯喺 Bastille 燈飾店暖黃燈泡櫥窗前" }
         ],
@@ -1006,7 +1010,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
 
           <div class="flex flex-col md:flex-row">
             <aside class="md:w-20 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2.5 md:py-8 border-b md:border-b-0 md:border-r" style="border-color: var(--line); background: color-mix(in srgb, var(--card) 45%, var(--paper));">
-              <div class="md:tategaki text-base md:text-2xl font-bold tracking-widest" style="color: var(--hanko);">二〇二六・巴黎冬日</div>
+              <div class="spine-tategaki text-base md:text-2xl font-bold tracking-widest" style="color: var(--hanko);">二〇二六・巴黎冬日</div>
               <div class="font-ui text-[11px] md:mt-6 tracking-widest uppercase" style="color: var(--ink2);">Vol. 2.1</div>
             </aside>
 
@@ -1063,7 +1067,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
                     src: PHOTOS.COVER,
                     kind: "polaroid",
                     tape: "stripe",
-                    caption: "12/25 16:57 · 聖心堂日落（高還原真人樣貌版）",
+                    caption: "12/25 16:57 · 聖心堂日落",
                     alt: "聖心堂日落，芊潯喺石級上望向巴黎夜景"
                   }, "cover", 0)}
 
@@ -1205,7 +1209,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
           <div class="seigaiha-bar"></div>
           <div class="flex flex-col md:flex-row">
             <aside class="md:w-16 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2 md:py-7 border-b md:border-b-0 md:border-r" style="border-color: var(--line); background: color-mix(in srgb, var(--card) 45%, var(--paper));">
-              <div class="md:tategaki text-sm md:text-xl font-bold tracking-widest" style="color: var(--hanko);">${day.spine}</div>
+              <div class="spine-tategaki text-sm md:text-xl font-bold tracking-widest" style="color: var(--hanko);">${day.spine}</div>
               <div class="font-ui text-xs md:mt-5 font-semibold" style="color: var(--ink2);">${day.id}</div>
             </aside>
 
@@ -1372,7 +1376,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
           <div class="seigaiha-bar"></div>
           <div class="flex flex-col md:flex-row">
             <aside class="md:w-16 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2 md:py-7 border-b md:border-b-0 md:border-r" style="border-color: var(--line); background: color-mix(in srgb, var(--card) 45%, var(--paper));">
-              <div class="md:tategaki text-sm md:text-xl font-bold tracking-widest" style="color: var(--hanko);">足跡の記録</div>
+              <div class="spine-tategaki text-sm md:text-xl font-bold tracking-widest" style="color: var(--hanko);">足跡の記録</div>
               <div class="font-ui text-xs md:mt-5 font-semibold" style="color: var(--ink2);">28 站</div>
             </aside>
 
@@ -1418,7 +1422,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
     function getAlbumPhotos(key) {
       if (key === "cover") {
         return [
-          { src: PHOTOS.COVER, caption: "12/25 16:57 · 聖心堂日落（高還原真人樣貌版）", alt: "聖心堂日落" },
+          { src: PHOTOS.COVER, caption: "12/25 16:57 · 聖心堂日落", alt: "聖心堂日落" },
           ...DAYS.flatMap(d => d.photos)
         ];
       }
