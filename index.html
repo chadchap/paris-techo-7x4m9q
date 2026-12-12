@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>芊潯の手帳 · 每日手寫旅遊日誌（南極 × 巴黎 2026.12）</title>
+  <title>芊潯の手帳 · 精裝每日手寫日誌（南極 × 巴黎 2026.12）</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%239B2335'/%3E%3Crect x='5' y='5' width='54' height='54' rx='7' fill='none' stroke='%23F7F1E6' stroke-width='2.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='30' font-family='serif' fill='%23F7F1E6'%3E%E8%8A%8A%3C/text%3E%3C/svg%3E" />
   <meta name="robots" content="noindex, nofollow" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="芊潯の手帳 · 每日手寫旅遊日誌（南極 × 巴黎）" />
-  <meta property="og:description" content="2026.12.12–12.28 每日一頁手寫手帳：Silversea Silver Wind 南極 10 晚遠征 × 花樣年華巴黎聖誕（支援繁／簡切換）。" />
+  <meta property="og:title" content="芊潯の手帳 · 精裝每日手寫日誌（南極 × 巴黎 2026.12）" />
+  <meta property="og:description" content="2026.12.12–12.28 每日一頁精裝手寫手帳：Silversea Silver Wind 南極 10 晚遠征 × 花樣年華巴黎聖誕，全行程附一鍵 Google Maps 座標導航與繁／簡切換。" />
   <meta property="og:url" content="https://chadchap.github.io/paris-techo-7x4m9q/" />
   <meta property="og:image" content="https://chadchap.github.io/paris-techo-7x4m9q/og-cover.jpg" />
   <meta property="og:image:secure_url" content="https://chadchap.github.io/paris-techo-7x4m9q/og-cover.jpg" />
@@ -16,8 +16,8 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="芊潯の手帳 · 南極遠征 × 巴黎冬日手寫日誌" />
-  <meta name="twitter:description" content="2026.12.12–12.28 每日一頁手寫手帳，含南極冰山企鵝自拍與巴黎聖心堂日落。" />
+  <meta name="twitter:title" content="芊潯の手帳 · 南極遠征 × 巴黎冬日精裝手寫日誌" />
+  <meta name="twitter:description" content="2026.12.12–12.28 每日手寫手帳，含南極冰山企鵝自拍、巴黎聖心堂日落與全站點 Google Maps 導航。" />
   <meta name="twitter:image" content="https://chadchap.github.io/paris-techo-7x4m9q/og-cover.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -107,29 +107,31 @@ Check your Browserslist config to be sure that your targets are set up correctly
 /*! https://mths.be/cssesc v3.0.0 by @mathias */</script>
   <style>
     .techo-shell {
-      --bg: #EFE6D8;
-      --paper: #F8F3EA;
-      --card: #E9DFCC;
+      --bg: #EDE3D4;
+      --paper: #FAF5EC;
+      --paper-edge: #E3D6C1;
+      --card: #EAE0CE;
       --line: #CEBFA4;
-      --rule: rgba(62, 107, 79, 0.14);
-      --margin-red: rgba(155, 35, 53, 0.24);
-      --ink: #1F3B2B;
-      --ink2: #3F6950;
+      --rule: rgba(58, 102, 76, 0.14);
+      --margin-red: rgba(155, 35, 53, 0.25);
+      --ink: #1D3829;
+      --ink2: #3E6850;
       --wine: #7A1F2B;
       --hanko: #9B2335;
-      --polar: #244B5E;
-      --polar-soft: #E1ECF1;
-      --film-bg: #1B1917;
-      --film-ink: #F2E7D8;
-      --film-tag: #E9B9BF;
-      --warn-bg: #F5E8E2;
+      --polar: #224B60;
+      --polar-soft: #E0ECF2;
+      --map-bg: #E5EFE8;
+      --map-fg: #1F5137;
+      --map-border: #A8C7B4;
+      --film-bg: #1A1816;
+      --film-ink: #F4EAE0;
+      --film-tag: #EABAC1;
+      --warn-bg: #F6EAE3;
       --warn-border: #9B2335;
-      --ok-bg: #E5EFE8;
-      --shadow: 0 8px 24px rgba(31, 59, 43, 0.08);
-      --grid-line: rgba(31, 59, 43, 0.055);
-      /* Warm handwritten calligraphy / fountain-pen font stack */
+      --book-shadow: 5px 5px 0 #E3D6C1, 6px 6px 0 #C4B396, 0 14px 34px rgba(29, 56, 41, 0.11);
+      --photo-shadow: 0 6px 18px rgba(29, 56, 41, 0.10);
+      --grid-line: rgba(29, 56, 41, 0.055);
       --hand: 'LXGW WenKai TC', 'LXGW WenKai', 'Kaiti TC', 'STKaiti', 'BiauKai', 'DFKai-SB', 'KaiTi', 'Hiragino Mincho ProN', Georgia, serif;
-      --serif: 'LXGW WenKai TC', 'Hiragino Mincho ProN', 'Songti TC', 'Noto Serif TC', Georgia, serif;
       --sans: -apple-system, BlinkMacSystemFont, 'PingFang HK', 'PingFang TC', 'Helvetica Neue', sans-serif;
       background-color: var(--bg);
       background-image:
@@ -144,32 +146,36 @@ Check your Browserslist config to be sure that your targets are set up correctly
     }
 
     .techo-shell.night-lamp {
-      --bg: #181512;
-      --paper: #231F1B;
-      --card: #2E2823;
-      --line: #4B4036;
-      --rule: rgba(242, 233, 221, 0.09);
-      --margin-red: rgba(234, 110, 126, 0.28);
-      --ink: #F3EADF;
-      --ink2: #A6C8B2;
-      --wine: #E6909D;
-      --hanko: #EA6E7E;
-      --polar: #8AC4DC;
-      --polar-soft: #1D2B33;
-      --film-bg: #110F0D;
-      --film-ink: #F2E7D8;
-      --film-tag: #F0B6BE;
+      --bg: #161310;
+      --paper: #221E1A;
+      --paper-edge: #2C2620;
+      --card: #2D2721;
+      --line: #4C4136;
+      --rule: rgba(244, 234, 224, 0.09);
+      --margin-red: rgba(234, 110, 126, 0.3);
+      --ink: #F4EADF;
+      --ink2: #A7CBB5;
+      --wine: #E994A0;
+      --hanko: #EE7383;
+      --polar: #8BC6DF;
+      --polar-soft: #1B2B34;
+      --map-bg: #1D3127;
+      --map-fg: #A8DBBE;
+      --map-border: #365947;
+      --film-bg: #100E0C;
+      --film-ink: #F4EAE0;
+      --film-tag: #F2B8C0;
       --warn-bg: #322123;
       --warn-border: #E07887;
-      --ok-bg: #1F2E25;
-      --shadow: 0 10px 28px rgba(0, 0, 0, 0.44);
-      --grid-line: rgba(242, 233, 221, 0.04);
+      --book-shadow: 5px 5px 0 #1B1714, 6px 6px 0 #3C332A, 0 16px 36px rgba(0, 0, 0, 0.5);
+      --photo-shadow: 0 8px 22px rgba(0, 0, 0, 0.42);
+      --grid-line: rgba(244, 234, 224, 0.04);
     }
 
     html, body {
       margin: 0;
       padding: 0;
-      background-color: #EFE6D8;
+      background-color: #EDE3D4;
       -webkit-font-smoothing: antialiased;
       -webkit-tap-highlight-color: transparent;
       transition: background-color 0.25s ease;
@@ -178,10 +184,45 @@ Check your Browserslist config to be sure that your targets are set up correctly
     .font-hand { font-family: var(--hand); }
     .font-ui { font-family: var(--sans); }
 
-    /* Ruled fountain-pen notebook diary paper */
+    /* Tactile Hardcover Book Frame */
+    .book-sheet {
+      background: var(--paper);
+      border: 1.5px solid var(--ink2);
+      box-shadow: var(--book-shadow);
+      position: relative;
+    }
+
+    .book-sheet-polar {
+      border-color: var(--polar);
+    }
+
+    /* Linen Spine Stitching Effect */
+    .spine-column {
+      position: relative;
+      background: color-mix(in srgb, var(--card) 52%, var(--paper));
+    }
+
+    .spine-column-polar {
+      background: color-mix(in srgb, var(--polar-soft) 60%, var(--paper));
+    }
+
+    @media (min-width: 768px) {
+      .spine-tategaki {
+        writing-mode: vertical-rl;
+        text-orientation: upright;
+        letter-spacing: 0.28em;
+        white-space: nowrap;
+      }
+      .spine-stitch {
+        border-right: 1.5px dashed var(--line);
+        box-shadow: inset -8px 0 14px -10px rgba(29, 56, 41, 0.22);
+      }
+    }
+
+    /* Ruled Fountain-Pen Diary Letter Paper */
     .handwrite-sheet {
       position: relative;
-      padding: 1.15rem 1.25rem 1.4rem 2.1rem;
+      padding: 1.2rem 1.35rem 1.45rem 2.35rem;
       border-radius: 4px;
       border: 1px solid var(--line);
       background-color: var(--paper);
@@ -192,9 +233,9 @@ Check your Browserslist config to be sure that your targets are set up correctly
         var(--rule) 33px,
         var(--rule) 34px
       );
-      background-position: 0 12px;
+      background-position: 0 13px;
       line-height: 34px;
-      font-size: 1.07rem;
+      font-size: 1.08rem;
       letter-spacing: 0.035em;
     }
 
@@ -203,19 +244,69 @@ Check your Browserslist config to be sure that your targets are set up correctly
       position: absolute;
       top: 0;
       bottom: 0;
-      left: 1.35rem;
-      width: 1px;
-      background: var(--margin-red);
+      left: 1.4rem;
+      width: 3px;
+      border-left: 1px solid var(--margin-red);
+      border-right: 1px solid var(--margin-red);
       pointer-events: none;
     }
 
-    .handwrite-sheet p {
-      margin: 0 0 10px 0;
+    .handwrite-sheet p { margin: 0 0 10px 0; }
+    .handwrite-sheet p:last-of-type { margin-bottom: 0; }
+
+    /* Calligraphic Hanko Seal beside Signature */
+    .sign-seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border: 1.5px solid var(--hanko);
+      border-radius: 3px;
+      color: var(--hanko);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1;
+      vertical-align: middle;
+      margin-left: 6px;
+      box-shadow: inset 0 0 0 1px var(--paper), inset 0 0 0 2px var(--hanko);
     }
 
-    .handwrite-sheet p:last-of-type {
-      margin-bottom: 0;
+    /* Vintage Postage / Coordinate Seal */
+    .coord-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      border: 1px dashed var(--map-border);
+      background: var(--map-bg);
+      color: var(--map-fg);
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s ease, transform 0.15s ease;
     }
+    .coord-stamp:hover { opacity: 0.85; }
+    .coord-stamp:active { transform: scale(0.98); }
+
+    .gmap-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid var(--map-border);
+      background: var(--map-bg);
+      color: var(--map-fg);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .gmap-pill:hover { opacity: 0.82; }
 
     .seigaiha-bar {
       height: 16px;
@@ -223,7 +314,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       background-repeat: repeat-x;
       background-size: 36px 16px;
       opacity: 0.4;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='16' viewBox='0 0 36 16'%3E%3Cg fill='none' stroke='%233E6B4F' stroke-width='1.1'%3E%3Cpath d='M0 16a18 18 0 0 1 36 0'/%3E%3Cpath d='M5 16a13 13 0 0 1 26 0'/%3E%3Cpath d='M10 16a8 8 0 0 1 16 0'/%3E%3C/g%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='16' viewBox='0 0 36 16'%3E%3Cg fill='none' stroke='%233E6850' stroke-width='1.1'%3E%3Cpath d='M0 16a18 18 0 0 1 36 0'/%3E%3Cpath d='M5 16a13 13 0 0 1 26 0'/%3E%3Cpath d='M10 16a8 8 0 0 1 16 0'/%3E%3C/g%3E%3C/svg%3E");
     }
 
     .grain-overlay {
@@ -231,28 +322,19 @@ Check your Browserslist config to be sure that your targets are set up correctly
       position: fixed;
       inset: 0;
       z-index: 40;
-      opacity: 0.06;
+      opacity: 0.055;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    }
-
-    @media (min-width: 768px) {
-      .spine-tategaki {
-        writing-mode: vertical-rl;
-        text-orientation: upright;
-        letter-spacing: 0.26em;
-        white-space: nowrap;
-      }
     }
 
     .preview-stamp {
       display: inline-flex;
       align-items: center;
       border: 1.8px solid var(--hanko);
-      padding: 0.14rem 0.55rem;
+      padding: 0.12rem 0.52rem;
       color: var(--hanko);
       font-weight: 700;
       letter-spacing: 0.12em;
-      font-size: 0.76rem;
+      font-size: 12px;
       box-shadow: inset 0 0 0 2px var(--paper), inset 0 0 0 3px var(--hanko);
     }
 
@@ -261,10 +343,10 @@ Check your Browserslist config to be sure that your targets are set up correctly
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      width: 58px;
-      height: 58px;
+      width: 60px;
+      height: 60px;
       border: 2px solid var(--hanko);
-      border-radius: 6px;
+      border-radius: 7px;
       color: var(--hanko);
       line-height: 1.05;
       box-shadow: inset 0 0 0 2px var(--paper), inset 0 0 0 3px var(--hanko);
@@ -277,100 +359,51 @@ Check your Browserslist config to be sure that your targets are set up correctly
       box-shadow: inset 0 0 0 2px var(--paper), inset 0 0 0 3px var(--polar);
     }
 
-    /* Flat non-rotated washi tape strips — zero iPad Safari flicker */
+    /* Flat non-rotated washi tapes */
     .washi-stripe {
-      height: 14px;
-      width: 78px;
-      background: repeating-linear-gradient(
-        -45deg,
-        rgba(205, 187, 160, 0.88),
-        rgba(205, 187, 160, 0.88) 6px,
-        rgba(247, 241, 230, 0.88) 6px,
-        rgba(247, 241, 230, 0.88) 12px
-      );
-      border-left: 1px dashed rgba(31, 61, 43, 0.2);
-      border-right: 1px dashed rgba(31, 61, 43, 0.2);
+      height: 14px; width: 82px;
+      background: repeating-linear-gradient(-45deg, rgba(205,187,160,0.9), rgba(205,187,160,0.9) 6px, rgba(250,245,236,0.9) 6px, rgba(250,245,236,0.9) 12px);
+      border-left: 1px dashed rgba(29,56,41,0.22); border-right: 1px dashed rgba(29,56,41,0.22);
     }
-
     .washi-dots {
-      height: 14px;
-      width: 74px;
-      background-color: rgba(155, 35, 53, 0.74);
-      background-image: radial-gradient(rgba(247, 241, 230, 0.92) 1.6px, transparent 1.6px);
+      height: 14px; width: 78px;
+      background-color: rgba(155,35,53,0.75);
+      background-image: radial-gradient(rgba(250,245,236,0.92) 1.6px, transparent 1.6px);
       background-size: 10px 7px;
-      border-left: 1px dashed rgba(247, 241, 230, 0.45);
-      border-right: 1px dashed rgba(247, 241, 230, 0.45);
+      border-left: 1px dashed rgba(250,245,236,0.45); border-right: 1px dashed rgba(250,245,236,0.45);
     }
-
     .washi-sage {
-      height: 14px;
-      width: 82px;
-      background: repeating-linear-gradient(
-        90deg,
-        rgba(62, 107, 79, 0.48),
-        rgba(62, 107, 79, 0.48) 4px,
-        rgba(231, 220, 200, 0.78) 4px,
-        rgba(231, 220, 200, 0.78) 9px
-      );
+      height: 14px; width: 84px;
+      background: repeating-linear-gradient(90deg, rgba(62,104,80,0.48), rgba(62,104,80,0.48) 4px, rgba(234,224,206,0.8) 4px, rgba(234,224,206,0.8) 9px);
     }
-
     .washi-polar {
-      height: 14px;
-      width: 82px;
-      background: repeating-linear-gradient(
-        -45deg,
-        rgba(36, 75, 94, 0.68),
-        rgba(36, 75, 94, 0.68) 5px,
-        rgba(225, 236, 241, 0.88) 5px,
-        rgba(225, 236, 241, 0.88) 10px
-      );
-      border-left: 1px dashed rgba(36, 75, 94, 0.35);
-      border-right: 1px dashed rgba(36, 75, 94, 0.35);
+      height: 14px; width: 84px;
+      background: repeating-linear-gradient(-45deg, rgba(34,75,96,0.72), rgba(34,75,96,0.72) 5px, rgba(224,236,242,0.9) 5px, rgba(224,236,242,0.9) 10px);
+      border-left: 1px dashed rgba(34,75,96,0.35); border-right: 1px dashed rgba(34,75,96,0.35);
     }
 
     .frame-polaroid {
       background: var(--paper);
       border: 1px solid var(--line);
       padding: 10px 10px 14px 10px;
-      box-shadow: var(--shadow);
+      box-shadow: var(--photo-shadow);
     }
-
     .frame-film {
       background: var(--film-bg);
       color: var(--film-ink);
       padding: 12px 10px 14px 10px;
       border: 1px solid #3A342E;
-      box-shadow: var(--shadow);
+      box-shadow: var(--photo-shadow);
     }
-
-    .film-sprockets {
-      display: flex;
-      justify-content: space-between;
-      gap: 6px;
-      padding: 0 2px;
-    }
-
-    .film-sprockets span {
-      width: 11px;
-      height: 6px;
-      border-radius: 1.5px;
-      background: rgba(242, 231, 216, 0.18);
-      display: inline-block;
-    }
-
-    .frame-plain {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      padding: 8px;
-      box-shadow: var(--shadow);
-    }
+    .film-sprockets { display: flex; justify-content: space-between; gap: 6px; padding: 0 2px; }
+    .film-sprockets span { width: 11px; height: 6px; border-radius: 1.5px; background: rgba(244,234,224,0.18); display: inline-block; }
 
     .wx-sticker {
       display: inline-block;
       font-family: var(--sans);
-      font-size: 0.74rem;
+      font-size: 12px;
       font-weight: 600;
-      padding: 0.05rem 0.42rem;
+      padding: 0.05rem 0.45rem;
       border-radius: 999px;
       border: 1px solid var(--wine);
       color: var(--wine);
@@ -380,33 +413,22 @@ Check your Browserslist config to be sure that your targets are set up correctly
       line-height: 1.3;
     }
 
-    .touch-btn {
-      min-height: 36px;
-      touch-action: manipulation;
-    }
+    .touch-btn { min-height: 36px; touch-action: manipulation; }
 
     @keyframes pageFade {
       from { opacity: 0; transform: translateY(5px); }
       to { opacity: 1; transform: translateY(0); }
     }
     .page-animate { animation: pageFade 0.22s ease-out; }
-
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
     @media print {
-      .no-print { display: none !important; }
-      .grain-overlay { display: none !important; }
-      .techo-shell, html, body {
-        background: #F8F3EA !important;
-        color: #1F3B2B !important;
-      }
+      .no-print, .grain-overlay { display: none !important; }
+      .techo-shell, html, body { background: #FAF5EC !important; color: #1D3829 !important; }
+      .book-sheet { box-shadow: none !important; }
       .print-all-pages .page-section {
-        display: block !important;
-        page-break-after: always;
-        break-after: page;
-        box-shadow: none !important;
-        margin-bottom: 18px;
+        display: block !important; page-break-after: always; break-after: page; margin-bottom: 18px;
       }
       .print-all-pages .page-section:last-child { page-break-after: auto; }
     }
@@ -417,7 +439,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
     <div class="grain-overlay" aria-hidden="true"></div>
     <div class="seigaiha-bar no-print"></div>
 
-    <!-- Sticky Header: Clean 2-Tier Chapter + Daily Date Navigation -->
+    <!-- Sticky Header -->
     <header class="no-print sticky top-0 z-30 border-b backdrop-blur-md" style="background: color-mix(in srgb, var(--bg) 95%, transparent); border-color: var(--line);">
       <div class="max-w-5xl mx-auto px-3 sm:px-6 py-2.5 space-y-2">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -425,7 +447,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
             <span class="text-base sm:text-lg font-bold tracking-wider truncate" style="color: var(--ink2);">
               芊潯の手帳 <span class="opacity-45 mx-1">・</span> <span id="header-page-label" style="color: var(--ink);">封面</span>
             </span>
-            <span class="font-ui text-[11px] px-2 py-0.5 rounded-full border shrink-0" style="border-color: var(--line); color: var(--ink2); background: var(--paper);">v4.0 手寫版</span>
+            <span class="font-ui text-xs px-2 py-0.5 rounded-full border shrink-0" style="border-color: var(--line); color: var(--ink2); background: var(--paper);">v5.0 精裝</span>
           </div>
           <div class="flex items-center gap-1.5 shrink-0 flex-wrap">
             <button id="btn-prev" type="button" class="touch-btn font-ui text-xs sm:text-sm px-2.5 py-1.5 rounded border transition cursor-pointer hover:opacity-80 active:scale-95 disabled:opacity-35 disabled:cursor-not-allowed" style="background: var(--paper); border-color: var(--line); color: var(--ink);">← 上頁</button>
@@ -436,22 +458,18 @@ Check your Browserslist config to be sure that your targets are set up correctly
           </div>
         </div>
 
-        <!-- Chapter Bar -->
         <nav id="chapter-strip" class="no-swipe flex items-center gap-1.5 overflow-x-auto no-scrollbar" aria-label="篇章切換"></nav>
-        <!-- Daily Date Bar (visible on day pages) -->
         <nav id="date-strip" class="no-swipe hidden items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5" aria-label="每日頁數"></nav>
       </div>
     </header>
 
-    <!-- Main Notebook Stage -->
     <main id="notebook-stage" class="max-w-5xl mx-auto px-3 sm:px-6 pt-5 sm:pt-7">
       <div id="pages-mount"></div>
 
-      <!-- Bottom Dots & Swipe Hint -->
       <div class="no-print mt-7 flex flex-col items-center gap-2.5">
         <div id="dots-nav" class="flex items-center gap-1.5 flex-wrap justify-center"></div>
         <p class="font-ui text-xs text-center opacity-75" style="color: var(--ink2);">
-          每日一頁手寫手帳 · 左右滑動或鍵盤 ← / → 翻頁 · 點相片全螢幕翻睇相簿
+          每日一頁精裝手寫手帳 · 全站支援 Google Maps 一鍵導航 · 左右滑動或鍵盤 ← / → 翻頁
         </p>
       </div>
 
@@ -460,50 +478,45 @@ Check your Browserslist config to be sure that your targets are set up correctly
       </footer>
     </main>
 
-    <!-- Fullscreen Photo Album Lightbox -->
+    <!-- Lightbox Photo Album -->
     <div id="lightbox" class="no-print fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-8" style="background: rgba(15, 13, 11, 0.94);">
       <div class="relative max-w-4xl w-full flex flex-col items-center">
         <div class="w-full flex items-center justify-between gap-2 mb-3">
           <span id="lightbox-counter" class="font-ui text-xs sm:text-sm px-2.5 py-1 rounded" style="background: #231F1B; color: #E9B9BF;">1 / 1</span>
           <div class="flex items-center gap-2">
-            <button id="lightbox-prev" type="button" class="touch-btn font-ui text-xs sm:text-sm px-3 py-1.5 rounded border cursor-pointer disabled:opacity-30" style="background: #231F1B; border-color: #635547; color: #F7F1E6;">← 上一張</button>
-            <button id="lightbox-next" type="button" class="touch-btn font-ui text-xs sm:text-sm px-3 py-1.5 rounded border cursor-pointer disabled:opacity-30" style="background: #231F1B; border-color: #635547; color: #F7F1E6;">下一張 →</button>
-            <button id="lightbox-close" type="button" class="touch-btn font-ui text-xs sm:text-sm px-3 py-1.5 rounded border cursor-pointer" style="background: #3A1F24; border-color: #9B2335; color: #F7F1E6;">關閉 ✕</button>
+            <button id="lightbox-prev" type="button" class="touch-btn font-ui text-xs sm:text-sm px-3 py-1.5 rounded border cursor-pointer disabled:opacity-30" style="background: #231F1B; border-color: #635547; color: #FAF5EC;">← 上一張</button>
+            <button id="lightbox-next" type="button" class="touch-btn font-ui text-xs sm:text-sm px-3 py-1.5 rounded border cursor-pointer disabled:opacity-30" style="background: #231F1B; border-color: #635547; color: #FAF5EC;">下一張 →</button>
+            <button id="lightbox-close" type="button" class="touch-btn font-ui text-xs sm:text-sm px-3 py-1.5 rounded border cursor-pointer" style="background: #3A1F24; border-color: #9B2335; color: #FAF5EC;">關閉 ✕</button>
           </div>
         </div>
         <img id="lightbox-img" src="" alt="" class="max-h-[72vh] w-auto max-w-full rounded border" style="border-color: #493F35;" />
         <div class="mt-3 text-center px-2">
-          <p id="lightbox-caption" class="text-base sm:text-lg font-medium" style="color: #F7F1E6;"></p>
+          <p id="lightbox-caption" class="text-base sm:text-lg font-medium" style="color: #FAF5EC;"></p>
           <p id="lightbox-tag" class="font-ui text-xs mt-1" style="color: #E9B9BF;">AI 生成（以真人相為基礎） · 左右滑動或按鍵切換</p>
         </div>
       </div>
     </div>
 
-    <!-- Big French Phrase Display Modal -->
+    <!-- Big French Phrase Modal -->
     <div id="phrase-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-8" style="background: rgba(15, 13, 11, 0.88);">
-      <div class="max-w-xl w-full rounded-lg border p-6 sm:p-8 text-center space-y-4" style="background: #F8F3EA; border-color: #3E6B4F; color: #1F3B2B;">
+      <div class="max-w-xl w-full rounded-lg border p-6 sm:p-8 text-center space-y-4" style="background: #FAF5EC; border-color: #3E6850; color: #1D3829;">
         <div class="font-ui text-xs font-bold tracking-widest uppercase" style="color: #7A1F2B;">向店員／司機展示</div>
-        <p id="phrase-modal-fr" class="text-2xl sm:text-4xl font-bold leading-snug" style="color: #1F3B2B;"></p>
-        <p id="phrase-modal-zh" class="font-ui text-sm sm:text-base" style="color: #3F6950;"></p>
+        <p id="phrase-modal-fr" class="text-2xl sm:text-4xl font-bold leading-snug" style="color: #1D3829;"></p>
+        <p id="phrase-modal-zh" class="font-ui text-sm sm:text-base" style="color: #3E6850;"></p>
         <div class="pt-2 flex items-center justify-center gap-3">
-          <button id="phrase-modal-copy" type="button" class="touch-btn font-ui text-sm font-semibold px-4 py-2 rounded border cursor-pointer" style="background: #E9DFCC; border-color: #CEBFA4; color: #1F3B2B;">複製法文</button>
-          <button id="phrase-modal-close" type="button" class="touch-btn font-ui text-sm font-semibold px-4 py-2 rounded border cursor-pointer" style="background: #9B2335; border-color: #9B2335; color: #F8F3EA;">關閉</button>
+          <button id="phrase-modal-copy" type="button" class="touch-btn font-ui text-sm font-semibold px-4 py-2 rounded border cursor-pointer" style="background: #EAE0CE; border-color: #CEBFA4; color: #1D3829;">複製法文</button>
+          <button id="phrase-modal-close" type="button" class="touch-btn font-ui text-sm font-semibold px-4 py-2 rounded border cursor-pointer" style="background: #9B2335; border-color: #9B2335; color: #FAF5EC;">關閉</button>
         </div>
       </div>
     </div>
 
     <!-- Floating Toast -->
-    <div id="toast" class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 px-4 py-2.5 rounded-full border shadow-lg font-ui text-xs sm:text-sm" style="background: #1F3B2B; border-color: #3F6950; color: #F8F3EA;">
+    <div id="toast" class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 px-4 py-2.5 rounded-full border shadow-lg font-ui text-xs sm:text-sm" style="background: #1D3829; border-color: #3E6850; color: #FAF5EC;">
       <span id="toast-msg"></span>
-      <button id="toast-action" type="button" class="hidden underline font-bold cursor-pointer" style="color: #F0B6BE;"></button>
     </div>
   </div>
 
   <script>
-    // =========================================================================
-    // 17 Verified Photos (Replaced with fast static paths on GitHub Pages,
-    // or base64 data URIs in standalone offline artifact)
-    // =========================================================================
     const PHOTOS = {
       ANT_01_DECK: "images/ant_01_deck.jpg",
       ANT_02_DRAKE: "images/ant_02_drake.jpg",
@@ -525,18 +538,19 @@ Check your Browserslist config to be sure that your targets are set up correctly
     };
 
     const ICONS = {
-      pin: `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.6 6-10.5A6 6 0 1 0 6 10.5C6 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>`,
-      ext: `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 14L20 4M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>`,
-      copy: `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
-      hotel: `<svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12M4 15h16M8 10h2M14 10h2M10 19v-4h4v4"/></svg>`,
-      pen: `<svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>`
+      pin: `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.6 6-10.5A6 6 0 1 0 6 10.5C6 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>`,
+      route: `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H14a4 4 0 0 0 0-8H10a4 4 0 0 1 0-8h5.5"/></svg>`,
+      ext: `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 14L20 4M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>`,
+      copy: `<svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
+      hotel: `<svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12M4 15h16M8 10h2M14 10h2M10 19v-4h4v4"/></svg>`,
+      pen: `<svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>`,
+      corner: `<svg viewBox="0 0 40 40" class="w-7 h-7 opacity-35 pointer-events-none" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 38V6a4 4 0 0 1 4-4h32M8 32V12a4 4 0 0 1 4-4h20"/><circle cx="14" cy="14" r="2"/></svg>`
     };
 
-    // Hand-drawn fountain-pen SVG stationery sketches for sea-transit days (zero recycled photos!)
     const SKETCHES = {
       iceberg_horizon: `
         <div class="rounded border p-4 text-center space-y-2" style="background: color-mix(in srgb, var(--polar-soft) 45%, var(--paper)); border-color: var(--line);">
-          <div class="font-ui text-[11px] tracking-widest uppercase" style="color: var(--polar);">手繪甲板速寫 · 12/14 18:30</div>
+          <div class="font-ui text-xs tracking-widest uppercase" style="color: var(--polar);">手繪甲板速寫 · 12/14 18:30</div>
           <svg viewBox="0 0 360 155" class="w-full h-auto block mx-auto" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
             <path d="M18 112 Q90 105 180 112 T342 110" stroke="var(--polar)" stroke-width="1.5" />
             <path d="M26 126 Q110 120 190 126 T334 124" stroke="var(--polar)" stroke-width="1.1" opacity="0.65" />
@@ -545,7 +559,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
             <path d="M165 62 L160 110" stroke="var(--polar)" stroke-width="1.1" opacity="0.55" />
             <path d="M58 111 L70 84 L96 86 L104 111" stroke="var(--ink2)" stroke-width="1.3" fill="var(--paper)" />
             <path d="M265 40 Q276 32 287 40 Q296 32 308 38" stroke="var(--ink2)" stroke-width="1.3" />
-            <path d="M68 46 Q76 40 84 46 Q92 40 100 45" stroke="var(--ink2)" stroke-width="1.2" opacity="0.75" />
             <circle cx="54" cy="34" r="10" stroke="var(--wine)" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.7" />
           </svg>
           <p class="text-sm italic" style="color: var(--ink2);">「廣播一響，地平線盡頭浮出人生第一座平頂冰山。」</p>
@@ -553,7 +566,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       `,
       polar_twilight: `
         <div class="rounded border p-4 text-center space-y-2" style="background: color-mix(in srgb, var(--warn-bg) 55%, var(--paper)); border-color: var(--line);">
-          <div class="font-ui text-[11px] tracking-widest uppercase" style="color: var(--wine);">手繪極夏夜色 · 12/18 22:30</div>
+          <div class="font-ui text-xs tracking-widest uppercase" style="color: var(--wine);">手繪極夏夜色 · 12/18 22:30</div>
           <svg viewBox="0 0 360 155" class="w-full h-auto block mx-auto" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="180" cy="78" r="22" stroke="var(--hanko)" stroke-width="1.6" fill="var(--paper)" />
             <path d="M18 106 L82 62 L138 96 L192 52 L252 94 L304 68 L344 106" stroke="var(--ink)" stroke-width="1.6" fill="var(--paper)" />
@@ -565,13 +578,13 @@ Check your Browserslist config to be sure that your targets are set up correctly
       `,
       farewell_ticket: `
         <div class="rounded border p-4 space-y-2.5" style="background: color-mix(in srgb, var(--card) 55%, var(--paper)); border-color: var(--line);">
-          <div class="flex items-center justify-between border-b pb-2" style="border-color: var(--line);">
-            <span class="font-ui text-[11px] font-bold tracking-widest uppercase" style="color: var(--wine);">SILVER WIND · CAPTAIN'S FAREWELL</span>
-            <span class="font-ui text-[11px]" style="color: var(--ink2);">20 DEC 2026</span>
+          <div class="flex items-center justify-between border-b pb-2 font-ui text-xs" style="border-color: var(--line);">
+            <span class="font-bold tracking-wider uppercase" style="color: var(--wine);">SILVER WIND · FAREWELL</span>
+            <span style="color: var(--ink2);">20 DEC 2026</span>
           </div>
           <div class="text-center py-2 space-y-1">
             <div class="text-lg font-bold" style="color: var(--ink);">船長告別晚宴紀念卡</div>
-            <div class="font-ui text-xs" style="color: var(--ink2);">Drake Passage Northbound · Voyage WI261212010</div>
+            <div class="font-ui text-xs" style="color: var(--ink2);">Drake Passage Northbound · WI261212010</div>
             <div class="pt-2 flex justify-center gap-3 font-ui text-xs" style="color: var(--polar);">
               <span>阿德利企鵝 ✓</span><span>·</span><span>巴布亞企鵝 ✓</span><span>·</span><span>帽帶企鵝 ✓</span>
             </div>
@@ -580,7 +593,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       `,
       harbor_lights: `
         <div class="rounded border p-4 text-center space-y-2" style="background: color-mix(in srgb, var(--polar-soft) 45%, var(--paper)); border-color: var(--line);">
-          <div class="font-ui text-[11px] tracking-widest uppercase" style="color: var(--polar);">比格爾海峽歸港 · 12/21 22:00</div>
+          <div class="font-ui text-xs tracking-widest uppercase" style="color: var(--polar);">比格爾海峽歸港 · 12/21 22:00</div>
           <svg viewBox="0 0 360 150" class="w-full h-auto block mx-auto" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
             <path d="M16 106 L80 68 L145 94 L220 60 L295 88 L346 106" stroke="var(--ink2)" stroke-width="1.5" />
             <path d="M16 108 H346" stroke="var(--polar)" stroke-width="1.5" />
@@ -595,8 +608,8 @@ Check your Browserslist config to be sure that your targets are set up correctly
       `,
       paris_boarding: `
         <div class="rounded border-2 border-dashed p-4 space-y-2.5" style="background: var(--paper); border-color: var(--wine);">
-          <div class="flex items-center justify-between font-ui text-[11px] font-bold tracking-widest uppercase" style="color: var(--wine);">
-            <span>BOARDING PASS · CHAPTER TRANSFER</span>
+          <div class="flex items-center justify-between font-ui text-xs font-bold tracking-wider uppercase" style="color: var(--wine);">
+            <span>BOARDING PASS</span>
             <span>DEC 22 → DEC 25</span>
           </div>
           <div class="flex items-center justify-between py-2">
@@ -610,7 +623,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
               <div class="font-ui text-xs" style="color: var(--ink2);">巴黎聖誕冬日</div>
             </div>
           </div>
-          <button type="button" data-goto="12" class="touch-btn w-full font-ui text-sm font-bold px-4 py-2 rounded cursor-pointer" style="background: var(--hanko); color: #F8F3EA;">
+          <button type="button" data-goto="12" class="touch-btn w-full font-ui text-sm font-bold px-4 py-2 rounded cursor-pointer" style="background: var(--hanko); color: #FAF5EC;">
             揭開下一頁：12/25 巴黎蒙馬特日落 →
           </button>
         </div>
@@ -630,7 +643,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
     function formatMetroBadges(text) {
       return text.replace(/\b(RER [BC]|M1[0-4]|M[1-9])\b/g, (m) => {
         const c = METRO_COLORS[m];
-        return c ? `<span class="inline-block font-ui text-[11px] font-bold px-1.5 py-0.5 rounded mx-0.5 align-middle" style="background:${c.bg};color:${c.fg};line-height:1.1;">${m}</span>` : m;
+        return c ? `<span class="inline-block font-ui text-xs font-bold px-1.5 py-0.5 rounded mx-0.5 align-middle" style="background:${c.bg};color:${c.fg};line-height:1.1;">${m}</span>` : m;
       });
     }
 
@@ -642,13 +655,15 @@ Check your Browserslist config to be sure that your targets are set up correctly
       return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
     }
 
+    function gmapsDirUrl(origin, destination, waypoints = []) {
+      const base = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(destination)}&travelmode=transit`;
+      return waypoints.length ? `${base}&waypoints=${encodeURIComponent(waypoints.join("|"))}` : base;
+    }
+
     function escapeHtml(str) {
       return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
 
-    // =========================================================================
-    // Cover Filmstrip Highlights (Instant Visual Photo Preview!)
-    // =========================================================================
     const COVER_FILMSTRIP = [
       { src: PHOTOS.ANT_01_DECK, goto: 1, label: "12/12 威廉斯港啟航", tag: "AI 生成（以真人相為基礎）" },
       { src: PHOTOS.ANT_02_DRAKE, goto: 2, label: "12/13 德雷克海峽", tag: "AI 生成（以真人相為基礎）" },
@@ -662,13 +677,26 @@ Check your Browserslist config to be sure that your targets are set up correctly
       { src: PHOTOS.D28_COOKWARE, goto: 15, label: "12/28 百年銅鍋店", tag: "AI 生成（以真人相為基礎）" }
     ];
 
+    const QUICK_GMAP_PINS = [
+      { label: "威廉斯港", q: "Puerto Williams, Chile" },
+      { label: "比格爾海峽", q: "Beagle Channel" },
+      { label: "德雷克海峽", q: "Drake Passage" },
+      { label: "南極海峽", q: "Antarctic Sound, Antarctica" },
+      { label: "南極半島", q: "Paradise Bay, Antarctica" },
+      { label: "南設得蘭群島", q: "South Shetland Islands, Antarctica" },
+      { label: "巴黎蒙馬特", q: "Sacré-Cœur Montmartre, Paris" },
+      { label: "羅浮宮", q: "Musée du Louvre, Paris" },
+      { label: "凡爾賽宮", q: "Château de Versailles, France" },
+      { label: "左岸聖日耳曼", q: "Saint-Germain-des-Prés, Paris" }
+    ];
+
     const BOOKINGS = [
-      { id: "bk-silversea", date: "12/12–22", name: "Silversea Silver Wind · WI261212010", price: "已預訂航次", tip: "包機、極地外套、背囊、水樽及借用靴已包（MySilversea 核對尺碼）", url: "https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-puerto-williams-wi261212010.html" },
-      { id: "bk-terrass", date: "25/12 12:00", name: "Terrass' Hotel · Edmond brunch", price: "€92", tip: "巴黎聖誕日極多餐廳休息，務必提早訂位（12:00 / 14:00）", url: "https://www.terrass-hotel.com/restaurant" },
-      { id: "bk-louvre", date: "26/12 09:30", name: "羅浮宮 Musée du Louvre", price: "€32", tip: "聖誕新年旺季極易爆滿，需預約 09:30 定時段門票", url: "https://www.louvre.fr/en/visit/hours-admission" },
-      { id: "bk-versailles", date: "27/12 10:00", name: "凡爾賽宮 Passport", price: "€27", tip: "定時段入場，已包 Trianon", url: "https://en.chateauversailles.fr/pricing" },
-      { id: "bk-chapelle", date: "27/12 16:00", name: "聖禮拜堂 Sainte-Chapelle", price: "€22", tip: "最後入場 16:30（建議參考 12/27 小提醒考慮改去上午）", url: "https://www.sainte-chapelle.fr/en/visit/practical-information" },
-      { id: "bk-evolution", date: "28/12 14:00", name: "進化大館 Grande Galerie de l'Évolution", price: "€13", tip: "逢星期二休館，28/12（一）正常開放；需網上預約", url: "https://www.mnhn.fr/en/grande-galerie-de-l-evolution-gallery-of-evolution" }
+      { id: "bk-silversea", date: "12/12–22", name: "Silversea Silver Wind · WI261212010", price: "已預訂航次", tip: "包機、極地外套、背囊、水樽及借用靴已包", url: "https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-puerto-williams-wi261212010.html", mapQuery: "Puerto Williams Port, Chile" },
+      { id: "bk-terrass", date: "25/12 12:00", name: "Terrass' Hotel · Edmond brunch", price: "€92", tip: "巴黎聖誕日務必提早訂位（12:00 / 14:00）", url: "https://www.terrass-hotel.com/restaurant", mapQuery: "Edmond Terrass Hotel 12 Rue Joseph de Maistre, Paris" },
+      { id: "bk-louvre", date: "26/12 09:30", name: "羅浮宮 Musée du Louvre", price: "€32", tip: "聖誕新年旺季極易爆滿，需預約 09:30 時段", url: "https://www.louvre.fr/en/visit/hours-admission", mapQuery: "Musée du Louvre, Paris" },
+      { id: "bk-versailles", date: "27/12 10:00", name: "凡爾賽宮 Passport", price: "€27", tip: "定時段入場，已包 Trianon", url: "https://en.chateauversailles.fr/pricing", mapQuery: "Château de Versailles, France" },
+      { id: "bk-chapelle", date: "27/12 16:00", name: "聖禮拜堂 Sainte-Chapelle", price: "€22", tip: "最後入場 16:30（建議睇 12/27 提醒考慮改上午）", url: "https://www.sainte-chapelle.fr/en/visit/practical-information", mapQuery: "Sainte-Chapelle 10 Boulevard du Palais, Paris" },
+      { id: "bk-evolution", date: "28/12 14:00", name: "進化大館 Grande Galerie de l'Évolution", price: "€13", tip: "逢星期二休，28/12（一）正常開放；需網上預約", url: "https://www.mnhn.fr/en/grande-galerie-de-l-evolution-gallery-of-evolution", mapQuery: "Grande Galerie de l'Évolution, Paris" }
     ];
 
     const PACKING_LIST = [
@@ -690,14 +718,13 @@ Check your Browserslist config to be sure that your targets are set up correctly
     ];
 
     // =========================================================================
-    // 15 INDIVIDUAL DAILY HANDWRITTEN DIARY PAGES
-    // Chapter I: Antarctica (11 daily pages, Dec 12–22)
-    // Chapter II: Paris (4 daily pages, Dec 25–28)
+    // 15 INDIVIDUAL DAILY PAGES — EVERY SINGLE LOCATION HAS EXACT GOOGLE MAPS!
     // =========================================================================
     const DAYS = [
       {
         id: "12/12", chapter: "antarctica", dayNum: "12", month: "12月", weekday: "SAT",
-        weather: "巴塔哥尼亞多雲微寒 · 約 6°C", place: "智利威廉斯港 · Silver Wind",
+        weather: "巴塔哥尼亞多雲微寒 · 約 6°C", place: "智利威廉斯港 · 比格爾海峽",
+        coords: "54°56'S, 67°37'W", mapQuery: "Puerto Williams, Chile",
         spine: "世界の果てへ", title: "在世界最南端登船，奔向白色盡頭",
         diary: [
           "坐住 Silversea 包機降落喺智利最南端嘅威廉斯港嗰刻，望住窗外一片雪山同海峽，心入面仲有啲唔敢相信自己真係出發去南極喇。",
@@ -705,14 +732,14 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "晚上九點正，船緩緩解纜駛出比格爾海峽。點解世界盡頭嘅晚上九點天邊仲掛住粉金色暮光呀？我圍緊條米白頸巾企喺木甲板吹住冷風，睇住火地島嘅雪山慢慢退後，講真，嗰種自由嘅感覺，真好。"
         ],
         photos: [
-          { src: PHOTOS.ANT_01_DECK, kind: "polaroid", tape: "polar", tag: "AI 生成（以真人相為基礎）", caption: "21:00 · 威廉斯港啟航，比格爾海峽粉金暮光甲板", alt: "芊潯喺 Silver Wind 甲板望向火地島雪山與比格爾海峽暮光" }
+          { src: PHOTOS.ANT_01_DECK, kind: "polaroid", tape: "polar", frameNo: "01A", tag: "AI 生成（以真人相為基礎）", caption: "21:00 · 威廉斯港啟航，比格爾海峽粉金暮光甲板", alt: "芊潯喺 Silver Wind 甲板望向火地島雪山與比格爾海峽暮光" }
         ],
         stops: [
-          { time: "上午", title: "包機飛抵 Puerto Williams", detail: "Silversea 專機由聖地牙哥（SCL）飛抵 Navarino 島（具體起降時間以船方通知為準）", mapQuery: "Puerto Williams, Chile" },
-          { time: "15:30", title: "登上 Silver Wind 探險郵輪", detail: "全包套房管家服務、餐飲與酒水（Voyage WI261212010）", url: "https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-puerto-williams-wi261212010.html" },
-          { time: "17:00", title: "救生演習 & Mudroom 試穿裝備", detail: "領取贈送嘅極地 Parka、防水背囊、保溫水樽，試穿借用高筒防水靴" },
-          { time: "19:00", title: "Atlantide 歡迎晚餐", detail: "Smart Casual 輕鬆著衫即可，無需正裝" },
-          { time: "21:00", title: "準時啟航 · 駛出比格爾海峽", detail: "官方開船時間 9:00 PM，連夜南下德雷克海峽", urgent: "21:00 啟航" }
+          { time: "上午", title: "包機飛抵威廉斯港機場（WPU）", detail: "Silversea 專機由聖地牙哥（SCL）直飛智利 Navarino 島（起降時間以船方通知為準）", mapQuery: "Guardiamarina Zañartu Airport, Puerto Williams, Chile" },
+          { time: "15:30", title: "威廉斯港碼頭登船 Silver Wind", detail: "全包套房管家服務、餐飲與酒水（Voyage WI261212010）", url: "https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-puerto-williams-wi261212010.html", mapQuery: "Puerto Williams Port, Chile" },
+          { time: "17:00", title: "救生演習 & Mudroom 試穿裝備", detail: "領取贈送嘅極地 Parka、防水背囊、保溫水樽，試穿借用高筒防水靴", mapQuery: "Puerto Williams, Chile" },
+          { time: "19:00", title: "Atlantide 歡迎晚餐", detail: "Smart Casual 輕鬆著衫即可，無需正裝", mapQuery: "Puerto Williams, Chile" },
+          { time: "21:00", title: "準時啟航 · 駛出比格爾海峽", detail: "官方開船時間 9:00 PM，連夜南下德雷克海峽", mapQuery: "Beagle Channel, Chile", urgent: "21:00 啟航" }
         ],
         tips: [
           "包機行李限重嚴格，極地外套同靴船上全包，唔使自己帶厚羽絨佔位。",
@@ -724,6 +751,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/13", chapter: "antarctica", dayNum: "13", month: "12月", weekday: "SUN",
         weather: "德雷克海峽多雲有浪 · 約 4°C", place: "德雷克海峽南下（全日在海）",
+        coords: "57°30'S, 66°00'W", mapQuery: "-57.5, -66.0",
         spine: "ドレークの海", title: "德雷克海峽第一日，窗邊熱茶與信天翁",
         diary: [
           "一覺醒來已經完全見唔到陸地，正式進入傳說中嘅德雷克海峽。條船輕輕左右搖晃，好彩尋晚聽話早早貼咗暈船貼，行路記住一手扶欄杆，竟然完全冇唔舒服喎。",
@@ -731,13 +759,13 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "下晝四點走上 Panorama Lounge 搵張落地窗邊嘅暖色扶手椅，捧住杯熱茶望住外面深藍色巨浪，突然有一隻張開翼好闊嘅白色信天翁貼住浪尖滑過。夜晚船長歡迎酒會氣氛好溫馨，已經同隔籬枱幾位自然攝影師傾到好投契。"
         ],
         photos: [
-          { src: PHOTOS.ANT_02_DRAKE, kind: "polaroid", tape: "polar", tag: "AI 生成（以真人相為基礎）", caption: "16:00 · Panorama Lounge 窗邊熱茶與滑翔嘅漂泊信天翁", alt: "芊潯喺 Silver Wind 景觀廊捧熱茶望向德雷克海峽與信天翁" }
+          { src: PHOTOS.ANT_02_DRAKE, kind: "polaroid", tape: "polar", frameNo: "02A", tag: "AI 生成（以真人相為基礎）", caption: "16:00 · Panorama Lounge 窗邊熱茶與滑翔嘅漂泊信天翁", alt: "芊潯喺 Silver Wind 景觀廊捧熱茶望向德雷克海峽與信天翁" }
         ],
         stops: [
-          { time: "09:00", title: "IAATO 南極生態守則簡報", detail: "必聽講座：5 米野生動物距離、不可坐雪地放背囊、橡皮艇安全" },
-          { time: "11:00", title: "Mudroom 強制吸塵檢疫", detail: "清潔外衣、冷帽、手套、背囊及腳架魔術貼", urgent: "登陸前提" },
-          { time: "16:00", title: "Panorama Lounge 下午茶觀鳥", detail: "Deck 8 落地窗睇漂泊信天翁（Wandering Albatross）與海燕" },
-          { time: "19:30", title: "船長歡迎酒會與晚餐", detail: "Smart Casual 穿搭，認識同船探險隊員與旅伴" }
+          { time: "09:00", title: "IAATO 南極生態守則簡報", detail: "必聽講座：5 米野生動物距離、不可坐雪地放背囊、橡皮艇安全", mapQuery: "Drake Passage" },
+          { time: "11:00", title: "Mudroom 強制吸塵檢疫", detail: "清潔外衣、冷帽、手套、背囊及腳架魔術貼", mapQuery: "Drake Passage", urgent: "登陸前提" },
+          { time: "16:00", title: "Panorama Lounge 下午茶觀鳥", detail: "Deck 8 落地窗睇漂泊信天翁與海燕", mapQuery: "-57.5, -66.0" },
+          { time: "19:30", title: "船長歡迎酒會與晚餐", detail: "Smart Casual 穿搭，認識同船探險隊員與旅伴", mapQuery: "Drake Passage" }
         ],
         tips: [
           "海峽浪況多變（Drake Lake 或 Drake Shake），行船艙要著防滑鞋並善用扶手。",
@@ -748,20 +776,20 @@ Check your Browserslist config to be sure that your targets are set up correctly
       },
       {
         id: "12/14", chapter: "antarctica", dayNum: "14", month: "12月", weekday: "MON",
-        weather: "冷鋒清冽 · 約 0°C", place: "德雷克海峽 · 穿越南極輻合帶",
+        weather: "冷鋒清冽 · 約 0°C", place: "德雷克海峽 · 南極輻合帶海域",
+        coords: "60°15'S, 62°30'W", mapQuery: "-60.25, -62.5",
         spine: "南極輻合帯", title: "空氣突然變冷，地平線浮出第一座冰山",
         diary: [
           "今朝出甲板嗰下冷風同尋日完全唔同，銳利到似直接吸咗一口冰塊嘅味道——船長話我哋已經越過「南極輻合帶」，正式踏入南極寒冷水域喇。",
           "上午去聽攝影師教極地影相，我學會咗喺雪地影相要加少少曝光補償，唔係白雪會變灰，而且低溫好快耗乾電，備用電池要貼身放喺內袋保暖。下晝再上完 Zodiac 橡皮艇演練，聽日就可以正式落艇。",
           "傍晚六點半，船內廣播突然響起：「左舷地平線見到第一座冰山！」成船人拎住相機衝晒出甲板歡呼，遠處藍灰色海面真係浮住一座方方正正嘅白色平頂冰山，大家興奮到似細路仔咁 [破涕为笑]"
         ],
-        sketch: "iceberg_horizon",
-        photos: [],
+        sketch: "iceberg_horizon", photos: [],
         stops: [
-          { time: "10:00", title: "穿越「南極輻合帶」", detail: "Antarctic Convergence（南緯約 55°–60°）：氣溫與水溫驟降，進入極地生態圈" },
-          { time: "11:30", title: "Zodiac 橡皮艇上下船安全演練", detail: "學習水手式握腕登艇法與救生衣穿戴" },
-          { time: "15:00", title: "極地攝影與野生動物講座", detail: "雪地曝光補償（+0.7 至 +1.3 EV）與低溫保護電池技巧" },
-          { time: "18:30", title: "首見平頂冰山！", detail: "傍晚接近南極海峽外圍，提早整理裝備預備明早 05:30 晨景", urgent: "明日 05:30 入峽" }
+          { time: "10:00", title: "穿越「南極輻合帶」", detail: "Antarctic Convergence（南緯約 55°–60°）：氣溫與水溫驟降，進入極地生態圈", mapQuery: "-60.0, -63.0" },
+          { time: "11:30", title: "Zodiac 橡皮艇上下船安全演練", detail: "學習水手式握腕登艇法與救生衣穿戴", mapQuery: "-60.25, -62.5" },
+          { time: "15:00", title: "極地攝影與野生動物講座", detail: "雪地曝光補償（+0.7 至 +1.3 EV）與低溫保護電池技巧", mapQuery: "-61.0, -61.0" },
+          { time: "18:30", title: "首見平頂冰山！", detail: "傍晚接近南極海峽外圍，提早整理裝備預備明早 05:30 晨景", mapQuery: "Antarctic Sound, Antarctica", urgent: "明日 05:30 入峽" }
         ],
         tips: [
           "今晚將所有相機電、手機與行動電源充到 100%，並扣好手機防水掛繩。",
@@ -773,6 +801,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/15", chapter: "antarctica", dayNum: "15", month: "12月", weekday: "TUE",
         weather: "冰清多雲 · 約 -1°C", place: "南極海峽 Antarctic Sound（冰山大道）",
+        coords: "63°30'S, 56°40'W", mapQuery: "Antarctic Sound, Antarctica",
         spine: "氷山の回廊", title: "清晨五點半進冰山大道，第一次踏上南極",
         diary: [
           "朝早五點半拉開房窗簾嗰刻，我成個人企定晒——Silver Wind 已經駛入有「冰山大道」之稱嘅南極海峽，窗外全部係幾層樓高、切口齊整得似白色城牆嘅巨型平頂冰山，靜到好似去咗另一個星球。",
@@ -780,15 +809,14 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "下晝終於迎來人生第一次南極濕登陸！踩住防水靴踏上白色雪坡嗰下眼眶真係有啲發熱。成千隻阿德利企鵝喺雪地搖搖擺擺排隊行，完全唔怕人。返到船上已經夜晚十點，窗外仲係微光白晝，完全唔捨得瞓呀。"
         ],
         photos: [
-          { src: PHOTOS.ANT_03_SOUND, kind: "polaroid", tape: "polar", tag: "AI 生成（以真人相為基礎）", caption: "09:30 · 南極海峽橡皮艇自拍，身後係巨型冰藍冰壁", alt: "芊潯穿極地防寒衣與米白冷帽喺南極海峽橡皮艇自拍" },
-          { src: PHOTOS.ANT_07_ICEBERG, kind: "wide", tape: "stripe", tag: "AI 生成（實景風光預覽）", caption: "05:30 · 南極海峽「冰山大道」巨型平頂冰山與阿德利企鵝", alt: "南極海峽巨型平頂冰山與站滿浮冰嘅阿德利企鵝群" }
+          { src: PHOTOS.ANT_03_SOUND, kind: "polaroid", tape: "polar", frameNo: "03A", tag: "AI 生成（以真人相為基礎）", caption: "09:30 · 南極海峽橡皮艇自拍，身後係巨型冰藍冰壁", alt: "芊潯穿極地防寒衣與米白冷帽喺南極海峽橡皮艇自拍" },
+          { src: PHOTOS.ANT_07_ICEBERG, kind: "polaroid", tape: "stripe", frameNo: "04A", tag: "AI 生成（實景風光預覽）", caption: "05:30 · 南極海峽「冰山大道」巨型平頂冰山與阿德利企鵝", alt: "南極海峽巨型平頂冰山與站滿浮冰嘅阿德利企鵝群" }
         ],
         stops: [
-          { time: "05:30", title: "駛入南極海峽 Antarctic Sound", detail: "官方排程時間 05:30 AM；巨型平頂冰山由威德爾海 Larsen 冰架崩解漂入", mapQuery: "Antarctic Sound, Antarctica", urgent: "05:30 冰山晨景" },
-          { time: "09:00", title: "上午 Zodiac 冰山大道巡航", detail: "約 1.5–2 小時穿梭平頂冰山與浮冰群（實際路線視冰況）" },
-          { time: "12:30", title: "返船熱湯午餐 & 烘乾裝備", detail: "Mudroom 清洗消毒靴底 → 外套放入加熱櫃" },
-          { time: "14:30", title: "下午首次南極登陸 · 阿德利企鵝", detail: "具體登陸點（如 Brown Bluff / Esperanza 一帶）由探險隊長按當日海冰宣佈", status: "登陸點視冰況定" },
-          { time: "18:00", title: "探險隊 Recap & 明日預告", detail: "Venetian Lounge 雞尾酒回顧物種與宣佈南極半島路線" }
+          { time: "05:30", title: "駛入南極海峽 Antarctic Sound", detail: "官方排程 05:30 AM；巨型平頂冰山由威德爾海 Larsen 冰架崩解漂入", mapQuery: "Antarctic Sound, Antarctica", urgent: "05:30 冰山晨景" },
+          { time: "09:00", title: "上午 Zodiac 冰山大道巡航", detail: "約 1.5–2 小時穿梭平頂冰山與浮冰群（實際路線視冰況）", mapQuery: "-63.5, -56.67" },
+          { time: "14:30", title: "下午首次南極登陸 · 阿德利企鵝", detail: "常見如 Brown Bluff / Esperanza 一帶（具體登陸點由探險隊長按海冰宣佈）", mapQuery: "Brown Bluff, Antarctica", status: "登陸點視冰況定" },
+          { time: "18:00", title: "探險隊 Recap & 明日預告", detail: "Venetian Lounge 雞尾酒回顧物種與宣佈南極半島路線", mapQuery: "Antarctic Sound, Antarctica" }
         ],
         tips: [
           "上橡皮艇必扣手機防跌掛繩，並搽高倍防曬＋潤唇膏防雪地反光曬傷。",
@@ -799,7 +827,8 @@ Check your Browserslist config to be sure that your targets are set up correctly
       },
       {
         id: "12/16", chapter: "antarctica", dayNum: "16", month: "12月", weekday: "WED",
-        weather: "微晴無風 · 約 0°C", place: "南極半島西岸峽灣（Day 1）",
+        weather: "微晴無風 · 約 0°C", place: "南極半島西岸峽灣（天堂灣／尼科港一帶）",
+        coords: "64°49'S, 62°52'W", mapQuery: "Paradise Bay, Antarctica",
         spine: "ペンギン散歩", title: "巴布亞企鵝高速公路，同海灣裡嘅白船",
         diary: [
           "今日正式深入南極半島西岸峽灣！上午登陸一個被高聳雪峰包圍嘅靜謐海灣，遠遠望返去，白色嘅 Silver Wind 好似一隻紙船咁靜靜停喺碧綠海面上。",
@@ -807,13 +836,11 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "下晝橡皮艇轉入浮冰海灣巡航，見到兩隻肥嘟嘟嘅威德爾海豹攤喺一塊大浮冰上曬太陽瞓午覺，我哋靜靜飄過佢身邊，佢連眼都懶得睜開，呢種人同自然互唔打擾嘅距離，真好。"
         ],
         photos: [
-          { src: PHOTOS.ANT_04_PENGUINS, kind: "polaroid", tape: "polar", tag: "AI 生成（以真人相為基礎）", caption: "10:00 · 南極半島雪岸登陸：巴布亞企鵝與遠處錨泊嘅 Silver Wind", alt: "芊潯喺南極半島雪岸望住巴布亞企鵝與遠處 Silver Wind 郵輪" }
+          { src: PHOTOS.ANT_04_PENGUINS, kind: "polaroid", tape: "polar", frameNo: "05A", tag: "AI 生成（以真人相為基礎）", caption: "10:00 · 南極半島雪岸登陸：巴布亞企鵝與遠處錨泊嘅 Silver Wind", alt: "芊潯喺南極半島雪岸望住巴布亞企鵝與遠處 Silver Wind 郵輪" }
         ],
         stops: [
-          { time: "08:30", title: "上午半島峽灣濕登陸", detail: "西半島經典峽灣區（如 Paradise Bay / Neko Harbour / Cuverville 一帶，視冰況定）", mapQuery: "Antarctic Peninsula", status: "登陸點視冰況定" },
-          { time: "12:30", title: "船上午餐與短休", detail: "La Terrazza 自助熱食或房內 24 小時管家送餐" },
-          { time: "14:30", title: "下午浮冰海灣 Zodiac 巡航", detail: "尋找威德爾海豹（Weddell Seal）與聽冰川崩解低鳴" },
-          { time: "19:30", title: "晚餐 & 船上極夏夜光", detail: "12 月南極半島白晝長達 18–20 小時" }
+          { time: "08:30", title: "上午半島峽灣濕登陸（參考點：尼科港／庫佛維爾島）", detail: "巴布亞企鵝築巢雪坡（實際登陸點由船方按當日海冰宣佈）", mapQuery: "Neko Harbour, Antarctica", status: "登陸點視冰況定" },
+          { time: "14:30", title: "下午浮冰海灣 Zodiac 巡航（參考點：天堂灣）", detail: "尋找威德爾海豹（Weddell Seal）與欣賞冰川入海奇景", mapQuery: "Paradise Bay, Antarctica" }
         ],
         tips: [
           "企鵝孵蛋期特別敏感，切勿走入企鵝雪徑，更唔好因為想影近鏡越過 5 米紅線。",
@@ -824,7 +851,8 @@ Check your Browserslist config to be sure that your targets are set up correctly
       },
       {
         id: "12/17", chapter: "antarctica", dayNum: "17", month: "12月", weekday: "THU",
-        weather: "鏡面靜海 · 約 +1°C", place: "南極半島鏡面水道（Day 2）",
+        weather: "鏡面靜海 · 約 +1°C", place: "南極半島鏡面水道（利馬爾海峽／傑拉許海峽）",
+        coords: "65°04'S, 63°57'W", mapQuery: "Lemaire Channel, Antarctica",
         spine: "鯨と氷河", title: "鏡面海灣裡，一條座頭鯨優雅舉尾",
         diary: [
           "今朝係成趟南極最夢幻嘅一個朝早。船慢慢駛入一條兩岸全係刀削般雪峰嘅狹窄水道，海面平靜到似一塊深藍色玻璃，整排冰川同雪山原封不動倒映喺水裡面。",
@@ -832,38 +860,37 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "下晝船上舉辦可選嘅極地跳水，見到好多大膽嘅外國旅伴尖叫住綁繩跳落零度海水再衝上嚟灌伏特加，不過老實講我喺甲板著住厚外套幫佢哋拍手影相就夠喇 [Lol]"
         ],
         photos: [
-          { src: PHOTOS.ANT_05_GLACIER, kind: "wide", tape: "sage", tag: "AI 生成（實景風光預覽）", caption: "09:30 · 南極半島鏡面峽灣、雪峰倒影與座頭鯨舉尾", alt: "南極半島鏡面峽灣冰山與座頭鯨尾巴躍出海面實景" }
+          { src: PHOTOS.ANT_05_GLACIER, kind: "polaroid", tape: "sage", frameNo: "06A", tag: "AI 生成（實景風光預覽）", caption: "09:30 · 南極半島鏡面峽灣、雪峰倒影與座頭鯨舉尾", alt: "南極半島鏡面峽灣冰山與座頭鯨尾巴躍出海面實景" }
         ],
         stops: [
-          { time: "08:00", title: "鏡面水道船巡 & 賞鯨", detail: "如 Gerlache Strait / Lemaire Channel 一帶風格水道（視當日海冰開啟程度）" },
-          { time: "14:00", title: "下午橡皮艇巡航／（可選）極地跳水", detail: "視船方當日天氣安排 Polar Plunge 或獨木舟體驗" },
-          { time: "17:00", title: "返船熱茶與水療暖身", detail: "Panorama Lounge 下午茶或 Zagara Spa 放鬆雙腿" }
+          { time: "08:00", title: "鏡面水道船巡 & 賞鯨（參考點：Lemaire Channel）", detail: "傑拉許海峽至利馬爾海峽一帶，12 月座頭鯨陸續南下覓食", mapQuery: "Lemaire Channel, Antarctica" },
+          { time: "14:00", title: "下午橡皮艇巡航／（可選）極地跳水", detail: "視當日海況安排 Polar Plunge 或獨木舟體驗", mapQuery: "Gerlache Strait, Antarctica" }
         ],
         tips: [
           "見到鯨魚噴氣先預判方向再舉機連拍，好容易捕捉到舉尾潛水（Fluke）瞬間。",
           "如果參加極地跳水記得提早喺接待處登記並聽從隊醫安全指引。"
         ],
-        memo: "今日海面極平靜，帶長焦鏡或者開手機 3x 變焦影冰山倒影效果一流。",
+        memo: "今日海面極平靜，開手機 3x 變焦影冰山倒影效果一流。",
         reflection: "見到座頭鯨舉起條大尾巴嗰一秒，真係覺得呢一世一定要親眼見過一次南極先算完整。"
       },
       {
         id: "12/18", chapter: "antarctica", dayNum: "18", month: "12月", weekday: "FRI",
-        weather: "微雪轉晴 · 約 -1°C", place: "南極半島極南端（Day 3）",
+        weather: "微雪轉晴 · 約 -1°C", place: "南極半島極南端（拉克羅港／彼德曼島一帶）",
+        coords: "64°49'S, 63°29'W", mapQuery: "Port Lockroy, Antarctica",
         spine: "白夜の余韻", title: "雪嶺上嘅腳印，同晚上十點半嘅粉金夕陽",
         diary: [
           "南極半島最後一日，天公作美落咗一陣好輕好輕嘅乾雪之後又放晴。朝早跟住探險隊插好嘅小紅旗，一步一步踩上雪嶺觀景台，喘住白氣回頭一望，成片無邊無際嘅冰川、冰山同墨藍大海喺腳底鋪開，突然明白點解冇人影得出現場嘅百分之一。",
           "下晝坐完最後一場半島橡皮艇，我冇點狂影相，淨係收埋部手機坐喺船頭，靜靜睇住幾座被海浪雕成拱門形狀嘅藍冰山慢慢飄過。",
           "最難忘係晚上十點半——臨近十二月廿二日夏至，太陽竟然到深宵先輕輕擦過雪山頂，將成個海峽染成溫柔嘅玫瑰金色，我喺甲板寫低今日手記，手凍但個心好暖。"
         ],
-        sketch: "polar_twilight",
-        photos: [],
+        sketch: "polar_twilight", photos: [],
         stops: [
-          { time: "08:30", title: "上午雪嶺登陸健行／歷史小屋探訪", detail: "沿探險隊標記路線漫步雪坡觀景（具體登陸點由船方按冰況宣佈）" },
-          { time: "14:30", title: "下午壓軸半島 Zodiac 巡航", detail: "近距離欣賞海蝕藍冰洞與漂浮冰雕" },
-          { time: "22:30", title: "極夏午夜玫瑰金暮光", detail: "近 20 小時白晝，深宵依然柔和明亮" }
+          { time: "08:30", title: "上午雪嶺健行／歷史站點探訪（參考點：Port Lockroy）", detail: "沿探險隊標記路線漫步雪坡（具體登陸點按冰況宣佈）", mapQuery: "Port Lockroy, Antarctica" },
+          { time: "14:30", title: "下午壓軸半島 Zodiac 巡航（參考點：Petermann Island）", detail: "近距離欣賞海蝕藍冰洞與漂浮冰雕", mapQuery: "Petermann Island, Antarctica" },
+          { time: "22:30", title: "極夏午夜玫瑰金暮光", detail: "近 20 小時白晝，深宵依然柔和明亮", mapQuery: "Antarctic Peninsula" }
         ],
         tips: [
-          "連日每日出艇兩次容易攰，如果下午想慢落嚟，亦可以留喺船上甲板嘆紅酒睇冰山，完全唔使趕打卡。"
+          "連日每日出艇兩次容易攰，如果下午想慢落嚟，留喺甲板嘆紅酒睇冰山亦一樣愜意。"
         ],
         memo: "臨近夏至夜晚依然好光，瞓覺記得拉實遮光簾先瞓得好。",
         reflection: "喺南極連時間感都慢慢溶化咗，原來真係可以咩都唔諗，淨係望住一片白雪同海。"
@@ -871,6 +898,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/19", chapter: "antarctica", dayNum: "19", month: "12月", weekday: "SAT",
         weather: "陰晴交錯微風 · 約 +1°C", place: "南設得蘭群島 South Shetland Islands",
+        coords: "62°35'S, 59°55'W", mapQuery: "Half Moon Island, Antarctica",
         spine: "南極の別れ", title: "黑色火山灘嘅帽帶企鵝，同六點半香檳告別",
         diary: [
           "最後一站來到南設得蘭群島，地貌同前幾日嘅純白半島截然不同——峻峭嘅黑色火山岩崖壁上面掛住條條白雪同冰舌，海灘鋪滿濕漉漉嘅黑礫石，好似走入咗一部冷冽嘅歐洲電影。",
@@ -878,18 +906,16 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "五點鐘返船將陪我踩過雪山同黑沙嘅借用高筒靴還返去 Mudroom。傍晚六點半船準時起錨北返，我戴住條軟綿綿米白毛毛髮帶企喺 Deck 10 船尾甲板，舉起一杯冰凍香檳，望住最後一排雪山喺金色晚霞入面慢慢消失。再見喇，南極。"
         ],
         photos: [
-          { src: PHOTOS.ANT_08_SHETLAND, kind: "wide", tape: "stripe", tag: "AI 生成（實景風光預覽）", caption: "09:30 · 南設得蘭群島黑色火山雪崖與帽帶企鵝礫石灘", alt: "南設得蘭群島黑色火山雪崖與成群帽帶企鵝海灘" },
-          { src: PHOTOS.ANT_06_FAREWELL, kind: "film", tape: "polar", tag: "AI 生成（以真人相為基礎）", caption: "18:30 · Deck 10 船尾甲板舉杯香檳告別南極暮光", alt: "芊潯戴米白毛毛髮帶與頸巾喺甲板舉杯香檳告別南極雪山" }
+          { src: PHOTOS.ANT_08_SHETLAND, kind: "polaroid", tape: "stripe", frameNo: "07A", tag: "AI 生成（實景風光預覽）", caption: "09:30 · 南設得蘭群島黑色火山雪崖與帽帶企鵝礫石灘", alt: "南設得蘭群島黑色火山雪崖與成群帽帶企鵝海灘" },
+          { src: PHOTOS.ANT_06_FAREWELL, kind: "film", tape: "polar", frameNo: "08A", tag: "AI 生成（以真人相為基礎）", caption: "18:30 · Deck 10 船尾甲板舉杯香檳告別南極暮光", alt: "芊潯戴米白毛毛髮帶與頸巾喺甲板舉杯香檳告別南極雪山" }
         ],
         stops: [
-          { time: "08:30", title: "抵達南設得蘭群島", detail: "火山群島地貌（常見如 Half Moon / Deception / Aitcho 一帶，視風浪定）", mapQuery: "South Shetland Islands, Antarctica" },
-          { time: "09:30", title: "上午黑礫石灘登陸 · 帽帶企鵝", detail: "觀察帽帶企鵝（Chinstrap Penguins）群落" },
-          { time: "14:00", title: "最後一場南極橡皮艇巡航", detail: "最後一次親近南極冰海" },
-          { time: "17:00", title: "歸還借用防水靴及防水褲", detail: "Mudroom 歸還借用裝備；保留船方贈送嘅 Parka、背囊與保溫水樽" },
-          { time: "18:30", title: "準時離港北返 · 甲板香檳告別", detail: "官方離港時間 6:30 PM，再次北上進入德雷克海峽", urgent: "18:30 告別南極" }
+          { time: "09:30", title: "上午黑礫石灘登陸（參考點：半月島 Half Moon Island）", detail: "觀察帽帶企鵝（Chinstrap Penguins）群落", mapQuery: "Half Moon Island, Antarctica" },
+          { time: "14:00", title: "最後一場南極巡航（參考點：欺騙島 Deception Island）", detail: "火山口灣奇景（具體地點視風浪定）", mapQuery: "Deception Island, Antarctica" },
+          { time: "18:30", title: "準時離港北返 · 甲板香檳告別", detail: "官方離港時間 6:30 PM，再次北上進入德雷克海峽", mapQuery: "South Shetland Islands, Antarctica", urgent: "18:30 告別南極" }
         ],
         tips: [
-          "還防水褲前記得檢查左右袋有冇遺留手套、暖包或相機記憶卡。",
+          "還防水褲前記得檢查左右袋有冇遺留手套、暖包或記憶卡。",
           "18:30 出外海前趁海面仲平靜先貼返暈船貼。"
         ],
         memo: "贈送嘅極地 Parka 同背囊可以帶返屋企留念，記得預留行李位置。",
@@ -898,18 +924,18 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/20", chapter: "antarctica", dayNum: "20", month: "12月", weekday: "SUN",
         weather: "德雷克海峽北返 · 約 5°C", place: "德雷克海峽北返（全日在海）",
+        coords: "58°30'S, 65°30'W", mapQuery: "-58.5, -65.5",
         spine: "航海と晩餐", title: "回程航海日，整理幾百張企鵝與告別晚宴",
         diary: [
           "重新回到德雷克海峽北返，今日係屬於沉澱嘅一日。上午去劇院睇探險隊剪好嘅十日官方航程回顧片，見到大家著住藍色防寒衣喺雪山前笑到見牙唔見眼嘅畫面，成場響起好熱烈嘅掌聲。",
           "下晝縮喺房裡邊聽音樂邊執相，結果執到手軟——點解淨係企鵝搖搖擺擺行路我都影咗幾百張呀 [破涕为笑][破涕为笑] 順便趁記憶最新鮮，將呢幾日嘅味道同細節逐行寫入筆記。",
           "晚上係船長告別晚宴，換返件舒服嘅羊絨針織衫，同船上識到嘅新朋友再舉杯道別，約好返去各自城市之後互相傳相。"
         ],
-        sketch: "farewell_ticket",
-        photos: [],
+        sketch: "farewell_ticket", photos: [],
         stops: [
-          { time: "10:30", title: "官方航程回顧片 Voyage Slideshow", detail: "探險隊總結十日航線里程、動物紀錄與精選照片分享" },
-          { time: "15:00", title: "房內備份相片 & 寫手記", detail: "整理記憶卡、打包南極極地裝備" },
-          { time: "19:30", title: "船長告別晚宴 Captain's Farewell", detail: "Atlantide 壓軸晚宴，向船長與探險隊員致謝" }
+          { time: "10:30", title: "官方航程回顧片 Voyage Slideshow", detail: "探險隊總結十日航線里程、動物紀錄與精選照片分享", mapQuery: "Drake Passage" },
+          { time: "15:00", title: "房內備份相片 & 寫手記", detail: "整理記憶卡、打包南極極地裝備", mapQuery: "-58.5, -65.5" },
+          { time: "19:30", title: "船長告別晚宴 Captain's Farewell", detail: "Atlantide 壓軸晚宴，向船長與探險隊員致謝", mapQuery: "Drake Passage" }
         ],
         tips: [
           "今日記得喺船上 Wi-Fi 確認 12/22 下船包機安排，同埋之後飛巴黎嘅轉機細節。",
@@ -921,18 +947,18 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/21", chapter: "antarctica", dayNum: "21", month: "12月", weekday: "MON",
         weather: "火地島多雲清涼 · 約 8°C", place: "合恩角外海 → 22:00 靠泊威廉斯港",
+        coords: "55°58'S, 67°17'W", mapQuery: "Cape Horn, Chile",
         spine: "帰港の灯り", title: "重見綠色山林，十點鐘穩穩泊回威廉斯港",
         diary: [
           "經過一日一夜航行，下晝遠處終於重新出現南美洲嘅山脈輪廓——睇咗一個星期純白同深藍之後，突然再見到翠綠色嘅森林同泥土，隻眼竟然覺得好新鮮喎。",
           "傍晚六點駛回平靜如湖嘅比格爾海峽，手機開始陸陸續續「叮咚叮咚」彈返晒啲訊息，有種由世外桃源慢慢落返人間嘅奇妙失重感。",
           "晚上十點正，Silver Wind 穩穩靠泊返智利威廉斯港。今晚仲係住喺船上，唔使連夜趕車趕機，可以喺最後一晚安心沖個熱水涼，聽住碼頭微風瞓個好覺。"
         ],
-        sketch: "harbor_lights",
-        photos: [],
+        sketch: "harbor_lights", photos: [],
         stops: [
-          { time: "14:00", title: "遠眺合恩角海域與火地島", detail: "離開開闊南大洋，風浪明顯轉趨平靜" },
-          { time: "18:00", title: "重返比格爾海峽", detail: "兩岸出現綠色林木與燈塔，手機陸續恢復訊號" },
-          { time: "22:00", title: "準時靠泊 Puerto Williams", detail: "官方抵港時間 10:00 PM；當晚續宿船上", mapQuery: "Puerto Williams, Chile", urgent: "22:00 抵港" }
+          { time: "14:00", title: "遠眺合恩角海域與火地島", detail: "離開開闊南大洋，風浪明顯轉趨平靜", mapQuery: "Cape Horn, Chile" },
+          { time: "18:00", title: "重返比格爾海峽", detail: "兩岸出現綠色林木與燈塔，手機陸續恢復訊號", mapQuery: "Beagle Channel, Chile" },
+          { time: "22:00", title: "準時靠泊 Puerto Williams", detail: "官方抵港時間 10:00 PM；當晚續宿船上", mapQuery: "Puerto Williams Port, Chile", urgent: "22:00 抵港" }
         ],
         tips: [
           "依船方指示時間將托運行李放喺房門外，隨身手提袋記得拎齊護照、充電線同貴重相機。"
@@ -943,17 +969,18 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/22", chapter: "antarctica", dayNum: "22", month: "12月", weekday: "TUE",
         weather: "智利晴朗微涼 · 約 10°C", place: "威廉斯港離船 → 聖地牙哥 → 赴巴黎",
+        coords: "33°23'S, 70°47'W", mapQuery: "Arturo Merino Benítez International Airport, Santiago, Chile",
         spine: "次章・巴里へ", title: "告別 Silver Wind，飛越半個地球去巴黎過聖誕",
         diary: [
           "朝早喺船上食完最後一頓早餐，同照顧咗我十日嘅管家道別，正式踏返落威廉斯港嘅陸地。行過碼頭嗰下，個身好似仲殘留住少少海浪輕輕搖擺嘅錯覺 [破涕为笑]",
           "之後搭包機飛返聖地牙哥，再準備接駁長途機跨過大西洋去法國。講真，由南極嘅企鵝、冰山同極地外套，三日後瞬間切換成巴黎嘅牛角包、紅酒、古董銅鍋同《花樣年華》嘅酒紅暖燈，呢個轉場實在太瘋狂喇。",
           "12/25 蒙馬特聖心堂嘅日落，我嚟緊喇！"
         ],
-        sketch: "paris_boarding",
-        photos: [],
+        sketch: "paris_boarding", photos: [],
         stops: [
-          { time: "08:00", title: "最後早餐 & 辦理離船手續", detail: "於 Puerto Williams 離船，結束 10 晚 Silver Wind 南極航程" },
-          { time: "上午／下午", title: "包機飛返聖地牙哥 → 轉赴巴黎", detail: "Silversea 包機返 SCL；12/22–24 赴巴黎國際航班時間：待補", status: "轉機航班待補" }
+          { time: "08:00", title: "威廉斯港離船手續", detail: "於 Puerto Williams 結束 10 晚 Silver Wind 南極航程", mapQuery: "Puerto Williams Port, Chile" },
+          { time: "上午", title: "包機飛返聖地牙哥國際機場（SCL）", detail: "Silversea 專機返 SCL 機場", mapQuery: "Arturo Merino Benítez International Airport, Santiago, Chile" },
+          { time: "轉機", title: "飛往巴黎戴高樂機場（CDG）", detail: "12/22–24 赴巴黎國際航班時間：待補", mapQuery: "Paris Charles de Gaulle Airport, France", status: "轉機航班待補" }
         ],
         tips: [
           "極地包機偶爾會因巴塔哥尼亞強風微調時間，建議預留充足緩衝時間銜接飛往巴黎嘅長途航班。"
@@ -962,10 +989,12 @@ Check your Browserslist config to be sure that your targets are set up correctly
         reflection: "第一篇南極遠征正式畫上完美句號，下一頁就揭開我期待咗好耐嘅巴黎冬日慢遊。"
       },
 
-      // ==================== CHAPTER II: PARIS WINTER (4 Daily Pages, Dec 25–28) ====================
+      // ==================== CHAPTER II: PARIS (4 Individual Daily Pages with Full Multi-Stop Google Maps Routes!) ====================
       {
         id: "12/25", chapter: "paris", dayNum: "25", month: "12月", weekday: "FRI",
         weather: "巴黎冬日微冷 · 約 4°C · 16:57 日落", place: "巴黎 18 區 · 蒙馬特山坡",
+        coords: "48°53'N, 2°20'E", mapQuery: "Basilique du Sacré-Cœur de Montmartre, Paris",
+        fullRouteUrl: gmapsDirUrl("38 Rue des Abbesses, 75018 Paris", "22 Boulevard de Clichy, 75018 Paris", ["Rue Lepic, 75018 Paris", "12 Rue Joseph de Maistre, 75018 Paris", "35 Rue du Chevalier de la Barre, 75018 Paris", "Place du Tertre, 75018 Paris"]),
         spine: "蒙馬特の夕暮れ", title: "聖誕節慢行蒙馬特，等一場 16:57 嘅日落",
         diary: [
           "由南極飛到巴黎嘅第一個朝早，剛好遇上聖誕節。唔想一落腳就衝博物館趕景點，決定成日留喺蒙馬特山坡慢慢行。九點半喺 Abbesses 站搭升降機上地面，一推門就聞到成條街嘅牛油香，凍冰冰攞住件熱牛角包同熱啡喺 Rue Lepic 石板路慢慢行，真好。",
@@ -973,17 +1002,18 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "16:57 準時日落，天空由金黃慢慢沉成紫藍，腳下萬家燈火一盞盞著起。吹完冷風落山去 Bouillon Pigalle，坐喺舊巴黎味好濃嘅紅皮卡座飲一碗熱辣辣法式洋蔥湯，成個人即刻暖返晒。"
         ],
         photos: [
-          { src: PHOTOS.D25_CAFE, kind: "polaroid", tape: "stripe", tag: "AI 生成（以真人相為基礎）", caption: "09:30 · Le Grenier à Pain ／ Rue Lepic 晨間牛角包自拍", alt: "芊潯喺蒙馬特麵包店外手持咖啡與牛角包自拍" },
-          { src: PHOTOS.COVER, kind: "wide", tape: "dots", tag: "AI 生成（以真人相為基礎）", caption: "16:57 · 聖心堂石級聖誕日落（腳架全景）", alt: "聖心堂日落，芊潯喺石級上望向巴黎夜景" },
-          { src: PHOTOS.D25_DINNER, kind: "film", tape: "sage", tag: "AI 生成（以真人相為基礎）", caption: "18:30 · Bouillon Pigalle 暖燈洋蔥湯晚餐", alt: "芊潯喺 Bouillon Pigalle 紅皮卡座飲洋蔥湯" }
+          { src: PHOTOS.D25_CAFE, kind: "polaroid", tape: "stripe", frameNo: "09A", tag: "AI 生成（以真人相為基礎）", caption: "09:30 · Le Grenier à Pain ／ Rue Lepic 晨間牛角包自拍", alt: "芊潯喺蒙馬特麵包店外手持咖啡與牛角包自拍" },
+          { src: PHOTOS.COVER, kind: "polaroid", tape: "dots", frameNo: "10A", tag: "AI 生成（以真人相為基礎）", caption: "16:57 · 聖心堂石級聖誕日落（腳架全景）", alt: "聖心堂日落，芊潯喺石級上望向巴黎夜景" },
+          { src: PHOTOS.D25_DINNER, kind: "film", tape: "sage", frameNo: "11A", tag: "AI 生成（以真人相為基礎）", caption: "18:30 · Bouillon Pigalle 暖燈洋蔥湯晚餐", alt: "芊潯喺 Bouillon Pigalle 紅皮卡座飲洋蔥湯" }
         ],
         stops: [
-          { time: "08:30", title: "起身整理", isHotel: true, detail: "酒店：待補 → 09:15 搭 M12 至 Abbesses（深層站有升降機）" },
-          { time: "09:30", title: "早餐｜Le Grenier à Pain & Rue Lepic", detail: "38 Rue des Abbesses · 07:00–19:30 · 聖誕日待確認", copyAddr: "38 Rue des Abbesses, 75018 Paris", mapQuery: "Le Grenier à Pain 38 Rue des Abbesses, Paris", urgent: "聖誕日待確認" },
-          { time: "12:00", title: "Brunch｜Edmond @ Terrass'", detail: "12 Rue Joseph de Maistre · M2 / M13 Place de Clichy · €92 · 要預約", copyAddr: "12 Rue Joseph de Maistre, 75018 Paris", url: "https://www.terrass-hotel.com/restaurant", mapQuery: "Edmond Terrass Hotel 12 Rue Joseph de Maistre, Paris", urgent: "要預約 · €92" },
-          { time: "14:30", title: "聖心堂 Sacré-Cœur & 畫家廣場", detail: "35 Rue du Chevalier de la Barre · 入堂免費、圓頂 €8 · 聖誕日時間待補", copyAddr: "35 Rue du Chevalier de la Barre, 75018 Paris", url: "https://www.sacre-coeur-montmartre.com/en/homepage/", mapQuery: "Basilique du Sacré-Cœur de Montmartre, Paris" },
-          { time: "16:57", title: "聖心堂石級日落", detail: "16:15 先返石級佔位 · 約 16:57 日落（第三方天文資料）", urgent: "16:57 日落" },
-          { time: "18:30", title: "晚餐｜Bouillon Pigalle", detail: "22 Bd de Clichy · M2 / M12 Pigalle · 2026 聖誕日待確認", copyAddr: "22 Boulevard de Clichy, 75018 Paris", url: "https://bouillonlesite.com/bouillon-pigalle", mapQuery: "Bouillon Pigalle 22 Boulevard de Clichy, Paris", urgent: "2026 聖誕日待確認" }
+          { time: "09:15", title: "M12 Abbesses 地鐵站", isHotel: true, detail: "由酒店（待補）出發 → M12 Abbesses（深層站有升降機）", mapQuery: "Metro Abbesses, 75018 Paris" },
+          { time: "09:30", title: "早餐｜Le Grenier à Pain", detail: "38 Rue des Abbesses · 07:00–19:30 · 聖誕日待確認", copyAddr: "38 Rue des Abbesses, 75018 Paris", mapQuery: "Le Grenier à Pain, 38 Rue des Abbesses, Paris", urgent: "聖誕日待確認" },
+          { time: "10:30", title: "Rue Lepic 慢行", detail: "步行約 20 分（估）· 免費", copyAddr: "Rue Lepic, 75018 Paris", mapQuery: "Rue Lepic, 75018 Paris" },
+          { time: "12:00", title: "Brunch｜Edmond @ Terrass'", detail: "12 Rue Joseph de Maistre · M2 / M13 Place de Clichy · €92 · 要預約", copyAddr: "12 Rue Joseph de Maistre, 75018 Paris", url: "https://www.terrass-hotel.com/restaurant", mapQuery: "Edmond Restaurant, 12 Rue Joseph de Maistre, Paris", urgent: "要預約 · €92" },
+          { time: "14:30", title: "聖心堂 Sacré-Cœur", detail: "35 Rue du Chevalier de la Barre · 入堂免費、圓頂 €8 · 聖誕日時間待補", copyAddr: "35 Rue du Chevalier de la Barre, 75018 Paris", url: "https://www.sacre-coeur-montmartre.com/en/homepage/", mapQuery: "Basilique du Sacré-Cœur de Montmartre, Paris" },
+          { time: "15:30", title: "Place du Tertre 畫家廣場", detail: "步行約 5 分 · 16:15 返聖心堂石級佔位等 16:57 日落", copyAddr: "Place du Tertre, 75018 Paris", mapQuery: "Place du Tertre, 75018 Paris", urgent: "16:57 日落" },
+          { time: "18:30", title: "晚餐｜Bouillon Pigalle", detail: "22 Bd de Clichy · M2 / M12 Pigalle · 2026 聖誕日待確認", copyAddr: "22 Boulevard de Clichy, 75018 Paris", url: "https://bouillonlesite.com/bouillon-pigalle", mapQuery: "Bouillon Pigalle, 22 Boulevard de Clichy, Paris", urgent: "2026 聖誕日待確認" }
         ],
         tips: [
           "12/25 聖誕日好多鋪頭休息，Le Grenier à Pain 同 Bouillon Pigalle 出發前務必再核實營業，Edmond 必須提早訂位。",
@@ -995,6 +1025,8 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/26", chapter: "paris", dayNum: "26", month: "12月", weekday: "SAT",
         weather: "冬日晴冷 · 約 5°C", place: "羅浮宮 · Asnières 寵物公墓 · Bastille",
+        coords: "48°51'N, 2°20'E", mapQuery: "Musée du Louvre, Paris",
+        fullRouteUrl: gmapsDirUrl("226 Rue de Rivoli, 75001 Paris", "5 Rue de la Bastille, 75004 Paris", ["Musée du Louvre, Paris", "1 Rue Villedo, 75001 Paris", "4 Pont de Clichy, 92600 Asnières-sur-Seine", "34 Boulevard Henri IV, 75004 Paris"]),
         spine: "芸術と散歩", title: "羅浮宮晨光、百年寵物公墓與暖黃燈飾街",
         diary: [
           "星期六朝早去 Angelina 嘆杯濃郁熱朱古力同蒙布朗，坐喺金色大鏡前嘆個法式早餐先慢慢行去羅浮宮。冬日陽光斜射落玻璃金字塔好清透，入館之後我提醒自己唔好貪心行晒，淨係揀最鍾意嘅展廳慢慢睇，行完三個鐘就去日本街 Kunitoraya 食碗熱騰騰手工烏冬救命。",
@@ -1002,16 +1034,16 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "黃昏返去 Bastille 逛 Bazar d'Électricité，天黑晒望住成個櫥窗掛滿暖黃復古燈泡，成條街最亮眼就係佢，真係好想全部打包返屋企喎！行過三分鐘就係百年老酒館 Bofinger，喺彩繪玻璃圓頂下食完晚飯心滿意足返酒店。"
         ],
         photos: [
-          { src: PHOTOS.D26_LOUVRE, kind: "polaroid", tape: "sage", tag: "AI 生成（以真人相為基礎）", caption: "09:30 · 羅浮宮玻璃金字塔冬日晨光回眸", alt: "芊潯喺羅浮宮玻璃金字塔前自然漫步回眸" },
-          { src: PHOTOS.D26_BAZAR, kind: "film", tape: "dots", tag: "AI 生成（以真人相為基礎）", caption: "17:45 · Bazar d'Électricité 藍調時刻暖黃燈泡櫥窗", alt: "芊潯喺 Bastille 燈飾店暖黃燈泡櫥窗前" }
+          { src: PHOTOS.D26_LOUVRE, kind: "polaroid", tape: "sage", frameNo: "12A", tag: "AI 生成（以真人相為基礎）", caption: "09:30 · 羅浮宮玻璃金字塔冬日晨光回眸", alt: "芊潯喺羅浮宮玻璃金字塔前自然漫步回眸" },
+          { src: PHOTOS.D26_BAZAR, kind: "film", tape: "dots", frameNo: "13A", tag: "AI 生成（以真人相為基礎）", caption: "17:45 · Bazar d'Électricité 藍調時刻暖黃燈泡櫥窗", alt: "芊潯喺 Bastille 燈飾店暖黃燈泡櫥窗前" }
         ],
         stops: [
-          { time: "08:45", title: "早餐｜Angelina", detail: "226 Rue de Rivoli · M1 Tuileries · 六 08:00 起（第三方）", copyAddr: "226 Rue de Rivoli, 75001 Paris", url: "https://www.angelina-paris.fr/adresses/paris-rivoli", mapQuery: "Angelina 226 Rue de Rivoli, Paris" },
+          { time: "08:45", title: "早餐｜Angelina", detail: "226 Rue de Rivoli · M1 Tuileries · 六 08:00 起（第三方）", copyAddr: "226 Rue de Rivoli, 75001 Paris", url: "https://www.angelina-paris.fr/adresses/paris-rivoli", mapQuery: "Angelina, 226 Rue de Rivoli, Paris" },
           { time: "09:30", title: "羅浮宮 Musée du Louvre", detail: "步行約 10 分 · 09:00–18:00 · €32 · 要預約", copyAddr: "Rue de Rivoli, 75001 Paris", url: "https://www.louvre.fr/en/visit/hours-admission", mapQuery: "Musée du Louvre Cour Napoléon, Paris", urgent: "要預約 · €32" },
-          { time: "12:45", title: "午餐｜Kunitoraya 烏冬", detail: "1 Rue Villedo · M7 / M14 Pyramides · €14–26 · 唔訂位", copyAddr: "1 Rue Villedo, 75001 Paris", url: "https://giftshop.club/en-ca/institutions/kunitoraya", mapQuery: "Kunitoraya 1 Rue Villedo, Paris" },
-          { time: "15:00", title: "Cimetière des Chiens 寵物公墓", detail: "M14 → M13 Gabriel Péri · 4 Pont de Clichy · 10:00–16:30（逢一休）· €3.50", copyAddr: "4 Pont de Clichy, 92600 Asnières-sur-Seine", url: "https://www.visitparisregion.com/fr/cimetiere-des-chiens-a-asnieres", mapQuery: "Cimetière des Chiens Asnières-sur-Seine, France", urgent: "16:30 關門" },
-          { time: "17:45", title: "Bazar d'Électricité 燈飾店", detail: "M1 / M5 / M8 Bastille · 34 Bd Henri IV · 二至六 10:00–19:00", copyAddr: "34 Boulevard Henri IV, 75004 Paris", url: "https://www.bazarelec.com/contact", mapQuery: "Bazar d'Electricite 34 Boulevard Henri IV, Paris" },
-          { time: "19:15", title: "晚餐｜Bofinger", detail: "5-7 Rue de la Bastille · 步行 3 分 · 六 18:30–24:00 · 單品約 €23", copyAddr: "5-7 Rue de la Bastille, 75004 Paris", url: "https://www.bofingerparis.com/", mapQuery: "Bofinger 5 Rue de la Bastille, Paris" }
+          { time: "12:45", title: "午餐｜Kunitoraya 烏冬", detail: "1 Rue Villedo · M7 / M14 Pyramides · €14–26 · 唔訂位", copyAddr: "1 Rue Villedo, 75001 Paris", url: "https://giftshop.club/en-ca/institutions/kunitoraya", mapQuery: "Kunitoraya, 1 Rue Villedo, Paris" },
+          { time: "15:00", title: "Cimetière des Chiens 寵物公墓", detail: "M14 → M13 Gabriel Péri · 4 Pont de Clichy · 10:00–16:30（逢一休）· €3.50", copyAddr: "4 Pont de Clichy, 92600 Asnières-sur-Seine", url: "https://www.visitparisregion.com/fr/cimetiere-des-chiens-a-asnieres", mapQuery: "Cimetière des Chiens, 4 Pont de Clichy, Asnières-sur-Seine", urgent: "16:30 關門" },
+          { time: "17:45", title: "Bazar d'Électricité 燈飾店", detail: "M1 / M5 / M8 Bastille · 34 Bd Henri IV · 二至六 10:00–19:00", copyAddr: "34 Boulevard Henri IV, 75004 Paris", url: "https://www.bazarelec.com/contact", mapQuery: "Bazar d'Electricite, 34 Boulevard Henri IV, Paris" },
+          { time: "19:15", title: "晚餐｜Bofinger", detail: "5-7 Rue de la Bastille · 步行 3 分 · 六 18:30–24:00 · 單品約 €23", copyAddr: "5-7 Rue de la Bastille, 75004 Paris", url: "https://www.bofingerparis.com/", mapQuery: "Bofinger, 5 Rue de la Bastille, Paris" }
         ],
         tips: [
           "寵物公墓 16:30 關門，而星期六 Kunitoraya 唔訂位可能要排隊，建議 12:30 前離館免得蹭到尾段先到公墓。",
@@ -1023,6 +1055,8 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/27", chapter: "paris", dayNum: "27", month: "12月", weekday: "SUN",
         weather: "冬陽微風 · 約 5°C · 16:59 日落", place: "凡爾賽宮 · 西堤島 · 左岸",
+        coords: "48°48'N, 2°07'E", mapQuery: "Château de Versailles, France",
+        fullRouteUrl: gmapsDirUrl("5 Boulevard Saint-Michel, 75005 Paris", "3 Rue Racine, 75006 Paris", ["Château de Versailles, France", "Grand Trianon, Versailles, France", "10 Boulevard du Palais, 75001 Paris", "6 Parvis Notre-Dame, 75004 Paris"]),
         spine: "光と硝子", title: "凡爾賽冬日陽光、彩繪玻璃與亮燈聖母院",
         diary: [
           "星期日一早六點四十五分起身，先去 Saint-Michel 嘅 Bo&Mie 窗邊食件開心果牛角包醒神，然後我學會咗睇 RER C 月台目的地牌，冇上錯支線順利坐火車去到凡爾賽宮 [破涕为笑]",
@@ -1030,15 +1064,17 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "兩點四十五分趕 RER C 返市區去聖禮拜堂，老實講四點入去天已經開始暗，彩繪玻璃少咗正午通透感；好在五點行過三分鐘睇到入黑亮燈嘅巴黎聖母院，企喺塞納河邊吹住晚風，個心即刻靜晒。夜晚去新藝術風格深綠鏡面嘅 Bouillon Racine 食晚飯，簡直似走入咗《花樣年華》嘅巴黎版。"
         ],
         photos: [
-          { src: PHOTOS.D27_VERSAILLES, kind: "wide", tape: "stripe", tag: "AI 生成（以真人相為基礎）", caption: "10:00 · 凡爾賽宮石露台冬日晨光（腳架全景）", alt: "芊潯喺凡爾賽宮露台望向冬日花園" },
-          { src: PHOTOS.D27_SEINE, kind: "film", tape: "dots", tag: "AI 生成（以真人相為基礎）", caption: "17:00 · 塞納河藍調時刻與亮燈聖母院自拍", alt: "芊潯喺塞納河畔與亮燈嘅巴黎聖母院自拍" }
+          { src: PHOTOS.D27_VERSAILLES, kind: "polaroid", tape: "stripe", frameNo: "14A", tag: "AI 生成（以真人相為基礎）", caption: "10:00 · 凡爾賽宮石露台冬日晨光（腳架全景）", alt: "芊潯喺凡爾賽宮露台望向冬日花園" },
+          { src: PHOTOS.D27_SEINE, kind: "film", tape: "dots", frameNo: "15A", tag: "AI 生成（以真人相為基礎）", caption: "17:00 · 塞納河藍調時刻與亮燈聖母院自拍", alt: "芊潯喺塞納河畔與亮燈嘅巴黎聖母院自拍" }
         ],
         stops: [
-          { time: "08:00", title: "早餐｜Bo&Mie & 搭 RER C", detail: "5 Bd Saint-Michel（日 08:00 起）→ 08:30 RER C 往 Versailles Rive Gauche（約 40 分）", copyAddr: "5 Boulevard Saint-Michel, 75005 Paris", mapQuery: "Bo&Mie 5 Boulevard Saint-Michel, Paris" },
-          { time: "10:00", title: "凡爾賽宮殿 & 12:15 Ore 午餐", detail: "Place d'Armes · 09:00–17:30 · Passport €27（已包 Trianon）· Ore 12:00–14:45 價錢待補", copyAddr: "Place d'Armes, 78000 Versailles", url: "https://en.chateauversailles.fr/pricing", mapQuery: "Château de Versailles, France", urgent: "要定時段 · €27" },
-          { time: "13:30", title: "Trianon → 14:45 RER C 返城", detail: "步行約 25 分 · 須留意 14:45 前趕回火車站" },
-          { time: "16:00", title: "聖禮拜堂 Sainte-Chapelle", detail: "10 Bd du Palais · M4 Cité · €22 · 最後入場 16:30（禁帶刀叉大袋）", copyAddr: "10 Boulevard du Palais, 75001 Paris", url: "https://www.sainte-chapelle.fr/en/visit/practical-information", mapQuery: "Sainte-Chapelle 10 Boulevard du Palais, Paris", urgent: "最後入場 16:30 · 採光偏暗" },
-          { time: "17:00", title: "巴黎聖母院 & 18:30 Bouillon Racine", detail: "6 Parvis Notre-Dame（免費 08:15–19:30）→ 3 Rue Racine（M4/M10 Odeon 價錢待補）", copyAddr: "3 Rue Racine, 75006 Paris", url: "https://www.notredamedeparis.fr/", mapQuery: "Cathédrale Notre-Dame de Paris" }
+          { time: "08:00", title: "早餐｜Bo&Mie（Saint-Michel）", detail: "5 Bd Saint-Michel（日 08:00–20:00）→ 08:30 搭 RER C 往 Versailles Rive Gauche", copyAddr: "5 Boulevard Saint-Michel, 75005 Paris", mapQuery: "Bo&Mie, 5 Boulevard Saint-Michel, Paris" },
+          { time: "10:00", title: "凡爾賽宮殿 Château de Versailles", detail: "Place d'Armes · 09:00–17:30 · Passport €27（已包 Trianon）", copyAddr: "Place d'Armes, 78000 Versailles", url: "https://en.chateauversailles.fr/pricing", mapQuery: "Château de Versailles, Place d'Armes, Versailles", urgent: "要定時段 · €27" },
+          { time: "12:15", title: "午餐｜Ore（Alain Ducasse）", detail: "宮殿 Pavillon Dufour · 12:00–14:45 · 價錢待補", copyAddr: "Pavillon Dufour, Château de Versailles, 78000 Versailles", url: "https://en.chateauversailles.fr/plan-your-visit/facilities/ore", mapQuery: "Ore Ducasse au Château de Versailles, France" },
+          { time: "13:30", title: "Trianon 特里亞農宮", detail: "步行約 25 分 · 12:00–17:30 · 14:45 搭 RER C 返 Saint-Michel", copyAddr: "Grand Trianon, 78000 Versailles", mapQuery: "Grand Trianon, Versailles, France" },
+          { time: "16:00", title: "聖禮拜堂 Sainte-Chapelle", detail: "10 Bd du Palais · M4 Cité · €22 · 最後入場 16:30（禁帶刀叉大袋）", copyAddr: "10 Boulevard du Palais, 75001 Paris", url: "https://www.sainte-chapelle.fr/en/visit/practical-information", mapQuery: "Sainte-Chapelle, 10 Boulevard du Palais, Paris", urgent: "最後入場 16:30 · 採光偏暗" },
+          { time: "17:00", title: "巴黎聖母院 Notre-Dame", detail: "6 Parvis Notre-Dame · 步行 3 分 · 日 08:15–19:30 · 免費", copyAddr: "6 Parvis Notre-Dame, 75004 Paris", url: "https://www.notredamedeparis.fr/", mapQuery: "Cathédrale Notre-Dame de Paris, 6 Parvis Notre-Dame, Paris" },
+          { time: "18:30", title: "晚餐｜Bouillon Racine", detail: "3 Rue Racine · M4 / M10 Odeon · 12:00–22:30 · 價錢待補", copyAddr: "3 Rue Racine, 75006 Paris", url: "https://www.horaire.com/Bouillon-Racine/Paris/3-Rue-Racine/", mapQuery: "Bouillon Racine, 3 Rue Racine, Paris" }
         ],
         tips: [
           "今日最大壓力位：Trianon 行返車站要 25–30 分鐘、RER C 約 45 分鐘、聖禮拜堂要過法院級安檢，且 16:59 日落令 16:00 彩繪玻璃偏暗。",
@@ -1050,6 +1086,8 @@ Check your Browserslist config to be sure that your targets are set up correctly
       {
         id: "12/28", chapter: "paris", dayNum: "28", month: "12月", weekday: "MON",
         weather: "多雲微冷 · 約 6°C", place: "右岸廚具時裝 · 植物園 · 左岸爵士",
+        coords: "48°51'N, 2°20'E", mapQuery: "E.Dehillerin, 18 Rue Coquillière, Paris",
+        fullRouteUrl: gmapsDirUrl("51 Rue Montorgueil, 75002 Paris", "5 Rue de la Huchette, 75005 Paris", ["18 Rue Coquillière, 75001 Paris", "58 Rue Tiquetonne, 75002 Paris", "6 Rue de Valois, 75001 Paris", "41 Rue Sainte-Anne, 75001 Paris", "36 Rue Geoffroy-Saint-Hilaire, 75005 Paris", "34 Rue Jacob, 75006 Paris", "13 Rue de l'Ancienne Comédie, 75006 Paris"]),
         spine: "買い物と音楽", title: "滿牆法式銅鍋、軟綿羊駝毛帽與左岸爵士夜",
         diary: [
           "巴黎最後一日，全部都係我最鍾意嘅逛細店行程！朝早先去 1730 年開到而家嘅百年老餅店 Stohrer 買件甜點，轉入 E.Dehillerin 見到滿牆閃令令嘅法式銅鍋，講真我喺度可以行足一個鐘，每個小銅鍋都想抱返屋企煮飯。跟住順路逛埋堆到上天花板嘅 G.Detou 食材店，逛當地食材同廚具店永遠係我最開心嘅時刻喎。",
@@ -1057,16 +1095,21 @@ Check your Browserslist config to be sure that your targets are set up correctly
           "黃昏去 Saint-Germain 嘅 CASA POMA 試戴米白色羊駝毛帽，軟綿綿又顯臉細即刻入手 [Lol] 順手買盒 Alain Ducasse 單品朱古力做手信。最後一晚喺 1686 年開業嘅 Le Procope 慢慢食完晚飯，仲有精神就落去 Caveau de la Huchette 地窖聽場爵士樂，為由南極到巴黎嘅十二月畫上完美句號。"
         ],
         photos: [
-          { src: PHOTOS.D28_COOKWARE, kind: "polaroid", tape: "stripe", tag: "AI 生成（以真人相為基礎）", caption: "09:15 · E.Dehillerin 百年廚具店細睇法式銅鍋", alt: "芊潯喺 E.Dehillerin 廚具店拎起銅鍋細睇" },
-          { src: PHOTOS.D28_CASAPOMA, kind: "film", tape: "sage", tag: "AI 生成（以真人相為基礎）", caption: "17:00 · CASA POMA 鏡前試戴軟綿綿米白羊駝毛帽", alt: "芊潯喺 CASA POMA 鏡前試戴米白羊駝毛帽" }
+          { src: PHOTOS.D28_COOKWARE, kind: "polaroid", tape: "stripe", frameNo: "16A", tag: "AI 生成（以真人相為基礎）", caption: "09:15 · E.Dehillerin 百年廚具店細睇法式銅鍋", alt: "芊潯喺 E.Dehillerin 廚具店拎起銅鍋細睇" },
+          { src: PHOTOS.D28_CASAPOMA, kind: "film", tape: "sage", frameNo: "17A", tag: "AI 生成（以真人相為基礎）", caption: "17:00 · CASA POMA 鏡前試戴軟綿綿米白羊駝毛帽", alt: "芊潯喺 CASA POMA 鏡前試戴米白羊駝毛帽" }
         ],
         stops: [
-          { time: "08:30", title: "Stohrer → E.Dehillerin → G.Detou", detail: "51 Rue Montorgueil → 18-20 Rue Coquillière（一 09:00–12:30/14:00–18:00）→ 58 Rue Tiquetonne（星期一時間待補，先致電）", copyAddr: "18-20 Rue Coquillière, 75001 Paris", url: "https://www.edehillerin.fr/en/stores", mapQuery: "E.Dehillerin 18 Rue Coquillière, Paris", urgent: "G.Detou 先致電確認" },
-          { time: "11:00", title: "Bode Paris & Baziszt（彈性站）", detail: "6 Rue de Valois（11:00–19:00）· 16 Rue Saint-Roch（趕唔切可略過）", copyAddr: "6 Rue de Valois, 75001 Paris", url: "https://bode.com/pages/bode-paris", mapQuery: "Bode Paris 6 Rue de Valois, Paris" },
-          { time: "12:30", title: "午餐｜Menkicchi 拉麵", detail: "41 Rue Sainte-Anne · 11:30–15:00 · €14–15", copyAddr: "41 Rue Sainte-Anne, 75001 Paris", mapQuery: "Menkicchi 41 Rue Sainte-Anne, Paris" },
-          { time: "14:00", title: "進化大館 Grande Galerie de l'Évolution", detail: "M7 Pyramides → Jussieu · 36 Rue Geoffroy-Saint-Hilaire · 10:00–18:00 · €13 · 要預約", copyAddr: "36 Rue Geoffroy-Saint-Hilaire, 75005 Paris", url: "https://www.mnhn.fr/en/grande-galerie-de-l-evolution-gallery-of-evolution", mapQuery: "Grande Galerie de l'Évolution, Paris", urgent: "要網上預約 · €13" },
-          { time: "17:00", title: "CASA POMA 毛帽 & Alain Ducasse 朱古力", detail: "M10 → Mabillon · 34 Rue Jacob（11:00–19:00）→ 26 Rue Saint-Benoît（推斷・10:30–20:00）", copyAddr: "34 Rue Jacob, 75006 Paris", url: "https://casapomaparis.com/le-boudoir-saint-germain", mapQuery: "CASA POMA 34 Rue Jacob, Paris" },
-          { time: "19:00", title: "Le Procope 晚餐 & 21:30 Caveau de la Huchette", detail: "13 Rue de l'Ancienne Comédie → 5 Rue de la Huchette（21:30 爵士演出，門票與 M4 末班車待補）", copyAddr: "13 Rue de l'Ancienne Comédie, 75006 Paris", url: "https://lecaveaudelahuchette.fr/en", mapQuery: "Le Procope 13 Rue de l'Ancienne Comédie, Paris" }
+          { time: "08:30", title: "早餐｜Stohrer 百年餅店", detail: "51 Rue Montorgueil · M4 Étienne Marcel · 一至六 08:00–20:30", copyAddr: "51 Rue Montorgueil, 75002 Paris", url: "https://stohrer.fr/en/our-shops/", mapQuery: "Stohrer, 51 Rue Montorgueil, Paris" },
+          { time: "09:15", title: "E.Dehillerin 法式廚具店", detail: "18-20 Rue Coquillière · 一 09:00–12:30 / 14:00–18:00", copyAddr: "18-20 Rue Coquillière, 75001 Paris", url: "https://www.edehillerin.fr/en/stores", mapQuery: "E.Dehillerin, 18 Rue Coquillière, Paris" },
+          { time: "10:00", title: "G.Detou 烘焙食材店", detail: "58 Rue Tiquetonne · 星期一時間待補，出門前致電確認", copyAddr: "58 Rue Tiquetonne, 75002 Paris", url: "https://www.gdetou.com/en/boutique", mapQuery: "G.Detou, 58 Rue Tiquetonne, Paris", urgent: "星期一先致電" },
+          { time: "11:00", title: "Bode Paris 女裝", detail: "6 Rue de Valois · 每日 11:00–19:00", copyAddr: "6 Rue de Valois, 75001 Paris", url: "https://bode.com/pages/bode-paris", mapQuery: "Bode Paris, 6 Rue de Valois, Paris" },
+          { time: "11:55", title: "Baziszt 女裝（彈性站）", detail: "16 Rue Saint-Roch · 一至六 11:00–19:00（趕唔切可略過）", copyAddr: "16 Rue Saint-Roch, 75001 Paris", url: "https://fr.mappy.com/poi/6a3e6b3067691e47a63cb78d", mapQuery: "Baziszt, 16 Rue Saint-Roch, Paris" },
+          { time: "12:30", title: "午餐｜Menkicchi 拉麵", detail: "41 Rue Sainte-Anne · 11:30–15:00 · €14–15", copyAddr: "41 Rue Sainte-Anne, 75001 Paris", url: "https://parisauthority.com/es/articles/paris-japanese-restaurants-ramen", mapQuery: "Menkicchi, 41 Rue Sainte-Anne, Paris" },
+          { time: "14:00", title: "進化大館 Grande Galerie de l'Évolution", detail: "M7 Pyramides → Jussieu · 36 Rue Geoffroy-Saint-Hilaire · €13 · 要網上預約", copyAddr: "36 Rue Geoffroy-Saint-Hilaire, 75005 Paris", url: "https://www.mnhn.fr/en/grande-galerie-de-l-evolution-gallery-of-evolution", mapQuery: "Grande Galerie de l'Évolution, 36 Rue Geoffroy-Saint-Hilaire, Paris", urgent: "要網上預約 · €13" },
+          { time: "17:00", title: "CASA POMA 羊駝毛帽", detail: "M10 Jussieu → Mabillon · 34 Rue Jacob · 每日 11:00–19:00", copyAddr: "34 Rue Jacob, 75006 Paris", url: "https://casapomaparis.com/le-boudoir-saint-germain", mapQuery: "CASA POMA, 34 Rue Jacob, Paris" },
+          { time: "17:35", title: "Alain Ducasse 朱古力（推斷）", detail: "26 Rue Saint-Benoît · 步行 4 分 · 10:30–20:00（推斷・第三方）", copyAddr: "26 Rue Saint-Benoît, 75006 Paris", url: "https://www.lechocolat-alainducasse.com/fr/", mapQuery: "Le Chocolat Alain Ducasse, 26 Rue Saint-Benoît, Paris" },
+          { time: "19:00", title: "晚餐｜Le Procope", detail: "13 Rue de l'Ancienne Comédie · M4 / M10 Odeon · 12:00–24:00", copyAddr: "13 Rue de l'Ancienne Comédie, 75006 Paris", url: "https://www.horaire.com/Le-Procope/Paris/13-Rue-de-lAncienne-Comedie/", mapQuery: "Le Procope, 13 Rue de l'Ancienne Comédie, Paris" },
+          { time: "21:30", title: "Caveau de la Huchette 爵士酒吧（睇情況）", detail: "5 Rue de la Huchette · 21:30 演出 · 門票與 M4 末班車待補", copyAddr: "5 Rue de la Huchette, 75005 Paris", url: "https://lecaveaudelahuchette.fr/en", mapQuery: "Le Caveau de la Huchette, 5 Rue de la Huchette, Paris", urgent: "門票待補" }
         ],
         tips: [
           "星期一商戶時間多變：出門前先致電確認 G.Detou；E.Dehillerin 12:30–14:00 午休，09:15 去剛剛好。",
@@ -1078,41 +1121,41 @@ Check your Browserslist config to be sure that your targets are set up correctly
     ];
 
     const FOOTPRINTS = [
-      { chapter: "antarctica", day: "12/12–22", name: "Silversea Silver Wind（WI261212010）", cat: "極地郵輪", area: "智利 ↔ 南極", addr: "Puerto Williams Roundtrip · 10 Nights", hours: "12/12 21:00 啟航 — 12/22 離船", status: "官網✓ · 全包航次", url: "https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-puerto-williams-wi261212010.html", flags: ["official", "book"] },
-      { chapter: "antarctica", day: "12/12 & 21–22", name: "Puerto Williams 威廉斯港", cat: "登船港", area: "智利 · Navarino 島", addr: "Puerto Williams, Magallanes, Chile", hours: "12/12 21:00 啟航 · 12/21 22:00 抵港", status: "官網✓", flags: ["official"] },
-      { chapter: "antarctica", day: "12/13–14 & 20", name: "Drake Passage 德雷克海峽", cat: "航海段", area: "南大洋", addr: "Drake Passage (55°S–62°S)", hours: "南下 2 日 · 北返 1 日", status: "全日在海", flags: ["official"] },
-      { chapter: "antarctica", day: "12/15", name: "Antarctic Sound 南極海峽", cat: "冰山大道", area: "南極半島東北端", addr: "Antarctic Sound, Antarctica", hours: "05:30 駛入 · 橡皮艇與登陸", status: "登陸點視冰況定", flags: ["pending"] },
-      { chapter: "antarctica", day: "12/16–18", name: "Antarctic Peninsula 南極半島", cat: "核心探險", area: "西半島峽灣", addr: "Antarctic Peninsula, Antarctica", hours: "連續 3 日上下午出艇（白晝 18–20h）", status: "登陸點視冰況定", flags: ["pending"] },
-      { chapter: "antarctica", day: "12/19", name: "South Shetland Islands 南設得蘭群島", cat: "火山群島", area: "南極海域", addr: "South Shetland Islands, Antarctica", hours: "全日探險 · 18:30 啟航北返", status: "登陸點視冰況定", flags: ["pending"] },
-      { chapter: "antarctica", day: "12/22–24", name: "聖地牙哥 → 巴黎轉機段", cat: "銜接航班", area: "智利 → 法國", addr: "SCL Santiago → CDG Paris", hours: "航班時間待補", status: "待補", flags: ["pending"] },
-      { chapter: "paris", day: "12/25", name: "Le Grenier à Pain", cat: "早餐", area: "巴黎 18區 · Abbesses", addr: "38 Rue des Abbesses", hours: "07:00–19:30", status: "聖誕日待確認", flags: ["pending"] },
-      { chapter: "paris", day: "12/25", name: "Edmond @ Terrass'", cat: "早午餐", area: "巴黎 18區 · Place de Clichy", addr: "12 Rue Joseph de Maistre", hours: "brunch 12:00 / 14:00", status: "官網✓ · 要預約", url: "https://www.terrass-hotel.com/restaurant", flags: ["official", "book"] },
-      { chapter: "paris", day: "12/25", name: "聖心堂 Sacré-Cœur", cat: "地標", area: "巴黎 18區 · Anvers / Abbesses", addr: "35 Rue du Chevalier de la Barre", hours: "聖誕日待補", status: "待補", url: "https://www.sacre-coeur-montmartre.com/en/homepage/", flags: ["pending"] },
-      { chapter: "paris", day: "12/25", name: "Bouillon Pigalle", cat: "晚餐", area: "巴黎 18區 · Pigalle", addr: "22 Bd de Clichy", hours: "公定假日 11:30–24:00", status: "2026 待確認", url: "https://bouillonlesite.com/bouillon-pigalle", flags: ["pending"] },
-      { chapter: "paris", day: "12/26", name: "Angelina", cat: "早餐", area: "巴黎 1區 · Tuileries", addr: "226 Rue de Rivoli", hours: "六 08:00 起", status: "第三方", url: "https://www.angelina-paris.fr/adresses/paris-rivoli", flags: [] },
-      { chapter: "paris", day: "12/26", name: "羅浮宮", cat: "博物館", area: "巴黎 1區 · Palais Royal–Louvre", addr: "Rue de Rivoli", hours: "26/12 09:00–18:00", status: "官網✓ · 要預約", url: "https://www.louvre.fr/en/visit/hours-admission", flags: ["official", "book"] },
-      { chapter: "paris", day: "12/26", name: "Kunitoraya 烏冬", cat: "午餐", area: "巴黎 1區 · Pyramides", addr: "1 Rue Villedo", hours: "六 12:00 起", status: "第三方 · 其他日子矛盾", url: "https://giftshop.club/en-ca/institutions/kunitoraya", flags: ["pending"] },
-      { chapter: "paris", day: "12/26", name: "Cimetière des Chiens", cat: "散步", area: "Asnières · Gabriel Péri", addr: "4 Pont de Clichy", hours: "10:00–16:30（逢一休）", status: "已核實", url: "https://www.visitparisregion.com/fr/cimetiere-des-chiens-a-asnieres", flags: ["official"] },
-      { chapter: "paris", day: "12/26", name: "Bazar d'Électricité", cat: "燈飾店", area: "巴黎 4區 · Bastille", addr: "34 Bd Henri IV", hours: "二至六 10:00–19:00", status: "官網✓", url: "https://www.bazarelec.com/contact", flags: ["official"] },
-      { chapter: "paris", day: "12/26", name: "Bofinger", cat: "晚餐", area: "巴黎 4區 · Bastille", addr: "5-7 Rue de la Bastille", hours: "六 18:30–24:00", status: "官網✓", url: "https://www.bofingerparis.com/", flags: ["official"] },
-      { chapter: "paris", day: "12/27", name: "Bo&Mie Saint-Michel", cat: "早餐", area: "巴黎 5區 · Saint-Michel", addr: "5 Bd Saint-Michel", hours: "日 08:00–20:00", status: "第三方", flags: [] },
-      { chapter: "paris", day: "12/27", name: "凡爾賽宮", cat: "宮殿", area: "Versailles · RER C", addr: "Place d'Armes", hours: "27/12 09:00–17:30", status: "官網✓ · 要預約", url: "https://en.chateauversailles.fr/pricing", flags: ["official", "book"] },
-      { chapter: "paris", day: "12/27", name: "Ore · Ducasse", cat: "午餐", area: "Versailles · Pavillon Dufour", addr: "Château de Versailles", hours: "午餐 12:00–14:45", status: "官網✓ · 價錢待補", url: "https://en.chateauversailles.fr/plan-your-visit/facilities/ore", flags: ["official", "pending"] },
-      { chapter: "paris", day: "12/27", name: "Sainte-Chapelle 聖禮拜堂", cat: "地標", area: "巴黎 1區 · Cité", addr: "10 Bd du Palais", hours: "09:00–17:00（尾場 16:30）", status: "官網✓ · 要預約", url: "https://www.sainte-chapelle.fr/en/visit/practical-information", flags: ["official", "book"] },
-      { chapter: "paris", day: "12/27", name: "巴黎聖母院", cat: "地標", area: "巴黎 4區 · Cité / Saint-Michel", addr: "6 Parvis Notre-Dame", hours: "日 08:15–19:30", status: "官網✓", url: "https://www.notredamedeparis.fr/", flags: ["official"] },
-      { chapter: "paris", day: "12/27", name: "Bouillon Racine", cat: "晚餐", area: "巴黎 6區 · Odeon", addr: "3 Rue Racine", hours: "12:00–22:30", status: "第三方 · 價錢待補", url: "https://www.horaire.com/Bouillon-Racine/Paris/3-Rue-Racine/", flags: ["pending"] },
-      { chapter: "paris", day: "12/28", name: "Stohrer", cat: "早餐", area: "巴黎 2區 · Étienne Marcel", addr: "51 Rue Montorgueil", hours: "一至六 08:00–20:30", status: "官網✓", url: "https://stohrer.fr/en/our-shops/", flags: ["official"] },
-      { chapter: "paris", day: "12/28", name: "E.Dehillerin", cat: "廚具店", area: "巴黎 1區 · Les Halles", addr: "18-20 Rue Coquillière", hours: "一 09:00–12:30 / 14:00–18:00", status: "官網✓", url: "https://www.edehillerin.fr/en/stores", flags: ["official"] },
-      { chapter: "paris", day: "12/28", name: "G.Detou", cat: "食材店", area: "巴黎 2區 · Étienne Marcel", addr: "58 Rue Tiquetonne", hours: "星期一矛盾", status: "待補（先致電）", url: "https://www.gdetou.com/en/boutique", flags: ["pending"] },
-      { chapter: "paris", day: "12/28", name: "Bode Paris", cat: "女裝", area: "巴黎 1區 · Palais Royal", addr: "6 Rue de Valois", hours: "每日 11:00–19:00", status: "官網✓", url: "https://bode.com/pages/bode-paris", flags: ["official"] },
-      { chapter: "paris", day: "12/28", name: "Baziszt", cat: "女裝", area: "巴黎 1區 · Pyramides", addr: "16 Rue Saint-Roch", hours: "一至六 11:00–19:00", status: "第三方", url: "https://fr.mappy.com/poi/6a3e6b3067691e47a63cb78d", flags: [] },
-      { chapter: "paris", day: "12/28", name: "Menkicchi 拉麵", cat: "午餐", area: "巴黎 1區 · Pyramides", addr: "41 Rue Sainte-Anne", hours: "每日 11:30–15:00", status: "第三方", url: "https://parisauthority.com/es/articles/paris-japanese-restaurants-ramen", flags: [] },
-      { chapter: "paris", day: "12/28", name: "進化大館", cat: "博物館", area: "巴黎 5區 · Jussieu / Censier", addr: "36 Rue Geoffroy-Saint-Hilaire", hours: "10:00–18:00（逢二休）", status: "官網✓ · 要預約", url: "https://www.mnhn.fr/en/grande-galerie-de-l-evolution-gallery-of-evolution", flags: ["official", "book"] },
-      { chapter: "paris", day: "12/28", name: "古生物館（已剔走）", cat: "閉館", area: "巴黎 5區 · Gare d'Austerlitz", addr: "2 Rue Buffon", hours: "裝修閉館至 2027", status: "閉館 · 已剔走", flags: ["closed"] },
-      { chapter: "paris", day: "12/28", name: "CASA POMA", cat: "毛帽店", area: "巴黎 6區 · Saint-Germain", addr: "34 Rue Jacob", hours: "每日 11:00–19:00", status: "官網✓", url: "https://casapomaparis.com/le-boudoir-saint-germain", flags: ["official"] },
-      { chapter: "paris", day: "12/28", name: "Alain Ducasse 朱古力", cat: "手信", area: "巴黎 6區 · Saint-Germain", addr: "26 Rue Saint-Benoît", hours: "10:30–20:00", status: "推斷 · 第三方", url: "https://www.lechocolat-alainducasse.com/fr/", flags: ["pending"] },
-      { chapter: "paris", day: "12/28", name: "Le Procope", cat: "晚餐", area: "巴黎 6區 · Odeon", addr: "13 Rue de l'Ancienne Comédie", hours: "12:00–24:00", status: "第三方", url: "https://www.horaire.com/Le-Procope/Paris/13-Rue-de-lAncienne-Comedie/", flags: [] },
-      { chapter: "paris", day: "12/28", name: "Caveau de la Huchette", cat: "爵士酒吧", area: "巴黎 5區 · Saint-Michel", addr: "5 Rue de la Huchette", hours: "演出 21:30", status: "門票待補", url: "https://lecaveaudelahuchette.fr/en", flags: ["pending"] }
+      { chapter: "antarctica", day: "12/12–22", name: "Silversea Silver Wind（WI261212010）", cat: "極地郵輪", area: "智利 ↔ 南極", addr: "Puerto Williams Port, Chile", hours: "12/12 21:00 啟航 — 12/22 離船", status: "官網✓ · 全包航次", url: "https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-puerto-williams-wi261212010.html", mapQuery: "Puerto Williams Port, Chile", flags: ["official", "book"] },
+      { chapter: "antarctica", day: "12/12 & 21–22", name: "Puerto Williams 威廉斯港", cat: "登船港", area: "智利 · Navarino 島", addr: "Puerto Williams, Magallanes, Chile", hours: "12/12 21:00 啟航 · 12/21 22:00 抵港", status: "官網✓", mapQuery: "Puerto Williams, Chile", flags: ["official"] },
+      { chapter: "antarctica", day: "12/13–14 & 20", name: "Drake Passage 德雷克海峽", cat: "航海段", area: "南大洋", addr: "57°30'S, 66°00'W", hours: "南下 2 日 · 北返 1 日", status: "全日在海", mapQuery: "Drake Passage", flags: ["official"] },
+      { chapter: "antarctica", day: "12/15", name: "Antarctic Sound 南極海峽", cat: "冰山大道", area: "南極半島東北端", addr: "63°30'S, 56°40'W", hours: "05:30 駛入 · 橡皮艇與登陸", status: "登陸點視冰況定", mapQuery: "Antarctic Sound, Antarctica", flags: ["pending"] },
+      { chapter: "antarctica", day: "12/16–18", name: "Antarctic Peninsula 南極半島", cat: "核心探險", area: "西半島峽灣（天堂灣／利馬爾海峽）", addr: "64°49'S, 62°52'W", hours: "連續 3 日上下午出艇（白晝 18–20h）", status: "登陸點視冰況定", mapQuery: "Paradise Bay, Antarctica", flags: ["pending"] },
+      { chapter: "antarctica", day: "12/19", name: "South Shetland Islands 南設得蘭群島", cat: "火山群島", area: "南極海域（半月島／欺騙島）", addr: "62°35'S, 59°55'W", hours: "全日探險 · 18:30 啟航北返", status: "登陸點視冰況定", mapQuery: "South Shetland Islands, Antarctica", flags: ["pending"] },
+      { chapter: "antarctica", day: "12/22–24", name: "聖地牙哥 → 巴黎轉機段", cat: "銜接航班", area: "智利 SCL → 法國 CDG", addr: "Arturo Merino Benítez Airport, Santiago", hours: "航班時間待補", status: "待補", mapQuery: "Arturo Merino Benítez International Airport, Santiago, Chile", flags: ["pending"] },
+      { chapter: "paris", day: "12/25", name: "Le Grenier à Pain", cat: "早餐", area: "巴黎 18區 · Abbesses", addr: "38 Rue des Abbesses", hours: "07:00–19:30", status: "聖誕日待確認", mapQuery: "Le Grenier à Pain, 38 Rue des Abbesses, Paris", flags: ["pending"] },
+      { chapter: "paris", day: "12/25", name: "Edmond @ Terrass'", cat: "早午餐", area: "巴黎 18區 · Place de Clichy", addr: "12 Rue Joseph de Maistre", hours: "brunch 12:00 / 14:00", status: "官網✓ · 要預約", url: "https://www.terrass-hotel.com/restaurant", mapQuery: "Edmond Terrass Hotel, 12 Rue Joseph de Maistre, Paris", flags: ["official", "book"] },
+      { chapter: "paris", day: "12/25", name: "聖心堂 Sacré-Cœur", cat: "地標", area: "巴黎 18區 · Anvers / Abbesses", addr: "35 Rue du Chevalier de la Barre", hours: "聖誕日待補", status: "待補", url: "https://www.sacre-coeur-montmartre.com/en/homepage/", mapQuery: "Basilique du Sacré-Cœur de Montmartre, Paris", flags: ["pending"] },
+      { chapter: "paris", day: "12/25", name: "Bouillon Pigalle", cat: "晚餐", area: "巴黎 18區 · Pigalle", addr: "22 Bd de Clichy", hours: "公定假日 11:30–24:00", status: "2026 待確認", url: "https://bouillonlesite.com/bouillon-pigalle", mapQuery: "Bouillon Pigalle, 22 Boulevard de Clichy, Paris", flags: ["pending"] },
+      { chapter: "paris", day: "12/26", name: "Angelina", cat: "早餐", area: "巴黎 1區 · Tuileries", addr: "226 Rue de Rivoli", hours: "六 08:00 起", status: "第三方", url: "https://www.angelina-paris.fr/adresses/paris-rivoli", mapQuery: "Angelina, 226 Rue de Rivoli, Paris", flags: [] },
+      { chapter: "paris", day: "12/26", name: "羅浮宮", cat: "博物館", area: "巴黎 1區 · Palais Royal–Louvre", addr: "Rue de Rivoli", hours: "26/12 09:00–18:00", status: "官網✓ · 要預約", url: "https://www.louvre.fr/en/visit/hours-admission", mapQuery: "Musée du Louvre, Paris", flags: ["official", "book"] },
+      { chapter: "paris", day: "12/26", name: "Kunitoraya 烏冬", cat: "午餐", area: "巴黎 1區 · Pyramides", addr: "1 Rue Villedo", hours: "六 12:00 起", status: "第三方 · 其他日子矛盾", url: "https://giftshop.club/en-ca/institutions/kunitoraya", mapQuery: "Kunitoraya, 1 Rue Villedo, Paris", flags: ["pending"] },
+      { chapter: "paris", day: "12/26", name: "Cimetière des Chiens", cat: "散步", area: "Asnières · Gabriel Péri", addr: "4 Pont de Clichy", hours: "10:00–16:30（逢一休）", status: "已核實", url: "https://www.visitparisregion.com/fr/cimetiere-des-chiens-a-asnieres", mapQuery: "Cimetière des Chiens, 4 Pont de Clichy, Asnières-sur-Seine", flags: ["official"] },
+      { chapter: "paris", day: "12/26", name: "Bazar d'Électricité", cat: "燈飾店", area: "巴黎 4區 · Bastille", addr: "34 Bd Henri IV", hours: "二至六 10:00–19:00", status: "官網✓", url: "https://www.bazarelec.com/contact", mapQuery: "Bazar d'Electricite, 34 Boulevard Henri IV, Paris", flags: ["official"] },
+      { chapter: "paris", day: "12/26", name: "Bofinger", cat: "晚餐", area: "巴黎 4區 · Bastille", addr: "5-7 Rue de la Bastille", hours: "六 18:30–24:00", status: "官網✓", url: "https://www.bofingerparis.com/", mapQuery: "Bofinger, 5 Rue de la Bastille, Paris", flags: ["official"] },
+      { chapter: "paris", day: "12/27", name: "Bo&Mie Saint-Michel", cat: "早餐", area: "巴黎 5區 · Saint-Michel", addr: "5 Bd Saint-Michel", hours: "日 08:00–20:00", status: "第三方", mapQuery: "Bo&Mie, 5 Boulevard Saint-Michel, Paris", flags: [] },
+      { chapter: "paris", day: "12/27", name: "凡爾賽宮", cat: "宮殿", area: "Versailles · RER C", addr: "Place d'Armes", hours: "27/12 09:00–17:30", status: "官網✓ · 要預約", url: "https://en.chateauversailles.fr/pricing", mapQuery: "Château de Versailles, France", flags: ["official", "book"] },
+      { chapter: "paris", day: "12/27", name: "Ore · Ducasse", cat: "午餐", area: "Versailles · Pavillon Dufour", addr: "Château de Versailles", hours: "午餐 12:00–14:45", status: "官網✓ · 價錢待補", url: "https://en.chateauversailles.fr/plan-your-visit/facilities/ore", mapQuery: "Ore Ducasse au Château de Versailles, France", flags: ["official", "pending"] },
+      { chapter: "paris", day: "12/27", name: "Sainte-Chapelle 聖禮拜堂", cat: "地標", area: "巴黎 1區 · Cité", addr: "10 Bd du Palais", hours: "09:00–17:00（尾場 16:30）", status: "官網✓ · 要預約", url: "https://www.sainte-chapelle.fr/en/visit/practical-information", mapQuery: "Sainte-Chapelle, 10 Boulevard du Palais, Paris", flags: ["official", "book"] },
+      { chapter: "paris", day: "12/27", name: "巴黎聖母院", cat: "地標", area: "巴黎 4區 · Cité / Saint-Michel", addr: "6 Parvis Notre-Dame", hours: "日 08:15–19:30", status: "官網✓", url: "https://www.notredamedeparis.fr/", mapQuery: "Cathédrale Notre-Dame de Paris", flags: ["official"] },
+      { chapter: "paris", day: "12/27", name: "Bouillon Racine", cat: "晚餐", area: "巴黎 6區 · Odeon", addr: "3 Rue Racine", hours: "12:00–22:30", status: "第三方 · 價錢待補", url: "https://www.horaire.com/Bouillon-Racine/Paris/3-Rue-Racine/", mapQuery: "Bouillon Racine, 3 Rue Racine, Paris", flags: ["pending"] },
+      { chapter: "paris", day: "12/28", name: "Stohrer", cat: "早餐", area: "巴黎 2區 · Étienne Marcel", addr: "51 Rue Montorgueil", hours: "一至六 08:00–20:30", status: "官網✓", url: "https://stohrer.fr/en/our-shops/", mapQuery: "Stohrer, 51 Rue Montorgueil, Paris", flags: ["official"] },
+      { chapter: "paris", day: "12/28", name: "E.Dehillerin", cat: "廚具店", area: "巴黎 1區 · Les Halles", addr: "18-20 Rue Coquillière", hours: "一 09:00–12:30 / 14:00–18:00", status: "官網✓", url: "https://www.edehillerin.fr/en/stores", mapQuery: "E.Dehillerin, 18 Rue Coquillière, Paris", flags: ["official"] },
+      { chapter: "paris", day: "12/28", name: "G.Detou", cat: "食材店", area: "巴黎 2區 · Étienne Marcel", addr: "58 Rue Tiquetonne", hours: "星期一矛盾", status: "待補（先致電）", url: "https://www.gdetou.com/en/boutique", mapQuery: "G.Detou, 58 Rue Tiquetonne, Paris", flags: ["pending"] },
+      { chapter: "paris", day: "12/28", name: "Bode Paris", cat: "女裝", area: "巴黎 1區 · Palais Royal", addr: "6 Rue de Valois", hours: "每日 11:00–19:00", status: "官網✓", url: "https://bode.com/pages/bode-paris", mapQuery: "Bode Paris, 6 Rue de Valois, Paris", flags: ["official"] },
+      { chapter: "paris", day: "12/28", name: "Baziszt", cat: "女裝", area: "巴黎 1區 · Pyramides", addr: "16 Rue Saint-Roch", hours: "一至六 11:00–19:00", status: "第三方", url: "https://fr.mappy.com/poi/6a3e6b3067691e47a63cb78d", mapQuery: "Baziszt, 16 Rue Saint-Roch, Paris", flags: [] },
+      { chapter: "paris", day: "12/28", name: "Menkicchi 拉麵", cat: "午餐", area: "巴黎 1區 · Pyramides", addr: "41 Rue Sainte-Anne", hours: "每日 11:30–15:00", status: "第三方", url: "https://parisauthority.com/es/articles/paris-japanese-restaurants-ramen", mapQuery: "Menkicchi, 41 Rue Sainte-Anne, Paris", flags: [] },
+      { chapter: "paris", day: "12/28", name: "進化大館", cat: "博物館", area: "巴黎 5區 · Jussieu / Censier", addr: "36 Rue Geoffroy-Saint-Hilaire", hours: "10:00–18:00（逢二休）", status: "官網✓ · 要預約", url: "https://www.mnhn.fr/en/grande-galerie-de-l-evolution-gallery-of-evolution", mapQuery: "Grande Galerie de l'Évolution, 36 Rue Geoffroy-Saint-Hilaire, Paris", flags: ["official", "book"] },
+      { chapter: "paris", day: "12/28", name: "古生物館（已剔走）", cat: "閉館", area: "巴黎 5區 · Gare d'Austerlitz", addr: "2 Rue Buffon", hours: "裝修閉館至 2027", status: "閉館 · 已剔走", mapQuery: "Galerie de Paléontologie, 2 Rue Buffon, Paris", flags: ["closed"] },
+      { chapter: "paris", day: "12/28", name: "CASA POMA", cat: "毛帽店", area: "巴黎 6區 · Saint-Germain", addr: "34 Rue Jacob", hours: "每日 11:00–19:00", status: "官網✓", url: "https://casapomaparis.com/le-boudoir-saint-germain", mapQuery: "CASA POMA, 34 Rue Jacob, Paris", flags: ["official"] },
+      { chapter: "paris", day: "12/28", name: "Alain Ducasse 朱古力", cat: "手信", area: "巴黎 6區 · Saint-Germain", addr: "26 Rue Saint-Benoît", hours: "10:30–20:00", status: "推斷 · 第三方", url: "https://www.lechocolat-alainducasse.com/fr/", mapQuery: "Le Chocolat Alain Ducasse, 26 Rue Saint-Benoît, Paris", flags: ["pending"] },
+      { chapter: "paris", day: "12/28", name: "Le Procope", cat: "晚餐", area: "巴黎 6區 · Odeon", addr: "13 Rue de l'Ancienne Comédie", hours: "12:00–24:00", status: "第三方", url: "https://www.horaire.com/Le-Procope/Paris/13-Rue-de-lAncienne-Comedie/", mapQuery: "Le Procope, 13 Rue de l'Ancienne Comédie, Paris", flags: [] },
+      { chapter: "paris", day: "12/28", name: "Caveau de la Huchette", cat: "爵士酒吧", area: "巴黎 5區 · Saint-Michel", addr: "5 Rue de la Huchette", hours: "演出 21:30", status: "門票待補", url: "https://lecaveaudelahuchette.fr/en", mapQuery: "Le Caveau de la Huchette, 5 Rue de la Huchette, Paris", flags: ["pending"] }
     ];
 
     const PAGE_LIST = [
@@ -1122,53 +1165,31 @@ Check your Browserslist config to be sure that your targets are set up correctly
     ];
 
     // =========================================================================
-    // State + Clean Deduplicated Traditional <-> Simplified Engine
+    // Persistent State + Deduplicated T2S Engine
     // =========================================================================
-    const STORE_KEY = "qianxun_techo_v40_state";
-    function loadState() {
-      try { return JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch { return {}; }
-    }
-    function saveState(patch) {
-      try { localStorage.setItem(STORE_KEY, JSON.stringify({ ...loadState(), ...patch })); } catch {}
-    }
+    const STORE_KEY = "qianxun_techo_v50_state";
+    function loadState() { try { return JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch { return {}; } }
+    function saveState(patch) { try { localStorage.setItem(STORE_KEY, JSON.stringify({ ...loadState(), ...patch })); } catch {} }
 
     const urlLang = (() => {
-      try {
-        const p = new URLSearchParams(window.location.search).get("lang");
-        return (p === "sc" || p === "tc") ? p : null;
-      } catch { return null; }
+      try { const p = new URLSearchParams(window.location.search).get("lang"); return (p === "sc" || p === "tc") ? p : null; } catch { return null; }
     })();
 
     let appState = {
-      pageIndex: 0,
-      lang: "tc",
-      nightLamp: false,
-      hotelText: "",
-      bookings: {},
-      packing: {},
-      realNotes: {},
-      indexFilter: "all",
-      indexQuery: "",
-      ...loadState(),
-      ...(urlLang ? { lang: urlLang } : {})
+      pageIndex: 0, lang: "tc", nightLamp: false, hotelText: "",
+      bookings: {}, packing: {}, realNotes: {}, indexFilter: "all", indexQuery: "",
+      ...loadState(), ...(urlLang ? { lang: urlLang } : {})
     };
 
-    const T2S_MAP = {"乾": "干", "亂": "乱", "亞": "亚", "來": "来", "係": "系", "個": "个", "佔": "占", "備": "备", "價": "价", "儲": "储", "內": "内", "兩": "两", "凍": "冻", "別": "别", "刪": "删", "剛": "刚", "動": "动", "務": "务", "區": "区", "協": "协", "參": "参", "員": "员", "單": "单", "嘆": "叹", "嚐": "尝", "嚴": "严", "園": "园", "圓": "圆", "圖": "图", "團": "团", "執": "执", "場": "场", "塊": "块", "壓": "压", "夠": "够", "夢": "梦", "學": "学", "宮": "宫", "實": "实", "寬": "宽", "寫": "写", "寵": "宠", "寶": "宝", "將": "将", "專": "专", "尋": "寻", "層": "层", "屬": "属", "峽": "峡", "島": "岛", "嶺": "岭", "帳": "帐", "帶": "带", "幾": "几", "廚": "厨", "廣": "广", "廳": "厅", "張": "张", "強": "强", "彈": "弹", "歸": "归", "後": "后", "復": "复", "愛": "爱", "態": "态", "戶": "户", "捨": "舍", "掃": "扫", "掛": "挂", "採": "采", "揀": "拣", "揚": "扬", "換": "换", "摺": "折", "擬": "拟", "擁": "拥", "斷": "断", "於": "于", "時": "时", "晝": "昼", "書": "书", "會": "会", "條": "条", "業": "业", "極": "极", "楽": "乐", "樂": "乐", "樓": "楼", "標": "标", "樣": "样", "機": "机", "橫": "横", "檔": "档", "檢": "检", "櫥": "橱", "歐": "欧", "歩": "步", "氣": "气", "決": "决", "況": "况", "淨": "净", "湊": "凑", "湯": "汤", "準": "准", "溫": "温", "滿": "满", "潯": "浔", "濃": "浓", "瀏": "浏", "為": "为", "烏": "乌", "無": "无", "熱": "热", "燈": "灯", "營": "营", "爾": "尔", "牆": "墙", "狀": "状", "現": "现", "環": "环", "畫": "画", "當": "当", "疊": "叠", "發": "发", "盜": "盗", "盞": "盏", "確": "确", "礎": "础", "禮": "礼", "稱": "称", "筆": "笔", "節": "节", "簡": "简", "約": "约", "紅": "红", "納": "纳", "紙": "纸", "級": "级", "細": "细", "終": "终", "絲": "丝", "經": "经", "綠": "绿", "維": "维", "網": "网", "綿": "绵", "緊": "紧", "線": "线", "繡": "绣", "繪": "绘", "羅": "罗", "聖": "圣", "聽": "听", "腦": "脑", "腳": "脚", "臉": "脸", "與": "与", "舊": "旧", "芸": "艺", "莊": "庄", "華": "华", "著": "着", "蓮": "莲", "蔥": "葱", "藍": "蓝", "藝": "艺", "螢": "萤", "術": "术", "衝": "冲", "補": "补", "裝": "装", "製": "制", "複": "复", "見": "见", "視": "视", "親": "亲", "覺": "觉", "覽": "览", "觸": "触", "訂": "订", "計": "计", "訊": "讯", "記": "记", "訪": "访", "設": "设", "註": "注", "試": "试", "該": "该", "誌": "志", "認": "认", "誕": "诞", "說": "说", "調": "调", "請": "请", "諾": "诺", "講": "讲", "證": "证", "議": "议", "讀": "读", "變": "变", "貪": "贪", "買": "买", "費": "费", "貼": "贴", "資": "资", "購": "购", "賽": "赛", "趕": "赶", "跡": "迹", "車": "车", "軟": "软", "較": "较", "載": "载", "輝": "辉", "輪": "轮", "輸": "输", "轉": "转", "農": "农", "這": "这", "進": "进", "遊": "游", "過": "过", "達": "达", "遞": "递", "遠": "远", "遲": "迟", "選": "选", "還": "还", "邊": "边", "銅": "铜", "鋪": "铺", "錢": "钱", "錦": "锦", "錯": "错", "録": "录", "鍊": "链", "鍋": "锅", "鍵": "键", "鍾": "钟", "鏡": "镜", "鐘": "钟", "鐵": "铁", "長": "长", "門": "门", "閃": "闪", "閉": "闭", "開": "开", "間": "间", "關": "关", "陣": "阵", "陽": "阳", "隊": "队", "際": "际", "隨": "随", "隻": "只", "雙": "双", "離": "离", "電": "电", "靈": "灵", "靚": "靓", "靜": "静", "頁": "页", "頂": "顶", "項": "项", "順": "顺", "須": "须", "預": "预", "頭": "头", "顯": "显", "風": "风", "飯": "饭", "飲": "饮", "飽": "饱", "飾": "饰", "餅": "饼", "館": "馆", "馬": "马", "駝": "驼", "騰": "腾", "體": "体", "鬆": "松", "鬧": "闹", "鮮": "鲜", "麵": "面", "黃": "黄", "點": "点", "裏": "里", "裡": "里", "臺": "台", "週": "周", "盧": "卢", "賣": "卖", "億": "亿", "萬": "万", "號": "号", "國": "国", "語": "语", "話": "话", "東": "东", "對": "对", "應": "应", "從": "从", "讓": "让", "給": "给", "嗎": "吗", "麼": "么", "們": "们", "沒": "没", "飛": "飞", "銀": "银", "儀": "仪", "啟": "启", "艦": "舰", "艙": "舱", "郵": "邮", "陸": "陆", "險": "险", "灣": "湾", "鯨": "鲸", "鵝": "鹅", "鳥": "鸟", "鳴": "鸣", "濕": "湿", "輻": "辐", "匯": "汇", "銳": "锐", "緩": "缓", "駛": "驶", "纜": "缆", "錨": "锚", "礫": "砾", "碼": "码", "築": "筑", "種": "种", "總": "总", "結": "结", "歡": "欢", "舉": "举", "棄": "弃", "曬": "晒", "盡": "尽", "歷": "历", "棲": "栖", "塵": "尘", "縫": "缝", "褲": "裤", "襪": "袜", "絨": "绒", "護": "护", "膚": "肤", "塗": "涂", "藥": "药", "暈": "晕", "勵": "励", "圍": "围", "欄": "栏", "桿": "杆", "櫃": "柜", "領": "领", "贈": "赠", "類": "类", "魚": "鱼", "鄰": "邻", "檯": "台", "籬": "篱", "暢": "畅", "絕": "绝", "連": "连", "續": "续", "錄": "录", "釋": "释", "響": "响", "麗": "丽", "統": "统", "織": "织", "獨": "独", "優": "优", "勢": "势", "衛": "卫", "潔": "洁", "聯": "联", "絡": "络", "紀": "纪", "慣": "惯", "暫": "暂", "僅": "仅", "構": "构", "測": "测", "產": "产", "異": "异", "監": "监", "眾": "众", "穩": "稳", "窩": "窝", "競": "竞", "範": "范", "籌": "筹", "簽": "签", "糧": "粮", "純": "纯", "紛": "纷", "組": "组", "綜": "综", "練": "练", "編": "编", "締": "缔", "緣": "缘", "縮": "缩", "績": "绩", "繞": "绕", "繩": "绳", "繫": "系", "繼": "继", "習": "习", "聲": "声", "職": "职", "脫": "脱", "臘": "腊", "艱": "艰", "豔": "艳", "葉": "叶", "蓋": "盖", "蔣": "蒋", "處": "处", "襲": "袭", "規": "规", "觀": "观", "討": "讨", "許": "许", "論": "论", "評": "评", "識": "识", "訴": "诉", "詞": "词", "詩": "诗", "詳": "详", "誤": "误", "誰": "谁", "課": "课", "談": "谈", "諒": "谅", "諸": "诸", "謀": "谋", "謂": "谓", "謝": "谢", "讚": "赞", "豐": "丰", "負": "负", "財": "财", "貢": "贡", "貧": "贫", "貨": "货", "貫": "贯", "責": "责", "貴": "贵", "貸": "贷", "貿": "贸", "賀": "贺", "賞": "赏", "賢": "贤", "質": "质", "賭": "赌", "賴": "赖", "賺": "赚", "贊": "赞", "贏": "赢", "趙": "赵", "踐": "践", "躍": "跃", "軌": "轨", "軍": "军", "軒": "轩", "軸": "轴", "輔": "辅", "輕": "轻", "輛": "辆", "輩": "辈", "輯": "辑", "辦": "办", "辭": "辞", "運": "运", "違": "违", "遙": "遥", "適": "适", "遷": "迁", "遺": "遗", "邁": "迈", "邏": "逻", "鄉": "乡", "鄭": "郑", "醫": "医", "針": "针", "釣": "钓", "鈣": "钙", "鈍": "钝", "鈔": "钞", "鋼": "钢", "欽": "钦", "錫": "锡", "鎖": "锁", "鎮": "镇", "鑑": "鉴", "閏": "闰", "閒": "闲", "閘": "闸", "閣": "阁", "閱": "阅", "闊": "阔", "陰": "阴", "陳": "陈", "階": "阶", "隱": "隐", "雜": "杂", "雞": "鸡", "難": "难", "雲": "云", "霧": "雾", "頑": "顽", "頒": "颁", "頓": "顿", "頗": "颇", "頻": "频", "顆": "颗", "題": "题", "額": "额", "顏": "颜", "願": "愿", "顧": "顾", "飄": "飘", "養": "养", "餘": "余", "駐": "驻", "駕": "驾", "驗": "验", "驚": "惊", "驛": "驿", "髮": "发", "鬱": "郁", "魯": "鲁", "鳳": "凤", "鴨": "鸭", "鴻": "鸿", "鹽": "盐", "麥": "麦", "黨": "党", "齊": "齐", "齡": "龄", "龍": "龙", "龜": "龟", "並": "并", "佈": "布", "側": "侧", "傳": "传", "傾": "倾", "償": "偿", "則": "则", "厭": "厌", "報": "报", "壯": "壮", "師": "师", "帰": "归", "幫": "帮", "憶": "忆", "搖": "摇", "擊": "击", "擺": "摆", "攝": "摄", "攤": "摊", "枱": "台", "檳": "槟", "權": "权", "氷": "冰", "涼": "凉", "潛": "潜", "潤": "润", "澱": "淀", "灘": "滩", "獲": "获", "療": "疗", "癒": "愈", "簾": "帘", "緯": "纬", "臨": "临", "蘭": "兰", "覓": "觅", "諗": "谂", "謹": "谨", "銜": "衔", "頸": "颈", "驟": "骤", "睜": "睁", "懶": "懒", "噴": "喷", "濺": "溅", "顫": "颤", "緻": "致", "殘": "残", "膠": "胶", "捲": "卷", "韻": "韵", "蝕": "蚀", "銷": "销", "瞇": "眯", "綁": "绑", "吶": "呐", "慶": "庆", "夾": "夹"};
+    const T2S_MAP = {"乾":"干","亂":"乱","亞":"亚","來":"来","係":"系","個":"个","佔":"占","備":"备","價":"价","儲":"储","內":"内","兩":"两","凍":"冻","別":"别","刪":"删","剛":"刚","動":"动","務":"务","區":"区","協":"协","參":"参","員":"员","單":"单","嘆":"叹","嚐":"尝","嚴":"严","園":"园","圓":"圆","圖":"图","團":"团","執":"执","場":"场","塊":"块","壓":"压","夠":"够","夢":"梦","學":"学","宮":"宫","實":"实","寬":"宽","寫":"写","寵":"宠","寶":"宝","將":"将","專":"专","尋":"寻","層":"层","屬":"属","峽":"峡","島":"岛","嶺":"岭","帳":"帐","帶":"带","幾":"几","廚":"厨","廣":"广","廳":"厅","張":"张","強":"强","彈":"弹","歸":"归","後":"后","復":"复","愛":"爱","態":"态","戶":"户","捨":"舍","掃":"扫","掛":"挂","採":"采","揀":"拣","揚":"扬","換":"换","摺":"折","擬":"拟","擁":"拥","斷":"断","於":"于","時":"时","晝":"昼","書":"书","會":"会","條":"条","業":"业","極":"极","楽":"乐","樂":"乐","樓":"楼","標":"标","樣":"样","機":"机","橫":"横","檔":"档","檢":"检","櫥":"橱","歐":"欧","歩":"步","氣":"气","決":"决","況":"况","淨":"净","湊":"凑","湯":"汤","準":"准","溫":"温","滿":"满","潯":"浔","濃":"浓","瀏":"浏","為":"为","烏":"乌","無":"无","熱":"热","燈":"灯","營":"营","爾":"尔","牆":"墙","狀":"状","現":"现","環":"环","畫":"画","當":"当","疊":"叠","發":"发","盜":"盗","盞":"盏","確":"确","礎":"础","禮":"礼","稱":"称","筆":"笔","節":"节","簡":"简","約":"约","紅":"红","納":"纳","紙":"纸","級":"级","細":"细","終":"终","絲":"丝","經":"经","綠":"绿","維":"维","網":"网","綿":"绵","緊":"紧","線":"线","繡":"绣","繪":"绘","羅":"罗","聖":"圣","聽":"听","腦":"脑","腳":"脚","臉":"脸","與":"与","舊":"旧","芸":"艺","莊":"庄","華":"华","著":"着","蓮":"莲","蔥":"葱","藍":"蓝","藝":"艺","螢":"萤","術":"术","衝":"冲","補":"补","裝":"装","製":"制","複":"复","見":"见","視":"视","親":"亲","覺":"觉","覽":"览","觸":"触","訂":"订","計":"计","訊":"讯","記":"记","訪":"访","設":"设","註":"注","試":"试","該":"该","誌":"志","認":"认","誕":"诞","說":"说","調":"调","請":"请","諾":"诺","講":"讲","證":"证","議":"议","讀":"读","變":"变","貪":"贪","買":"买","費":"费","貼":"贴","資":"资","購":"购","賽":"赛","趕":"赶","跡":"迹","車":"车","軟":"软","較":"较","載":"载","輝":"辉","輪":"轮","輸":"输","轉":"转","農":"农","這":"这","進":"进","遊":"游","過":"过","達":"达","遞":"递","遠":"远","遲":"迟","選":"选","還":"还","邊":"边","銅":"铜","鋪":"铺","錢":"钱","錦":"锦","錯":"错","録":"录","鍊":"链","鍋":"锅","鍵":"键","鍾":"钟","鏡":"镜","鐘":"钟","鐵":"铁","長":"长","門":"门","閃":"闪","閉":"闭","開":"开","間":"间","關":"关","陣":"阵","陽":"阳","隊":"队","際":"际","隨":"随","隻":"只","雙":"双","離":"离","電":"电","靈":"灵","靚":"靓","靜":"静","頁":"页","頂":"顶","項":"项","順":"顺","須":"须","預":"预","頭":"头","顯":"显","風":"风","飯":"饭","飲":"饮","飽":"饱","飾":"饰","餅":"饼","館":"馆","馬":"马","駝":"驼","騰":"腾","體":"体","鬆":"松","鬧":"闹","鮮":"鲜","麵":"面","黃":"黄","點":"点","裏":"里","裡":"里","臺":"台","週":"周","盧":"卢","賣":"卖","億":"亿","萬":"万","號":"号","國":"国","語":"语","話":"话","東":"东","對":"对","應":"应","從":"从","讓":"让","給":"给","嗎":"吗","麼":"么","們":"们","沒":"没","飛":"飞","銀":"银","儀":"仪","啟":"启","艦":"舰","艙":"舱","郵":"邮","陸":"陆","險":"险","灣":"湾","鯨":"鲸","鵝":"鹅","鳥":"鸟","鳴":"鸣","濕":"湿","輻":"辐","匯":"汇","銳":"锐","緩":"缓","駛":"驶","纜":"缆","錨":"锚","礫":"砾","碼":"码","築":"筑","種":"种","總":"总","結":"结","歡":"欢","舉":"举","棄":"弃","曬":"晒","盡":"尽","歷":"历","棲":"栖","塵":"尘","縫":"缝","褲":"裤","襪":"袜","絨":"绒","護":"护","膚":"肤","塗":"涂","藥":"药","暈":"晕","勵":"励","圍":"围","欄":"栏","桿":"杆","櫃":"柜","領":"领","贈":"赠","類":"类","魚":"鱼","鄰":"邻","檯":"台","籬":"篱","暢":"畅","絕":"绝","連":"连","續":"续","錄":"录","釋":"释","響":"响","麗":"丽","統":"统","織":"织","獨":"独","優":"优","勢":"势","衛":"卫","潔":"洁","聯":"联","絡":"络","紀":"纪","慣":"惯","暫":"暂","僅":"仅","構":"构","測":"测","產":"产","異":"异","監":"监","眾":"众","穩":"稳","窩":"窝","競":"竞","範":"范","籌":"筹","簽":"签","糧":"粮","純":"纯","紛":"纷","組":"组","綜":"综","練":"练","編":"编","締":"缔","緣":"缘","縮":"缩","績":"绩","繞":"绕","繩":"绳","繫":"系","繼":"继","習":"习","聲":"声","職":"职","脫":"脱","臘":"腊","艱":"艰","豔":"艳","葉":"叶","蓋":"盖","蔣":"蒋","處":"处","襲":"袭","規":"规","觀":"观","討":"讨","許":"许","論":"论","評":"评","識":"识","訴":"诉","詞":"词","詩":"诗","詳":"详","誤":"误","誰":"谁","課":"课","談":"谈","諒":"谅","諸":"诸","謀":"谋","謂":"谓","謝":"谢","讚":"赞","豐":"丰","負":"负","財":"财","貢":"贡","貧":"贫","貨":"货","貫":"贯","責":"责","貴":"贵","貸":"贷","貿":"贸","賀":"贺","賞":"赏","賢":"贤","質":"质","賭":"赌","賴":"赖","賺":"赚","贊":"赞","贏":"赢","趙":"赵","踐":"践","躍":"跃","軌":"轨","軍":"军","軒":"轩","軸":"轴","輔":"辅","輕":"轻","輛":"辆","輩":"辈","輯":"辑","辦":"办","辭":"辞","運":"运","違":"违","遙":"遥","適":"适","遷":"迁","遺":"遗","邁":"迈","邏":"逻","鄉":"乡","鄭":"郑","醫":"医","針":"针","釣":"钓","鈣":"钙","鈍":"钝","鈔":"钞","鋼":"钢","欽":"钦","錫":"锡","鎖":"锁","鎮":"镇","鑑":"鉴","閏":"闰","閒":"闲","閘":"闸","閣":"阁","閱":"阅","闊":"阔","陰":"阴","陳":"陈","階":"阶","隱":"隐","雜":"杂","雞":"鸡","難":"难","雲":"云","霧":"雾","頑":"顽","頒":"颁","頓":"顿","頗":"颇","頻":"频","顆":"颗","題":"题","額":"额","顏":"颜","願":"愿","顧":"顾","飄":"飘","養":"养","餘":"余","駐":"驻","駕":"驾","驗":"验","驚":"惊","驛":"驿","髮":"发","鬱":"郁","魯":"鲁","鳳":"凤","鴨":"鸭","鴻":"鸿","鹽":"盐","麥":"麦","黨":"党","齊":"齐","齡":"龄","龍":"龙","龜":"龟","並":"并","佈":"布","側":"侧","傳":"传","傾":"倾","償":"偿","則":"则","厭":"厌","報":"报","壯":"壮","師":"师","帰":"归","幫":"帮","憶":"忆","搖":"摇","擊":"击","擺":"摆","攝":"摄","攤":"摊","枱":"台","檳":"槟","權":"权","氷":"冰","涼":"凉","潛":"潜","潤":"润","澱":"淀","灘":"滩","獲":"获","療":"疗","癒":"愈","簾":"帘","緯":"纬","臨":"临","蘭":"兰","覓":"觅","諗":"谂","謹":"谨","銜":"衔","頸":"颈","驟":"骤","睜":"睁","懶":"懒","噴":"喷","濺":"溅","顫":"颤","緻":"致","殘":"残","膠":"胶","捲":"卷","韻":"韵","蝕":"蚀","銷":"销","瞇":"眯","綁":"绑","吶":"呐","慶":"庆","夾":"夹","傑":"杰","傷":"伤","劇":"剧","奮":"奋","導":"导","屜":"屉","帯":"带","庫":"库","彎":"弯","徑":"径","悶":"闷","愜":"惬","慮":"虑","慳":"悭","戀":"恋","戲":"戏","撳":"揿","擾":"扰","數":"数","晩":"晚","沖":"冲","狹":"狭","瘋":"疯","盤":"盘","聞":"闻","聳":"耸","脈":"脉","膽":"胆","興":"兴","褸":"褛","謐":"谧","趨":"趋","鋒":"锋","駁":"驳","騙":"骗","鰭":"鳍"};
 
     function toSC(str) {
       if (!str) return "";
-      let s = String(str)
-        .replace(/羅浮宮/g, "卢浮宫")
-        .replace(/罗浮宫/g, "卢浮宫")
-        .replace(/手帳/g, "手帐")
-        .replace(/支援/g, "支持");
+      let s = String(str).replace(/羅浮宮/g, "卢浮宫").replace(/罗浮宫/g, "卢浮宫").replace(/手帳/g, "手帐").replace(/支援/g, "支持");
       let out = "";
-      for (let i = 0; i < s.length; i++) {
-        out += T2S_MAP[s[i]] || s[i];
-      }
+      for (let i = 0; i < s.length; i++) out += T2S_MAP[s[i]] || s[i];
       return out;
     }
-
     function t(str) { return appState.lang === "sc" ? toSC(str) : String(str || ""); }
 
     const origTextMap = new WeakMap();
@@ -1188,8 +1209,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       let n;
       while ((n = walker.nextNode())) {
         if (!origTextMap.has(n)) origTextMap.set(n, n.nodeValue);
-        const orig = origTextMap.get(n);
-        n.nodeValue = isSC ? toSC(orig) : orig;
+        n.nodeValue = isSC ? toSC(origTextMap.get(n)) : origTextMap.get(n);
       }
       container.querySelectorAll("[placeholder], [title], [aria-label]").forEach(el => {
         ["placeholder", "title", "aria-label"].forEach(attr => {
@@ -1197,39 +1217,29 @@ Check your Browserslist config to be sure that your targets are set up correctly
           if (!v) return;
           const key = `data-tc-${attr}`;
           if (!el.hasAttribute(key)) el.setAttribute(key, v);
-          const orig = el.getAttribute(key);
-          el.setAttribute(attr, isSC ? toSC(orig) : orig);
+          el.setAttribute(attr, isSC ? toSC(el.getAttribute(key)) : el.getAttribute(key));
         });
       });
     }
 
-    // =========================================================================
-    // Toast, Copy & Lightbox
-    // =========================================================================
     let toastTimer = null;
     function showToast(msg) {
       const el = document.getElementById("toast");
       document.getElementById("toast-msg").textContent = t(msg);
-      document.getElementById("toast-action").classList.add("hidden");
-      el.classList.remove("hidden");
-      el.classList.add("flex");
+      el.classList.remove("hidden"); el.classList.add("flex");
       clearTimeout(toastTimer);
       toastTimer = setTimeout(() => { el.classList.add("hidden"); el.classList.remove("flex"); }, 2200);
     }
 
     async function copyText(text, label = "已複製") {
       try {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          await navigator.clipboard.writeText(text);
-        } else {
-          const ta = document.createElement("textarea");
-          ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+        if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(text);
+        else {
+          const ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
           document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
         }
         showToast(`${label}：${text}`);
-      } catch {
-        showToast("請長按手動複製");
-      }
+      } catch { showToast("請長按手動複製"); }
     }
 
     let lbPhotos = [], lbIndex = 0;
@@ -1238,8 +1248,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       lbIndex = Math.max(0, Math.min(lbPhotos.length - 1, index || 0));
       updateLightboxView();
       const lb = document.getElementById("lightbox");
-      lb.classList.remove("hidden");
-      lb.classList.add("flex");
+      lb.classList.remove("hidden"); lb.classList.add("flex");
     }
     function updateLightboxView() {
       if (!lbPhotos.length) return;
@@ -1252,108 +1261,87 @@ Check your Browserslist config to be sure that your targets are set up correctly
       document.getElementById("lightbox-prev").disabled = lbIndex === 0;
       document.getElementById("lightbox-next").disabled = lbIndex === lbPhotos.length - 1;
     }
-    function closeLightbox() {
-      const lb = document.getElementById("lightbox");
-      lb.classList.add("hidden");
-      lb.classList.remove("flex");
-    }
+    function closeLightbox() { const lb = document.getElementById("lightbox"); lb.classList.add("hidden"); lb.classList.remove("flex"); }
 
-    // =========================================================================
-    // Clean, Zero-Overlap Interactive Antarctica Route Map SVG
-    // =========================================================================
     function renderAntarcticaMapSvg() {
       return `
-        <div class="rounded border p-3.5" style="background: color-mix(in srgb, var(--polar-soft) 50%, var(--paper)); border-color: var(--line);">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span class="font-ui text-xs font-bold tracking-wider" style="color: var(--polar);">SILVER WIND 航線手繪圖 · WI261212010（點站點跳轉當日手記）</span>
-            <span class="font-ui text-[11px]" style="color: var(--ink2);">12/12 – 12/22</span>
+        <div class="rounded border p-3.5 space-y-2.5" style="background: color-mix(in srgb, var(--polar-soft) 50%, var(--paper)); border-color: var(--line);">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-ui text-xs font-bold tracking-wider" style="color: var(--polar);">SILVER WIND 航線手繪圖 · WI261212010</span>
+            <span class="font-ui text-xs" style="color: var(--ink2);">點站點睇手記 · 下方一鍵開 Google Maps</span>
           </div>
           <svg viewBox="0 0 640 250" class="w-full h-auto block" role="img" aria-label="Silver Wind 南極航線圖">
-            <rect x="0" y="0" width="640" height="250" rx="6" fill="var(--paper)" opacity="0.82" />
+            <rect x="0" y="0" width="640" height="250" rx="6" fill="var(--paper)" opacity="0.86" />
             <g stroke="var(--line)" stroke-width="0.6" stroke-dasharray="3 4" opacity="0.55">
               <line x1="0" y1="65" x2="640" y2="65" /><line x1="0" y1="130" x2="640" y2="130" /><line x1="0" y1="195" x2="640" y2="195" />
             </g>
-            <!-- Tierra del Fuego & Antarctica silhouettes -->
             <path d="M 195 0 L 295 0 L 310 24 L 265 40 L 210 30 Z" fill="var(--card)" stroke="var(--line)" stroke-width="1.2" />
             <path d="M 278 250 L 310 198 L 352 170 L 408 158 L 448 168 L 432 198 L 390 218 L 368 250 Z" fill="var(--card)" stroke="var(--polar)" stroke-width="1.3" opacity="0.85" />
             <ellipse cx="322" cy="148" rx="14" ry="5" fill="var(--card)" stroke="var(--polar)" stroke-width="1" />
-
-            <!-- Outbound solid / Return dashed -->
-            <path d="M 262 34 C 350 56, 430 85, 424 156 C 398 182, 355 202, 314 205 C 292 190, 296 164, 322 148"
-              fill="none" stroke="var(--polar)" stroke-width="2.2" stroke-linecap="round" />
-            <path d="M 322 148 C 258 118, 226 76, 262 34"
-              fill="none" stroke="var(--wine)" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round" />
-
-            <!-- Spacious, non-overlapping labels -->
+            <path d="M 262 34 C 350 56, 430 85, 424 156 C 398 182, 355 202, 314 205 C 292 190, 296 164, 322 148" fill="none" stroke="var(--polar)" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M 322 148 C 258 118, 226 76, 262 34" fill="none" stroke="var(--wine)" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round" />
             <g data-goto="1" class="cursor-pointer">
               <circle cx="262" cy="34" r="7" fill="var(--hanko)" stroke="var(--paper)" stroke-width="2" />
-              <text x="278" y="38" font-size="12.5" fill="var(--ink)" font-weight="700" font-family="sans-serif">① 12/12 &amp; 21–22 威廉斯港</text>
+              <text x="278" y="38" font-size="13" fill="var(--ink)" font-weight="700" font-family="sans-serif">① 12/12 &amp; 21–22 威廉斯港</text>
             </g>
             <g data-goto="2" class="cursor-pointer">
               <circle cx="388" cy="92" r="6" fill="var(--polar)" stroke="var(--paper)" stroke-width="2" />
-              <text x="404" y="96" font-size="12" fill="var(--polar)" font-weight="700" font-family="sans-serif">② 12/13–14 德雷克海峽</text>
+              <text x="404" y="96" font-size="12.5" fill="var(--polar)" font-weight="700" font-family="sans-serif">② 12/13–14 德雷克海峽</text>
             </g>
             <g data-goto="4" class="cursor-pointer">
               <circle cx="424" cy="156" r="7" fill="var(--polar)" stroke="var(--paper)" stroke-width="2" />
-              <text x="440" y="160" font-size="12.5" fill="var(--ink)" font-weight="700" font-family="sans-serif">③ 12/15 南極海峽</text>
+              <text x="440" y="160" font-size="13" fill="var(--ink)" font-weight="700" font-family="sans-serif">③ 12/15 南極海峽</text>
             </g>
             <g data-goto="5" class="cursor-pointer">
               <circle cx="314" cy="205" r="7.5" fill="var(--hanko)" stroke="var(--paper)" stroke-width="2" />
-              <text x="300" y="210" text-anchor="end" font-size="12.5" fill="var(--ink)" font-weight="700" font-family="sans-serif">④ 12/16–18 南極半島</text>
+              <text x="300" y="210" text-anchor="end" font-size="13" fill="var(--ink)" font-weight="700" font-family="sans-serif">④ 12/16–18 南極半島</text>
             </g>
             <g data-goto="8" class="cursor-pointer">
               <circle cx="322" cy="148" r="6.5" fill="var(--polar)" stroke="var(--paper)" stroke-width="2" />
-              <text x="302" y="152" text-anchor="end" font-size="12.5" fill="var(--ink)" font-weight="700" font-family="sans-serif">⑤ 12/19 南設得蘭群島</text>
+              <text x="302" y="152" text-anchor="end" font-size="13" fill="var(--ink)" font-weight="700" font-family="sans-serif">⑤ 12/19 南設得蘭群島</text>
             </g>
             <g data-goto="9" class="cursor-pointer">
-              <text x="234" y="98" text-anchor="end" font-size="11.5" fill="var(--wine)" font-weight="700" font-family="sans-serif">⑥ 12/20 北返</text>
+              <text x="234" y="98" text-anchor="end" font-size="12" fill="var(--wine)" font-weight="700" font-family="sans-serif">⑥ 12/20 北返</text>
             </g>
           </svg>
         </div>
       `;
     }
 
-    // =========================================================================
-    // Photo Card Renderer (NO loading="lazy" -> 100% immediate iOS Safari paint!)
-    // =========================================================================
     function renderPhotoCard(photo, albumKey, photoIdx) {
       const tapeClass = photo.tape === "dots" ? "washi-dots" : photo.tape === "sage" ? "washi-sage" : photo.tape === "polar" ? "washi-polar" : "washi-stripe";
       const isFilm = photo.kind === "film";
-      const frameClass = isFilm ? "frame-film" : photo.kind === "plain" ? "frame-plain" : "frame-polaroid";
+      const frameClass = isFilm ? "frame-film" : "frame-polaroid";
       const captionColor = isFilm ? "var(--film-ink)" : "var(--ink)";
       const tagColor = isFilm ? "var(--film-tag)" : "var(--wine)";
       const tagLabel = photo.tag || "AI 生成（以真人相為基礎）";
-
       return `
         <figure class="relative group">
-          <div class="flex justify-center -mb-2 relative z-10 pointer-events-none">
-            <div class="${tapeClass}"></div>
-          </div>
+          <div class="flex justify-center -mb-2 relative z-10 pointer-events-none"><div class="${tapeClass}"></div></div>
           <div class="${frameClass} rounded-sm overflow-hidden cursor-zoom-in" data-open-album="${albumKey}" data-open-idx="${photoIdx}">
             ${isFilm ? `<div class="film-sprockets mb-2">${"<span></span>".repeat(8)}</div>` : ""}
-            <div class="overflow-hidden rounded-[2px]" style="background: var(--card);">
+            <div class="overflow-hidden rounded-[2px] relative" style="background: var(--card);">
               <img src="${photo.src}" alt="${escapeHtml(photo.alt)}" decoding="async" class="w-full h-auto block object-cover transition duration-300 group-hover:scale-[1.015]" />
+              ${photo.frameNo ? `<span class="absolute bottom-1.5 right-2 font-ui text-xs px-1.5 py-0.5 rounded opacity-80" style="background: rgba(26,24,22,0.65); color: #F4EAE0;">${photo.frameNo}</span>` : ""}
             </div>
             ${isFilm ? `<div class="film-sprockets mt-2">${"<span></span>".repeat(8)}</div>` : ""}
             <figcaption class="mt-2.5 flex flex-wrap items-baseline justify-between gap-1.5">
               <span class="text-sm font-medium leading-snug" style="color: ${captionColor};">${photo.caption}</span>
-              <span class="font-ui text-[11px] tracking-wide" style="color: ${tagColor};">${tagLabel}</span>
+              <span class="font-ui text-xs tracking-wide" style="color: ${tagColor};">${tagLabel}</span>
             </figcaption>
           </div>
         </figure>
       `;
     }
 
-    function getHotelLabel() {
-      return (appState.hotelText || "").trim() || "待補";
-    }
+    function getHotelLabel() { return (appState.hotelText || "").trim() || "待補"; }
 
     function renderCoverPage() {
       const doneCount = BOOKINGS.filter(b => appState.bookings[b.id]).length;
       const packCount = PACKING_LIST.filter(p => appState.packing[p.id]).length;
 
-      const filmstripHtml = COVER_FILMSTRIP.map((item, idx) => `
-        <button type="button" data-goto="${item.goto}" class="shrink-0 w-36 sm:w-40 text-left rounded-sm border p-1.5 transition cursor-pointer hover:opacity-90 active:scale-[0.98]" style="background: var(--paper); border-color: var(--line); box-shadow: var(--shadow);">
+      const filmstripHtml = COVER_FILMSTRIP.map(item => `
+        <button type="button" data-goto="${item.goto}" class="shrink-0 w-36 sm:w-40 text-left rounded-sm border p-1.5 transition cursor-pointer hover:opacity-90 active:scale-[0.98]" style="background: var(--paper); border-color: var(--line); box-shadow: var(--photo-shadow);">
           <div class="w-full h-24 overflow-hidden rounded-[2px]" style="background: var(--card);">
             <img src="${item.src}" alt="${escapeHtml(item.label)}" decoding="async" class="w-full h-full object-cover block" />
           </div>
@@ -1361,18 +1349,27 @@ Check your Browserslist config to be sure that your targets are set up correctly
         </button>
       `).join("");
 
+      const quickMapsHtml = QUICK_GMAP_PINS.map(p => `
+        <a href="${gmapsUrl(p.q)}" target="_blank" rel="noopener noreferrer" class="gmap-pill shrink-0">
+          ${ICONS.pin} ${p.label}
+        </a>
+      `).join("");
+
       const bookingRows = BOOKINGS.map(b => {
         const checked = !!appState.bookings[b.id];
         return `
-          <div class="flex items-start gap-2.5 py-2 border-b last:border-b-0" style="border-color: color-mix(in srgb, var(--line) 70%, transparent);">
+          <div class="flex items-start gap-2.5 py-2.5 border-b last:border-b-0" style="border-color: color-mix(in srgb, var(--line) 70%, transparent);">
             <input type="checkbox" id="${b.id}" data-booking="${b.id}" ${checked ? "checked" : ""} class="mt-1 w-4 h-4 rounded cursor-pointer accent-[#7A1F2B] shrink-0" />
             <div class="min-w-0 flex-1">
-              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
                 <label for="${b.id}" class="text-sm font-semibold cursor-pointer ${checked ? "line-through opacity-55" : ""}" style="color: var(--ink);">
-                  <span class="font-ui text-[11px] font-bold mr-1 px-1.5 py-0.5 rounded" style="background: var(--card); color: var(--wine);">${b.date}</span>
+                  <span class="font-ui text-xs font-bold mr-1 px-1.5 py-0.5 rounded" style="background: var(--card); color: var(--wine);">${b.date}</span>
                   ${b.name}
                 </label>
-                <a href="${b.url}" target="_blank" rel="noopener noreferrer" class="font-ui text-xs underline inline-flex items-center gap-0.5 shrink-0" style="color: var(--wine);">官網 ${ICONS.ext}</a>
+                <div class="flex items-center gap-2.5 shrink-0 font-ui text-xs">
+                  <a href="${gmapsUrl(b.mapQuery)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 underline font-semibold" style="color: var(--map-fg);">${ICONS.pin} 地圖</a>
+                  <a href="${b.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 underline" style="color: var(--wine);">官網 ${ICONS.ext}</a>
+                </div>
               </div>
               <p class="font-ui text-xs mt-0.5 leading-relaxed" style="color: var(--ink2);">${b.price} · ${b.tip}</p>
             </div>
@@ -1384,7 +1381,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
         const checked = !!appState.packing[p.id];
         return `
           <label class="flex items-start gap-2 py-1.5 cursor-pointer text-xs sm:text-sm font-ui">
-            <input type="checkbox" data-pack="${p.id}" ${checked ? "checked" : ""} class="mt-0.5 w-4 h-4 accent-[#3E6B4F] shrink-0" />
+            <input type="checkbox" data-pack="${p.id}" ${checked ? "checked" : ""} class="mt-0.5 w-4 h-4 accent-[#3E6850] shrink-0" />
             <span class="${checked ? "line-through opacity-55" : ""}" style="color: var(--ink);">${p.label}</span>
           </label>
         `;
@@ -1404,19 +1401,21 @@ Check your Browserslist config to be sure that your targets are set up correctly
       `).join("");
 
       return `
-        <article class="page-section page-animate rounded border overflow-hidden" style="background: var(--paper); border-color: var(--ink2); box-shadow: var(--shadow);">
+        <article class="page-section page-animate book-sheet rounded overflow-hidden">
           <div class="h-1.5 w-full" style="background: linear-gradient(90deg, var(--polar), var(--ink2), var(--wine));"></div>
           <div class="flex flex-col md:flex-row">
-            <aside class="md:w-20 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2.5 md:py-8 border-b md:border-b-0 md:border-r" style="border-color: var(--line); background: color-mix(in srgb, var(--card) 45%, var(--paper));">
+            <aside class="spine-column spine-stitch md:w-20 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2.5 md:py-8 border-b md:border-b-0" style="border-color: var(--line);">
               <div class="spine-tategaki text-base md:text-2xl font-bold tracking-widest" style="color: var(--hanko);">二〇二六・南極與巴黎</div>
-              <div class="font-ui text-[11px] md:mt-6 tracking-widest uppercase" style="color: var(--ink2);">Vol. 4.0</div>
+              <div class="font-ui text-xs md:mt-6 tracking-widest uppercase" style="color: var(--ink2);">Vol. 5</div>
             </aside>
 
-            <div class="flex-1 p-5 sm:p-8 min-w-0 space-y-6">
+            <div class="flex-1 p-5 sm:p-8 min-w-0 space-y-6 relative">
+              <div class="hidden sm:block absolute top-3 right-3 rotate-90" style="color: var(--ink2);">${ICONS.corner}</div>
+
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
                 <div class="lg:col-span-6 space-y-5 min-w-0">
                   <div>
-                    <div class="font-ui text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase" style="color: var(--polar);">DAILY HANDWRITTEN DIARY ・ 2026.12.12 – 12.28</div>
+                    <div class="font-ui text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase" style="color: var(--polar);">HANDWRITTEN TRAVEL JOURNAL ・ 2026.12.12 – 12.28</div>
                     <h1 class="text-4xl sm:text-5xl font-bold mt-2 tracking-wide leading-tight" style="color: var(--ink);">芊潯の手帳</h1>
                     <p class="text-lg sm:text-xl mt-1 tracking-wider" style="color: var(--ink2);">由世界盡頭到花樣年華的十五日手記</p>
                     <div class="mt-3 flex flex-wrap items-center gap-2">
@@ -1425,21 +1424,22 @@ Check your Browserslist config to be sure that your targets are set up correctly
                     </div>
                   </div>
 
-                  <!-- Handwritten Cover Letter -->
                   <div class="handwrite-sheet">
                     <p>十二月要由世界最南端嘅威廉斯港出發，坐 Silver Wind 過德雷克海峽去南極睇冰山同企鵝，回程再順路停巴黎四日過聖誕。</p>
-                    <p>講真，由冰川雪地跳到花樣年華嘅巴黎冬日，點解可以咁夢幻呀。未出發先一頁一頁寫定十五日手寫預演，一路行一路對照，真好。</p>
-                    <div class="text-right text-base font-bold mt-1" style="color: var(--wine);">— 芊潯 寫於出發前</div>
+                    <p>講真，由冰川雪地跳到花樣年華嘅巴黎冬日，點解可以咁夢幻呀。未出發先一頁一頁寫定十五日手寫預演，每個地方仲扣齊 Google Maps 地標，真好。</p>
+                    <div class="text-right text-base font-bold mt-2" style="color: var(--wine);">
+                      — 芊潯 寫於出發前 <span class="sign-seal">芊</span>
+                    </div>
                   </div>
 
                   <div class="grid grid-cols-2 gap-2.5">
                     <button type="button" data-goto="1" class="touch-btn p-3 rounded border text-left cursor-pointer hover:opacity-90" style="background: var(--polar-soft); border-color: var(--polar);">
-                      <div class="font-ui text-[11px] font-bold" style="color: var(--polar);">第一篇 · 11 單日</div>
+                      <div class="font-ui text-xs font-bold" style="color: var(--polar);">第一篇 · 11 單日</div>
                       <div class="text-base font-bold mt-0.5" style="color: var(--ink);">翻開南極遠征 →</div>
                       <div class="font-ui text-xs mt-0.5" style="color: var(--ink2);">12/12 – 12/22</div>
                     </button>
                     <button type="button" data-goto="12" class="touch-btn p-3 rounded border text-left cursor-pointer hover:opacity-90" style="background: var(--warn-bg); border-color: var(--wine);">
-                      <div class="font-ui text-[11px] font-bold" style="color: var(--wine);">第二篇 · 4 單日</div>
+                      <div class="font-ui text-xs font-bold" style="color: var(--wine);">第二篇 · 4 單日</div>
                       <div class="text-base font-bold mt-0.5" style="color: var(--ink);">翻開巴黎冬日 →</div>
                       <div class="font-ui text-xs mt-0.5" style="color: var(--ink2);">12/25 – 12/28</div>
                     </button>
@@ -1448,30 +1448,33 @@ Check your Browserslist config to be sure that your targets are set up correctly
 
                 <div class="lg:col-span-6 space-y-4 min-w-0">
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    ${renderPhotoCard({
-                      src: PHOTOS.ANT_03_SOUND, kind: "polaroid", tape: "polar",
-                      tag: "第一篇 · 南極 12/12–22", caption: "12/15 · 南極海峽冰山大道自拍", alt: "南極海峽自拍"
-                    }, "cover", 0)}
-                    ${renderPhotoCard({
-                      src: PHOTOS.COVER, kind: "polaroid", tape: "stripe",
-                      tag: "第二篇 · 巴黎 12/25–28", caption: "12/25 16:57 · 聖心堂日落", alt: "聖心堂日落"
-                    }, "cover", 1)}
+                    ${renderPhotoCard({ src: PHOTOS.ANT_03_SOUND, kind: "polaroid", tape: "polar", frameNo: "03A", tag: "第一篇 · 南極", caption: "12/15 · 南極海峽冰山自拍", alt: "南極海峽自拍" }, "cover", 2)}
+                    ${renderPhotoCard({ src: PHOTOS.COVER, kind: "polaroid", tape: "stripe", frameNo: "10A", tag: "第二篇 · 巴黎", caption: "12/25 16:57 · 聖心堂日落", alt: "聖心堂日落" }, "cover", 6)}
                   </div>
                   ${renderAntarcticaMapSvg()}
                 </div>
               </div>
 
-              <!-- Instant Photo Preview Filmstrip (10 Trip Snapshots Visible Right on Cover!) -->
+              <!-- One-Tap Google Maps Quick Jump Bar -->
+              <section class="pt-4 border-t space-y-2.5" style="border-color: var(--line);">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h2 class="font-ui text-xs font-bold tracking-[0.16em] uppercase" style="color: var(--map-fg);">GOOGLE MAPS ・ 全程核心地標一鍵導航</h2>
+                  <button type="button" data-goto="${PAGE_LIST.length - 1}" class="font-ui text-xs font-semibold underline cursor-pointer" style="color: var(--wine);">睇全部 35 站地圖索引 →</button>
+                </div>
+                <div class="no-swipe flex items-center gap-2 overflow-x-auto pb-1">${quickMapsHtml}</div>
+              </section>
+
+              <!-- Photo Filmstrip Preview -->
               <section class="pt-4 border-t" style="border-color: var(--line);">
                 <div class="flex items-center justify-between gap-2 mb-2.5">
-                  <h2 class="font-ui text-xs font-bold tracking-[0.18em] uppercase" style="color: var(--ink2);">SNAPSHOT PREVIEW ・ 全程相簿預覽膠捲（左右滑動・點圖直達當日）</h2>
-                  <button type="button" data-open-album="cover" data-open-idx="0" class="font-ui text-xs font-semibold underline cursor-pointer shrink-0" style="color: var(--wine);">全螢幕瀏覽全部相片</button>
+                  <h2 class="font-ui text-xs font-bold tracking-[0.16em] uppercase" style="color: var(--ink2);">SNAPSHOT PREVIEW ・ 全程相簿預覽膠捲（點圖直達當日）</h2>
+                  <button type="button" data-open-album="cover" data-open-idx="0" class="font-ui text-xs font-semibold underline cursor-pointer shrink-0" style="color: var(--wine);">全螢幕睇全部相</button>
                 </div>
                 <div class="no-swipe flex items-stretch gap-3 overflow-x-auto pb-2">${filmstripHtml}</div>
               </section>
 
-              <!-- Practical Tools Row -->
-              <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 pt-2 border-t" style="border-color: var(--line);">
+              <!-- Practical Tools -->
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 pt-3 border-t" style="border-color: var(--line);">
                 <div class="lg:col-span-7 min-w-0">
                   <section class="rounded border p-4" style="background: color-mix(in srgb, var(--bg) 60%, var(--paper)); border-color: var(--line);">
                     <div class="flex items-center justify-between gap-2 pb-2 mb-1 border-b" style="border-color: var(--line);">
@@ -1485,7 +1488,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
                   <div class="no-print rounded border p-3.5 space-y-2" style="background: color-mix(in srgb, var(--card) 45%, var(--paper)); border-color: var(--line);">
                     <div class="flex items-center justify-between gap-2">
                       <label for="hotel-input" class="font-ui text-xs font-bold inline-flex items-center gap-1" style="color: var(--ink2);">${ICONS.hotel} 我的巴黎酒店（同步 4 日）</label>
-                      <span id="hotel-saved-badge" class="font-ui text-[11px]" style="color: var(--wine);">${appState.hotelText ? "已同步" : "待補"}</span>
+                      <span id="hotel-saved-badge" class="font-ui text-xs" style="color: var(--wine);">${appState.hotelText ? "已同步" : "待補"}</span>
                     </div>
                     <input id="hotel-input" type="text" value="${escapeHtml(appState.hotelText)}" placeholder="例如：Hôtel X · M4 Saint-Germain"
                       class="w-full rounded border px-3 py-2 font-ui text-sm focus:outline-none"
@@ -1519,18 +1522,19 @@ Check your Browserslist config to be sure that your targets are set up correctly
       const stopsHtml = day.stops.map(s => {
         let detail = s.detail || "";
         if (s.isHotel && hotelLabel !== "待補") detail = detail.replace("待補", hotelLabel);
+        const mapHref = gmapsUrl(s.mapQuery || day.mapQuery || s.title);
         return `
-          <div class="py-2 border-b last:border-b-0 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1" style="border-color: color-mix(in srgb, var(--line) 70%, transparent);">
+          <div class="py-2.5 border-b last:border-b-0 flex flex-col sm:flex-row sm:items-center justify-between gap-2" style="border-color: color-mix(in srgb, var(--line) 70%, transparent);">
             <div class="min-w-0">
               <span class="font-ui text-xs font-bold mr-2 tabular-nums" style="color: ${accentColor};">${s.time}</span>
               ${s.url ? `<a href="${s.url}" target="_blank" rel="noopener noreferrer" class="font-bold underline underline-offset-2 text-sm sm:text-base" style="color: var(--ink);">${s.title}</a>` : `<span class="font-bold text-sm sm:text-base" style="color: var(--ink);">${s.title}</span>`}
-              ${s.urgent ? `<span class="font-ui text-[11px] font-semibold px-1.5 py-0.5 rounded ml-1.5" style="background: var(--warn-bg); color: var(--hanko);">${s.urgent}</span>` : ""}
+              ${s.urgent ? `<span class="font-ui text-xs font-semibold px-1.5 py-0.5 rounded ml-1.5" style="background: var(--warn-bg); color: var(--hanko);">${s.urgent}</span>` : ""}
               <div class="font-ui text-xs mt-0.5 leading-relaxed" style="color: var(--ink2);">${formatMetroBadges(detail)}</div>
             </div>
-            <div class="flex items-center gap-2.5 shrink-0 font-ui text-xs pt-0.5">
-              ${s.mapQuery ? `<a href="${gmapsUrl(s.mapQuery)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 underline" style="color: var(--ink2);">${ICONS.pin} 地圖</a>` : ""}
-              ${s.copyAddr ? `<button type="button" data-copy-text="${escapeHtml(s.copyAddr)}" class="inline-flex items-center gap-0.5 underline cursor-pointer" style="color: var(--ink);">${ICONS.copy} 地址</button>` : ""}
-              ${s.url ? `<a href="${s.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 underline" style="color: var(--wine);">${ICONS.ext} 官網</a>` : ""}
+            <div class="flex flex-wrap items-center gap-2 shrink-0 font-ui text-xs">
+              <a href="${mapHref}" target="_blank" rel="noopener noreferrer" class="gmap-pill">${ICONS.pin} Google Maps</a>
+              ${s.copyAddr ? `<button type="button" data-copy-text="${escapeHtml(s.copyAddr)}" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border cursor-pointer" style="border-color: var(--line); color: var(--ink); background: var(--paper);">${ICONS.copy} 地址</button>` : ""}
+              ${s.url ? `<a href="${s.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border" style="border-color: var(--line); color: var(--wine); background: var(--paper);">${ICONS.ext} 官網</a>` : ""}
             </div>
           </div>
         `;
@@ -1541,39 +1545,47 @@ Check your Browserslist config to be sure that your targets are set up correctly
         : (day.sketch && SKETCHES[day.sketch] ? SKETCHES[day.sketch] : "");
 
       return `
-        <article class="page-section page-animate rounded border overflow-hidden" style="background: var(--paper); border-color: ${isPolar ? "var(--polar)" : "var(--ink2)"}; box-shadow: var(--shadow);">
+        <article class="page-section page-animate book-sheet ${isPolar ? "book-sheet-polar" : ""} rounded overflow-hidden">
           <div class="seigaiha-bar"></div>
           <div class="flex flex-col md:flex-row">
-            <aside class="md:w-16 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2 md:py-7 border-b md:border-b-0 md:border-r" style="border-color: var(--line); background: color-mix(in srgb, ${isPolar ? "var(--polar-soft)" : "var(--card)"} 55%, var(--paper));">
+            <aside class="spine-column ${isPolar ? "spine-column-polar" : ""} spine-stitch md:w-16 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2 md:py-7 border-b md:border-b-0" style="border-color: var(--line);">
               <div class="spine-tategaki text-sm md:text-xl font-bold tracking-widest" style="color: ${isPolar ? "var(--polar)" : "var(--hanko)"};">${day.spine}</div>
               <div class="font-ui text-xs md:mt-5 font-semibold" style="color: var(--ink2);">${day.id}</div>
             </aside>
 
-            <div class="flex-1 p-4 sm:p-7 space-y-6 min-w-0">
-              <!-- Handwritten Diary Date Header -->
-              <div class="flex flex-wrap items-start justify-between gap-3 pb-4 border-b" style="border-color: var(--line);">
+            <div class="flex-1 p-4 sm:p-7 space-y-6 min-w-0 relative">
+              <div class="hidden sm:block absolute top-3 right-3 rotate-90" style="color: ${isPolar ? "var(--polar)" : "var(--ink2)"};">${ICONS.corner}</div>
+
+              <!-- Day Header with Direct Google Maps Location & GPS Coordinate Seal -->
+              <div class="pb-4 border-b space-y-3" style="border-color: var(--line);">
                 <div class="flex items-start gap-3.5 min-w-0">
                   <div class="hanko-date ${isPolar ? "hanko-polar" : ""}">
-                    <span class="text-[11px] font-semibold">${day.month}</span>
+                    <span class="text-xs font-semibold">${day.month}</span>
                     <span class="text-xl font-bold">${day.dayNum}</span>
                   </div>
-                  <div class="min-w-0">
+                  <div class="min-w-0 flex-1">
                     <div class="flex flex-wrap items-center gap-2 font-ui text-xs">
                       <span class="font-bold px-2 py-0.5 rounded" style="background: ${isPolar ? "var(--polar-soft)" : "var(--card)"}; color: ${accentColor};">${isPolar ? "南極遠征篇" : "巴黎冬日篇"}</span>
                       <span class="font-bold tracking-wider" style="color: ${accentColor};">2026.${day.id.replace("/", ".")} · ${day.weekday}</span>
                       <span class="preview-stamp">行前預演</span>
                     </div>
                     <h2 class="text-2xl sm:text-3xl font-bold mt-1.5 leading-snug" style="color: var(--ink);">${day.title}</h2>
-                    <div class="font-ui text-xs mt-1.5 flex flex-wrap gap-x-3 gap-y-1" style="color: var(--ink2);">
-                      <span>地點：${day.place}</span>
-                      <span>·</span>
-                      <span>氣候：${day.weather}</span>
+                    <div class="mt-2 flex flex-wrap items-center gap-2">
+                      <a href="${gmapsUrl(day.mapQuery)}" target="_blank" rel="noopener noreferrer" class="coord-stamp">
+                        ${ICONS.pin} ${day.place}（${day.coords}）· 開啟 Google Maps
+                      </a>
+                      ${day.fullRouteUrl ? `
+                        <a href="${day.fullRouteUrl}" target="_blank" rel="noopener noreferrer" class="coord-stamp" style="background: var(--warn-bg); border-color: var(--wine); color: var(--wine);">
+                          ${ICONS.route} 一鍵串連當日 Google Maps 路線
+                        </a>
+                      ` : ""}
+                      <span class="font-ui text-xs" style="color: var(--ink2);">氣候：${day.weather}</span>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <!-- Main Handwritten Diary Spread: Ruled Letter + Polaroids/Sketch -->
+              <!-- Handwritten Diary Spread -->
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                 <div class="lg:col-span-7 space-y-4 min-w-0">
                   <div class="flex items-center gap-1.5 font-ui text-xs font-bold tracking-[0.18em] uppercase" style="color: ${accentColor};">
@@ -1581,10 +1593,11 @@ Check your Browserslist config to be sure that your targets are set up correctly
                   </div>
                   <div class="handwrite-sheet">
                     ${diaryParagraphs}
-                    <div class="text-right text-base font-bold mt-3" style="color: ${accentColor};">— 芊潯 · ${day.id} 夜</div>
+                    <div class="text-right text-base font-bold mt-3" style="color: ${accentColor};">
+                      — 芊潯 · ${day.id} 夜 <span class="sign-seal">芊</span>
+                    </div>
                   </div>
 
-                  <!-- Memo & Reflection Margin Cards -->
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
                     <div class="p-3.5 rounded border" style="background: color-mix(in srgb, var(--card) 55%, var(--paper)); border-color: var(--line);">
                       <div class="font-ui text-xs font-bold tracking-widest mb-1" style="color: var(--ink2);">今日のメモ</div>
@@ -1597,29 +1610,26 @@ Check your Browserslist config to be sure that your targets are set up correctly
                   </div>
                 </div>
 
-                <!-- Right Column: Taped Photos or Fountain-Pen Sketch -->
                 <div class="lg:col-span-5 space-y-5 min-w-0">
                   ${visualColumnHtml}
                 </div>
               </div>
 
-              <!-- Compact Collapsible Daily Practical Card (keeps diary clean while preserving 100% facts/links!) -->
-              <details class="rounded border p-3.5" style="background: color-mix(in srgb, var(--bg) 65%, var(--paper)); border-color: var(--line);" open>
+              <!-- Daily Stops + Google Maps Card -->
+              <details class="rounded border p-4" style="background: color-mix(in srgb, var(--bg) 65%, var(--paper)); border-color: var(--line);" open>
                 <summary class="font-ui text-xs sm:text-sm font-bold cursor-pointer select-none" style="color: var(--ink);">
-                  今日小行程與出發前小提醒（時間・交通・官網・地圖）
+                  今日逐站 Google Maps 導航與出發前小提醒（共 ${day.stops.length} 站）
                 </summary>
                 <div class="mt-3 pt-2 border-t space-y-3" style="border-color: var(--line);">
                   <div>${stopsHtml}</div>
                   <div class="rounded border-l-4 p-3 font-ui text-xs sm:text-sm space-y-1" style="background: var(--warn-bg); border-color: var(--warn-border); color: var(--ink);">
                     <div class="font-bold" style="color: var(--hanko);">出發前小提醒</div>
-                    <ul class="list-disc pl-5 space-y-1">
-                      ${day.tips.map(tp => `<li>${tp}</li>`).join("")}
-                    </ul>
+                    <ul class="list-disc pl-5 space-y-1">${day.tips.map(tp => `<li>${tp}</li>`).join("")}</ul>
                   </div>
                 </div>
               </details>
 
-              <!-- Real-Trip Handwritten Space (saved to localStorage) -->
+              <!-- Real-Trip Handwritten Space -->
               <details class="no-print rounded border p-3.5" style="background: var(--bg); border-color: var(--line);">
                 <summary class="font-ui text-xs sm:text-sm font-semibold cursor-pointer select-none" style="color: var(--ink2);">
                   真實出發後親筆補記（自動儲存）<span id="real-note-status">${savedNote ? " · 已自動儲存" : ""}</span>
@@ -1657,22 +1667,22 @@ Check your Browserslist config to be sure that your targets are set up correctly
         const isBook = item.flags.includes("book");
         const fullAddr = isPolar ? item.addr : `${item.addr}, Paris`;
         return `
-          <div class="p-3.5 rounded border flex flex-col sm:flex-row sm:items-center justify-between gap-2 ${isClosed ? "opacity-55" : ""}" style="background: var(--paper); border-color: var(--line);">
+          <div class="p-3.5 rounded border flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 ${isClosed ? "opacity-55" : ""}" style="background: var(--paper); border-color: var(--line);">
             <div class="min-w-0 space-y-0.5">
               <div class="flex flex-wrap items-center gap-1.5">
-                <span class="font-ui text-[11px] font-bold px-1.5 py-0.5 rounded" style="background: ${isPolar ? "var(--polar-soft)" : "var(--card)"}; color: ${isPolar ? "var(--polar)" : "var(--wine)"};">${item.day}</span>
-                <span class="font-ui text-[11px] px-1.5 py-0.5 rounded border" style="border-color: var(--line); color: var(--ink2);">${item.cat}</span>
+                <span class="font-ui text-xs font-bold px-1.5 py-0.5 rounded" style="background: ${isPolar ? "var(--polar-soft)" : "var(--card)"}; color: ${isPolar ? "var(--polar)" : "var(--wine)"};">${item.day}</span>
+                <span class="font-ui text-xs px-1.5 py-0.5 rounded border" style="border-color: var(--line); color: var(--ink2);">${item.cat}</span>
                 <span class="text-base font-bold ${isClosed ? "line-through" : ""}" style="color: var(--ink);">${item.name}</span>
               </div>
               <div class="font-ui text-xs" style="color: var(--ink2);">${item.area} · ${item.addr}</div>
               <div class="font-ui text-xs" style="color: var(--ink);">時間：${item.hours}</div>
             </div>
             <div class="flex flex-wrap sm:flex-col items-start sm:items-end gap-1.5 shrink-0">
-              <span class="font-ui text-[11px] font-semibold px-2 py-0.5 rounded" style="background: ${isPending || isBook ? "var(--warn-bg)" : "var(--card)"}; color: ${isPending || isBook ? "var(--hanko)" : "var(--ink2)"};">${item.status}</span>
-              <div class="flex items-center gap-3 font-ui text-xs">
-                <a href="${gmapsUrl(item.name + ' ' + item.addr)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 underline" style="color: var(--ink2);">${ICONS.pin} 地圖</a>
-                <button type="button" data-copy-text="${escapeHtml(fullAddr)}" class="inline-flex items-center gap-0.5 underline cursor-pointer" style="color: var(--ink);">${ICONS.copy} 地址</button>
-                ${item.url ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 underline" style="color: var(--wine);">${ICONS.ext} 官網</a>` : ""}
+              <span class="font-ui text-xs font-semibold px-2 py-0.5 rounded" style="background: ${isPending || isBook ? "var(--warn-bg)" : "var(--card)"}; color: ${isPending || isBook ? "var(--hanko)" : "var(--ink2)"};">${item.status}</span>
+              <div class="flex flex-wrap items-center gap-2 font-ui text-xs">
+                <a href="${gmapsUrl(item.mapQuery || (item.name + ' ' + item.addr))}" target="_blank" rel="noopener noreferrer" class="gmap-pill">${ICONS.pin} Google Maps</a>
+                <button type="button" data-copy-text="${escapeHtml(fullAddr)}" class="inline-flex items-center gap-0.5 px-2 py-1 rounded-full border cursor-pointer" style="border-color: var(--line); color: var(--ink);">${ICONS.copy} 地址</button>
+                ${item.url ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-0.5 px-2 py-1 rounded-full border" style="border-color: var(--line); color: var(--wine);">${ICONS.ext} 官網</a>` : ""}
               </div>
             </div>
           </div>
@@ -1692,17 +1702,17 @@ Check your Browserslist config to be sure that your targets are set up correctly
         { id: "pending", label: "待補 / 視冰況" }
       ];
       return `
-        <article class="page-section page-animate rounded border overflow-hidden" style="background: var(--paper); border-color: var(--ink2); box-shadow: var(--shadow);">
+        <article class="page-section page-animate book-sheet rounded overflow-hidden">
           <div class="seigaiha-bar"></div>
           <div class="flex flex-col md:flex-row">
-            <aside class="md:w-16 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2 md:py-7 border-b md:border-b-0 md:border-r" style="border-color: var(--line); background: color-mix(in srgb, var(--card) 45%, var(--paper));">
+            <aside class="spine-column spine-stitch md:w-16 shrink-0 flex md:flex-col items-center justify-between md:justify-start px-4 py-2 md:py-7 border-b md:border-b-0" style="border-color: var(--line);">
               <div class="spine-tategaki text-sm md:text-xl font-bold tracking-widest" style="color: var(--hanko);">足跡の記録</div>
               <div class="font-ui text-xs md:mt-5 font-semibold" style="color: var(--ink2);">${FOOTPRINTS.length} 站</div>
             </aside>
             <div class="flex-1 p-4 sm:p-7 space-y-5 min-w-0">
               <div class="pb-3 border-b" style="border-color: var(--line);">
-                <h2 class="text-2xl sm:text-3xl font-bold" style="color: var(--ink);">雙篇章足跡索引</h2>
-                <p class="font-ui text-xs sm:text-sm mt-1" style="color: var(--ink2);">核實日 2026-12-12 · 支援繁簡互通搜尋 · 涵蓋南極 7 大航點與巴黎 28 站</p>
+                <h2 class="text-2xl sm:text-3xl font-bold" style="color: var(--ink);">雙篇章 Google Maps 足跡索引</h2>
+                <p class="font-ui text-xs sm:text-sm mt-1" style="color: var(--ink2);">核實日 2026-12-12 · 全數 35 站均附精準 Google Maps 一鍵導航與繁簡互通搜尋</p>
               </div>
               <div class="no-print space-y-2.5">
                 <input id="index-search" type="search" value="${escapeHtml(appState.indexQuery)}" placeholder="搜尋南極航點、巴黎地點、區域、車站、餐廳……"
@@ -1710,7 +1720,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
                 <div class="flex flex-wrap gap-1.5">
                   ${filters.map(ft => `
                     <button type="button" data-index-filter="${ft.id}" class="touch-btn font-ui text-xs px-3 py-1 rounded-full border cursor-pointer transition"
-                      style="background: ${f === ft.id ? "var(--hanko)" : "var(--bg)"}; color: ${f === ft.id ? "#F8F3EA" : "var(--ink)"}; border-color: ${f === ft.id ? "var(--hanko)" : "var(--line)"};">
+                      style="background: ${f === ft.id ? "var(--hanko)" : "var(--bg)"}; color: ${f === ft.id ? "#FAF5EC" : "var(--ink)"}; border-color: ${f === ft.id ? "var(--hanko)" : "var(--line)"};">
                       ${ft.label}
                     </button>
                   `).join("")}
@@ -1723,13 +1733,8 @@ Check your Browserslist config to be sure that your targets are set up correctly
       `;
     }
 
-    // =========================================================================
-    // Render Controller
-    // =========================================================================
     function getAlbumPhotos(key) {
-      if (key === "cover") {
-        return COVER_FILMSTRIP.map(x => ({ src: x.src, caption: x.label, alt: x.label, tag: x.tag }));
-      }
+      if (key === "cover") return COVER_FILMSTRIP.map(x => ({ src: x.src, caption: x.label, alt: x.label, tag: x.tag }));
       const day = DAYS.find(d => d.id === key);
       return day ? day.photos : [];
     }
@@ -1739,9 +1744,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
         btn.onclick = () => copyText(btn.getAttribute("data-copy-text"), "已複製");
       });
       container.querySelectorAll("[data-open-album]").forEach(el => {
-        el.onclick = () => {
-          openLightbox(getAlbumPhotos(el.getAttribute("data-open-album")), parseInt(el.getAttribute("data-open-idx"), 10) || 0);
-        };
+        el.onclick = () => openLightbox(getAlbumPhotos(el.getAttribute("data-open-album")), parseInt(el.getAttribute("data-open-idx"), 10) || 0);
       });
     }
 
@@ -1750,10 +1753,10 @@ Check your Browserslist config to be sure that your targets are set up correctly
       const isNight = !!appState.nightLamp;
       const isSC = appState.lang === "sc";
       root.classList.toggle("night-lamp", isNight);
-      document.body.style.backgroundColor = isNight ? "#181512" : "#EFE6D8";
-      document.documentElement.style.backgroundColor = isNight ? "#181512" : "#EFE6D8";
+      document.body.style.backgroundColor = isNight ? "#161310" : "#EDE3D4";
+      document.documentElement.style.backgroundColor = isNight ? "#161310" : "#EDE3D4";
       document.documentElement.lang = isSC ? "zh-Hans" : "zh-Hant-HK";
-      document.title = t("芊潯の手帳 · 每日手寫旅遊日誌（南極 × 巴黎 2026.12）");
+      document.title = t("芊潯の手帳 · 精裝每日手寫日誌（南極 × 巴黎 2026.12）");
       document.getElementById("night-label").textContent = t(isNight ? "紙本" : "夜讀");
       document.getElementById("lang-label").textContent = isSC ? "繁體" : "简体";
 
@@ -1765,22 +1768,20 @@ Check your Browserslist config to be sure that your targets are set up correctly
       document.getElementById("btn-prev").disabled = idx === 0;
       document.getElementById("btn-next").disabled = idx === PAGE_LIST.length - 1;
 
-      // Tier 1: Clean 4-button Chapter Bar
       const chStrip = document.getElementById("chapter-strip");
       const chapters = [
         { label: "封面", goto: 0, active: curPage.chapter === "cover", bg: "var(--hanko)" },
         { label: "南極遠征（12/12–22 · 11日）", goto: 1, active: curPage.chapter === "antarctica", bg: "var(--polar)" },
         { label: "巴黎冬日（12/25–28 · 4日）", goto: 12, active: curPage.chapter === "paris", bg: "var(--hanko)" },
-        { label: "足跡索引", goto: PAGE_LIST.length - 1, active: curPage.chapter === "index", bg: "var(--ink2)" }
+        { label: "足跡索引 (Google Maps)", goto: PAGE_LIST.length - 1, active: curPage.chapter === "index", bg: "var(--ink2)" }
       ];
       chStrip.innerHTML = chapters.map(c => `
         <button type="button" data-goto="${c.goto}" class="touch-btn shrink-0 font-ui text-xs sm:text-sm font-semibold px-3 py-1.5 rounded border transition cursor-pointer"
-          style="background: ${c.active ? c.bg : "var(--paper)"}; color: ${c.active ? "#F8F3EA" : "var(--ink)"}; border-color: ${c.active ? c.bg : "var(--line)"};">
+          style="background: ${c.active ? c.bg : "var(--paper)"}; color: ${c.active ? "#FAF5EC" : "var(--ink)"}; border-color: ${c.active ? c.bg : "var(--line)"};">
           ${c.label}
         </button>
       `).join("");
 
-      // Tier 2: Individual Daily Date Bar (only shown on day pages!)
       const dateStrip = document.getElementById("date-strip");
       if (curPage.chapter === "antarctica" || curPage.chapter === "paris") {
         const isPolar = curPage.chapter === "antarctica";
@@ -1790,16 +1791,14 @@ Check your Browserslist config to be sure that your targets are set up correctly
           const active = p.i === idx;
           return `
             <button type="button" data-goto="${p.i}" class="shrink-0 font-ui text-xs font-semibold px-2.5 py-1 rounded-full border transition cursor-pointer"
-              style="background: ${active ? activeBg : "var(--bg)"}; color: ${active ? "#F8F3EA" : "var(--ink)"}; border-color: ${active ? activeBg : "var(--line)"};">
+              style="background: ${active ? activeBg : "var(--bg)"}; color: ${active ? "#FAF5EC" : "var(--ink)"}; border-color: ${active ? activeBg : "var(--line)"};">
               ${p.label}
             </button>
           `;
         }).join("");
-        dateStrip.classList.remove("hidden");
-        dateStrip.classList.add("flex");
+        dateStrip.classList.remove("hidden"); dateStrip.classList.add("flex");
       } else {
-        dateStrip.classList.add("hidden");
-        dateStrip.classList.remove("flex");
+        dateStrip.classList.add("hidden"); dateStrip.classList.remove("flex");
       }
 
       document.getElementById("dots-nav").innerHTML = PAGE_LIST.map((p, i) => {
@@ -1831,7 +1830,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
       document.querySelectorAll("[data-goto]").forEach(btn => {
         btn.onclick = () => goToPage(parseInt(btn.getAttribute("data-goto"), 10));
       });
-
       const hotelInput = document.getElementById("hotel-input");
       if (hotelInput) {
         hotelInput.oninput = (e) => {
@@ -1841,7 +1839,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
           if (badge) badge.textContent = t(appState.hotelText.trim() ? "已同步 4 日" : "待補");
         };
       }
-
       document.querySelectorAll("[data-booking]").forEach(cb => {
         cb.onchange = () => {
           const id = cb.getAttribute("data-booking");
@@ -1854,7 +1851,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
           if (prog) prog.textContent = t(`${doneCount} / ${BOOKINGS.length} 已訂`);
         };
       });
-
       document.querySelectorAll("[data-pack]").forEach(cb => {
         cb.onchange = () => {
           const id = cb.getAttribute("data-pack");
@@ -1867,7 +1863,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
           if (pp) pp.textContent = `${packCount}/${PACKING_LIST.length}`;
         };
       });
-
       document.querySelectorAll("[data-show-phrase]").forEach(btn => {
         btn.onclick = () => {
           const ph = FRENCH_PHRASES[parseInt(btn.getAttribute("data-show-phrase"), 10)];
@@ -1879,7 +1874,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
           m.classList.remove("hidden"); m.classList.add("flex");
         };
       });
-
       document.querySelectorAll("[data-real-note]").forEach(ta => {
         ta.oninput = () => {
           const id = ta.getAttribute("data-real-note");
@@ -1889,21 +1883,19 @@ Check your Browserslist config to be sure that your targets are set up correctly
           if (st) st.textContent = ta.value.trim() ? t(" · 已自動儲存") : "";
         };
       });
-
       document.querySelectorAll("[data-index-filter]").forEach(btn => {
         btn.onclick = () => {
           appState.indexFilter = btn.getAttribute("data-index-filter");
           document.querySelectorAll("[data-index-filter]").forEach(b => {
             const active = b.getAttribute("data-index-filter") === appState.indexFilter;
             b.style.background = active ? "var(--hanko)" : "var(--bg)";
-            b.style.color = active ? "#F8F3EA" : "var(--ink)";
+            b.style.color = active ? "#FAF5EC" : "var(--ink)";
             b.style.borderColor = active ? "var(--hanko)" : "var(--line)";
           });
           const res = document.getElementById("index-results");
           if (res) { res.innerHTML = buildIndexRowsHtml(); bindCopyAndAlbumButtons(res); applyDomLang(res); }
         };
       });
-
       const searchEl = document.getElementById("index-search");
       if (searchEl) {
         let composing = false;
@@ -1916,7 +1908,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
         searchEl.addEventListener("compositionend", () => { composing = false; updateRes(); });
         searchEl.addEventListener("input", () => { if (!composing) updateRes(); });
       }
-
       bindCopyAndAlbumButtons(document);
     }
 
@@ -1976,7 +1967,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
       touchStartX = e.touches[0].clientX;
       touchStartY = e.touches[0].clientY;
     }, { passive: true });
-
     document.addEventListener("touchend", (e) => {
       if (swipeBlocked || e.changedTouches.length !== 1) return;
       const dx = e.changedTouches[0].clientX - touchStartX;
