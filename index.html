@@ -8,7 +8,7 @@
   <meta name="robots" content="noindex, nofollow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="芊潯の手帳 · 精裝每日手寫日誌（南極 × 巴黎 2026.12）" />
-  <meta property="og:description" content="2026.12.12–12.28 每日一頁精裝手寫手帳：Silversea Silver Wind 南極 10 晚遠征 × 花樣年華巴黎聖誕，全行程附一鍵 Google Maps 座標導航與繁／簡切換。" />
+  <meta property="og:description" content="2026.12.12–12.28 每日一頁精裝手寫手帳：Silversea Silver Wind 南極 10 晚遠征實錄 × 花樣年華巴黎聖誕，全行程附 Google Maps 導航與繁／簡切換。" />
   <meta property="og:url" content="https://chadchap.github.io/paris-techo-7x4m9q/" />
   <meta property="og:image" content="https://chadchap.github.io/paris-techo-7x4m9q/og-cover.jpg" />
   <meta property="og:image:secure_url" content="https://chadchap.github.io/paris-techo-7x4m9q/og-cover.jpg" />
@@ -17,7 +17,7 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="芊潯の手帳 · 南極遠征 × 巴黎冬日精裝手寫日誌" />
-  <meta name="twitter:description" content="2026.12.12–12.28 每日手寫手帳，含南極冰山企鵝自拍、巴黎聖心堂日落與全站點 Google Maps 導航。" />
+  <meta name="twitter:description" content="2026.12.12–12.28 每日手寫手帳，含南極船上實錄、觀鳥與船長酒會相片、巴黎聖心堂日落與全站點 Google Maps 導航。" />
   <meta name="twitter:image" content="https://chadchap.github.io/paris-techo-7x4m9q/og-cover.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -447,7 +447,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
             <span class="text-base sm:text-lg font-bold tracking-wider truncate" style="color: var(--ink2);">
               芊潯の手帳 <span class="opacity-45 mx-1">・</span> <span id="header-page-label" style="color: var(--ink);">封面</span>
             </span>
-            <span class="font-ui text-xs px-2 py-0.5 rounded-full border shrink-0" style="border-color: var(--line); color: var(--ink2); background: var(--paper);">v5.0 精裝</span>
+            <span class="font-ui text-xs px-2 py-0.5 rounded-full border shrink-0" style="border-color: var(--line); color: var(--ink2); background: var(--paper);">v5.1 精裝</span>
           </div>
           <div class="flex items-center gap-1.5 shrink-0 flex-wrap">
             <button id="btn-prev" type="button" class="touch-btn font-ui text-xs sm:text-sm px-2.5 py-1.5 rounded border transition cursor-pointer hover:opacity-80 active:scale-95 disabled:opacity-35 disabled:cursor-not-allowed" style="background: var(--paper); border-color: var(--line); color: var(--ink);">← 上頁</button>
@@ -520,6 +520,9 @@ Check your Browserslist config to be sure that your targets are set up correctly
     const PHOTOS = {
       ANT_01_DECK: "images/ant_01_deck.jpg",
       ANT_02_DRAKE: "images/ant_02_drake.jpg",
+      D13_BIRDING: "images/d13_birding.jpg",
+      D13_BIOSECURITY: "images/d13_biosecurity.jpg",
+      D13_WELCOME: "images/d13_welcome.jpg",
       ANT_03_SOUND: "images/ant_03_sound.jpg",
       ANT_04_PENGUINS: "images/ant_04_penguins.jpg",
       ANT_05_GLACIER: "images/ant_05_glacier.jpg",
@@ -666,7 +669,9 @@ Check your Browserslist config to be sure that your targets are set up correctly
 
     const COVER_FILMSTRIP = [
       { src: PHOTOS.ANT_01_DECK, goto: 1, label: "12/12 威廉斯港啟航", tag: "AI 生成（以真人相為基礎）" },
-      { src: PHOTOS.ANT_02_DRAKE, goto: 2, label: "12/13 德雷克海峽", tag: "AI 生成（以真人相為基礎）" },
+      { src: PHOTOS.D13_BIRDING, goto: 2, label: "12/13 甲板觀鳥實戰", tag: "AI 生成（以真人相為基礎）" },
+      { src: PHOTOS.D13_BIOSECURITY, goto: 2, label: "12/13 強制檢疫與泥房", tag: "AI 生成（以真人相為基礎）" },
+      { src: PHOTOS.D13_WELCOME, goto: 2, label: "12/13 船長歡迎酒會", tag: "AI 生成（以真人相為基礎）" },
       { src: PHOTOS.ANT_03_SOUND, goto: 4, label: "12/15 冰山大道自拍", tag: "AI 生成（以真人相為基礎）" },
       { src: PHOTOS.ANT_04_PENGUINS, goto: 5, label: "12/16 巴布亞企鵝", tag: "AI 生成（以真人相為基礎）" },
       { src: PHOTOS.ANT_05_GLACIER, goto: 6, label: "12/17 峽灣座頭鯨", tag: "AI 生成（實景風光預覽）" },
@@ -750,29 +755,99 @@ Check your Browserslist config to be sure that your targets are set up correctly
       },
       {
         id: "12/13", chapter: "antarctica", dayNum: "13", month: "12月", weekday: "SUN",
-        weather: "德雷克海峽多雲有浪 · 約 4°C", place: "德雷克海峽南下（全日在海）",
+        badge: "船上節目實錄",
+        dressCode: "晚間服裝 Dress Code：Elegant Casual（優雅休閒）",
+        weather: "德雷克海峽多雲有浪 · 約 4°C", place: "德雷克海峽南下 · Silver Wind 船上實錄",
         coords: "57°30'S, 66°00'W", mapQuery: "-57.5, -66.0",
-        spine: "ドレークの海", title: "德雷克海峽第一日，窗邊熱茶與信天翁",
+        spine: "ドレークの海", title: "德雷克海峽實錄：觀鳥、強制檢疫與船長歡迎酒會",
         diary: [
-          "一覺醒來已經完全見唔到陸地，正式進入傳說中嘅德雷克海峽。條船輕輕左右搖晃，好彩尋晚聽話早早貼咗暈船貼，行路記住一手扶欄杆，竟然完全冇唔舒服喎。",
-          "成個朝早都好充實：先聽探險隊講 IAATO 南極守則——原來喺南極企鵝永遠有優先通行權，佢行埋嚟我要停低讓佢過先 [Lol] 跟住落 Mudroom 做強制吸塵檢疫，逐條魔術貼同背囊縫都要吸乾淨，確保唔會帶任何外來草籽上純淨嘅南極。",
-          "下晝四點走上 Panorama Lounge 搵張落地窗邊嘅暖色扶手椅，捧住杯熱茶望住外面深藍色巨浪，突然有一隻張開翼好闊嘅白色信天翁貼住浪尖滑過。夜晚船長歡迎酒會氣氛好溫馨，已經同隔籬枱幾位自然攝影師傾到好投契。"
+          "一覺醒來已經完全見唔到陸地，正式駛入傳說中嘅德雷克海峽。今日張船上節目表密到好似返學咁充實：八點半先落 Deck 5 嘅 Dolce Vita 確認埋件紅色極地雪衣尺碼，九點半準時去 The Show Lounge 聽 Jess 講《Terra Incognita》南極前世今生；十點半再轉場去 Conference Room 上雙筒望遠鏡同海鳥辨認工作坊。上完堂即刻拎住望遠鏡衝上外甲板實戰，竟然真係俾我追到一隻張開翼好闊嘅漂泊信天翁貼住灰藍巨浪滑過，凍到塊面紅晒都忍唔住一直笑。",
+          "下晝係成程遠征最關鍵嘅登陸準備：兩點全員點名出席探險隊長 Clouds 嘅《橡皮艇安全同 IAATO 南極守則》強制簡報——原來喺南極企鵝永遠有優先通行權，我哋唔可以帶任何外來草籽上岸。三點一聽到廣播叫我哋層數，即刻拎晒冷帽、頸巾、手套同背囊去 Deck 6 做強制生物安全檢疫，刷乾淨每一條魔術貼同拉鍊縫，再落 Deck 3 嘅 Mudroom 試多次高筒防水靴，確認著埋厚羊毛襪都舒服唔頂腳 [Lol] 四點半順便聽埋 Sam 講《Art of Subduction》，原來一億五千萬年前岡瓦納古大陸板塊俯衝先造出今日嘅安第斯山同南極半島，成個人即刻肅然起敬。",
+          "今晚 Dress Code 係 Elegant Casual，返房換上酒紅色羊絨針織衫。六點先去 Dolce Vita 聽結他手 Joshua 彈琴，叫咗杯今日特調 Cosmopolitan，六點十五分再入 Show Lounge 同船長 Alex 一齊舉杯參加船長歡迎酒會。七點竟然仲有專為獨旅者設嘅 Solo Travelers Get Together，同幾位一樣一個人出發睇南極嘅新朋友傾得好投契。九點十五分走上 Deck 8 Panorama Lounge 聽鋼琴手 Roelof 同主持 Eleanor 玩《What's that Song Live》，海浪輕輕搖住船身，覺得呢一日好慢、好暖，真好。"
         ],
         photos: [
-          { src: PHOTOS.ANT_02_DRAKE, kind: "polaroid", tape: "polar", frameNo: "02A", tag: "AI 生成（以真人相為基礎）", caption: "16:00 · Panorama Lounge 窗邊熱茶與滑翔嘅漂泊信天翁", alt: "芊潯喺 Silver Wind 景觀廊捧熱茶望向德雷克海峽與信天翁" }
+          { src: PHOTOS.D13_BIRDING, kind: "polaroid", tape: "polar", frameNo: "02A", tag: "AI 生成（以真人相為基礎）", caption: "10:30 · 外甲板觀鳥實戰：紅雪衣配雙筒望遠鏡與德雷克海峽漂泊信天翁", alt: "芊潯著紅雪衣喺 Silver Wind 外甲板拎雙筒望遠鏡觀賞漂泊信天翁" },
+          { src: PHOTOS.D13_BIOSECURITY, kind: "polaroid", tape: "sage", frameNo: "02B", tag: "AI 生成（以真人相為基礎）", caption: "15:00 · 強制生物安全檢疫與 Deck 3 Mudroom 整理背囊、冷帽同防水靴", alt: "芊潯喺 Silver Wind Mudroom 仔細清潔檢查背囊、手套、冷帽與防水靴" },
+          { src: PHOTOS.ANT_02_DRAKE, kind: "film", tape: "polar", frameNo: "02C", tag: "AI 生成（以真人相為基礎）", caption: "16:00 · Panorama Lounge 窗邊捧杯熱茶，望住深藍巨浪等 16:30 地質課", alt: "芊潯喺 Silver Wind 景觀廊捧熱茶望向德雷克海峽與信天翁" },
+          { src: PHOTOS.D13_WELCOME, kind: "polaroid", tape: "wine", frameNo: "02D", tag: "AI 生成（以真人相為基礎）", caption: "18:00 · Elegant Casual 換上酒紅針織，Dolce Vita 聽 Joshua 結他飲 Cosmopolitan", alt: "芊潯著酒紅色針織衫喺 Dolce Vita 捧住 Cosmopolitan 雞尾酒參加船長歡迎酒會" }
         ],
         stops: [
-          { time: "09:00", title: "IAATO 南極生態守則簡報", detail: "必聽講座：5 米野生動物距離、不可坐雪地放背囊、橡皮艇安全", mapQuery: "Drake Passage" },
-          { time: "11:00", title: "Mudroom 強制吸塵檢疫", detail: "清潔外衣、冷帽、手套、背囊及腳架魔術貼", mapQuery: "Drake Passage", urgent: "登陸前提" },
-          { time: "16:00", title: "Panorama Lounge 下午茶觀鳥", detail: "Deck 8 落地窗睇漂泊信天翁與海燕", mapQuery: "-57.5, -66.0" },
-          { time: "19:30", title: "船長歡迎酒會與晚餐", detail: "Smart Casual 穿搭，認識同船探險隊員與旅伴", mapQuery: "Drake Passage" }
+          { time: "08:30–10:00", title: "Parka Exchange 探險雪衣換碼", detail: "Dolce Vita（Deck 5）· 需要換雪衣尺碼記得喺 10:00 前辦理", mapQuery: "Drake Passage" },
+          { time: "09:00–12:00", title: "外甲板野生動物與海鳥觀測", detail: "Panorama Lounge（Deck 8）／Observation Lounge（Deck 9）外甲板（下午 15:00–17:30 續有）", mapQuery: "-57.5, -66.0" },
+          { time: "09:30", title: "專題講座 · Jess《Terra Incognita: Introducing Antarctica》", detail: "The Show Lounge（Deck 6）· 認識白色大陸嘅發現史、遠古綠洲地質與極地生態", mapQuery: "Drake Passage" },
+          { time: "10:30", title: "雙筒望遠鏡與海鳥辨認工作坊", detail: "The Conference Room（Deck 6）· 探險隊教你用望遠鏡追蹤信天翁、海燕與鋸鸌", mapQuery: "Drake Passage" },
+          { time: "11:15", title: "獨木舟安全簡報 Mandatory Kayak Safety Briefing", detail: "The Show Lounge（Deck 6）· 擬參加南極獨木舟項目者必到，全航程僅舉辦一場", mapQuery: "Drake Passage", urgent: "有玩獨木舟必到·僅一場" },
+          { time: "14:00", title: "橡皮艇安全與 IAATO 強制簡報（探險隊長 Clouds）", detail: "The Show Lounge（Deck 6）· 入場逐位核對簽到，確保全員熟悉橡皮艇登陸與南極守則", mapQuery: "Drake Passage", urgent: "全員強制必到·需點名" },
+          { time: "15:00", title: "強制生物安全檢疫 + 靴褲換碼／租借", detail: "先聽廣播按樓層帶齊登岸外衣、帽、頸巾、手套、背囊、行山杖到 Show Lounge（Deck 6）檢疫（全新未用裝備豁免）；換碼或現場租靴隨後落 Mudroom（Deck 3）", mapQuery: "Drake Passage", urgent: "強制檢疫·聽廣播分批" },
+          { time: "16:30", title: "專題講座 · Sam《Art of Subduction》板塊俯衝課", detail: "The Show Lounge（Deck 6）· 剖析 1.5 億年前岡瓦納古大陸如何造就安第斯山脈與南極半島", mapQuery: "Drake Passage" },
+          { time: "18:00 / 18:15", title: "雞尾酒時光（Cosmopolitan）→ 船長 Alex 歡迎酒會", detail: "18:00 Dolce Vita（Deck 5）結他手 Joshua 現場演奏＋今日特調 Cosmopolitan；18:15 Show Lounge（Deck 6）Captain Alex 祝酒揭開遠征序幕", mapQuery: "Drake Passage", urgent: "Dress Code: Elegant Casual" },
+          { time: "19:00 / 21:15", title: "獨旅者聚會 → 現場猜歌音樂夜", detail: "19:00 Dolce Vita（Deck 5）Solo Travelers Get Together (U)；21:15 Panorama Lounge（Deck 8）主持 Eleanor 帶隊玩《What's that Song Live》配鋼琴手 Roelof", mapQuery: "Drake Passage" }
         ],
+        chronicle: {
+          heading: "Silversea Activities · Sunday, December 13, 2026（完整節目速查）",
+          dressCode: "DRESS CODE：ELEGANT CASUAL",
+          legend: "註：(S) 需預先報名 · (U) 自由無主持聚會 · (SRP) 視衛星接收情況 · 戶外觀測視天氣而定",
+          sections: [
+            {
+              period: "上午 MORNING（07:00–11:45）",
+              items: [
+                { time: "07:00", text: "晨間伸展課 Morning Stretch (S)", venue: "Show Lounge (6)" },
+                { time: "07:30", text: "瑜伽課 Pure Form Yoga (S)", venue: "Show Lounge (6)" },
+                { time: "08:00", text: "養生分享：舒緩背痛 Relieving Back Pain", venue: "The Spa (9)" },
+                { time: "08:30", text: "探險雪衣換碼 Parka Exchange（至 10:00）", venue: "Dolce Vita (5)", must: true },
+                { time: "09:00", text: "英女超：水晶宮 vs 曼城 (SRP)", venue: "Ch 12 Sport24" },
+                { time: "09:00", text: "外甲板野生動物觀測（至 12:00）", venue: "Deck 8 / Deck 9" },
+                { time: "09:30", text: "專題講座 · Jess《Terra Incognita: Introducing Antarctica》", venue: "Show Lounge (6)", must: true },
+                { time: "10:00", text: "英超：阿仙奴 vs 般尼茅夫 (SRP)", venue: "Ch 11 Sport24" },
+                { time: "10:15", text: "丟沙包友誼賽：船員 vs 賓客 Bean Bag Toss", venue: "Dolce Vita Bar (5)" },
+                { time: "10:30", text: "工作坊：雙筒望遠鏡與海鳥辨認 Birding & Binoculars", venue: "Conference Room (6)", must: true },
+                { time: "10:30", text: "咖啡漫談 · 未來航程經理 Lee", venue: "Panorama Lounge (8)" },
+                { time: "10:30", text: "限量 18K 金企鵝吊墜展示 Penguin Pendant", venue: "The Boutique (5)" },
+                { time: "11:15", text: "強制獨木舟安全簡報 Mandatory Kayak Safety Briefing（僅此一場）", venue: "Show Lounge (6)", must: true },
+                { time: "11:45", text: "團隊問答遊戲 Team Trivia（主持 Eleanor）", venue: "Panorama Lounge (8)" }
+              ]
+            },
+            {
+              period: "下午 AFTERNOON（12:00–16:30）",
+              items: [
+                { time: "12:00", text: "養生分享：健康排毒與體重管理", venue: "The Spa (9)" },
+                { time: "12:15", text: "歐冠盃欖球：Bordeaux vs Stormers (SRP)", venue: "Ch 12 Sport24" },
+                { time: "12:15", text: "現場抽獎 Raffle Drawing", venue: "Observation Lounge (9)" },
+                { time: "13:30", text: "水療優惠介紹 Spa More, Save More", venue: "The Spa (9)" },
+                { time: "14:00", text: "全員強制：橡皮艇安全與 IAATO 簡報（探險隊長 Clouds · 需點名）", venue: "Show Lounge (6)", must: true },
+                { time: "15:00", text: "外甲板野生動物觀測（至 17:30）", venue: "Deck 8 / Deck 9" },
+                { time: "15:00", text: "全員強制：生物安全檢疫與靴褲換碼（按甲板廣播分批）", venue: "Show Lounge (6) → Mudroom (3)", must: true },
+                { time: "15:00", text: "換碼後防水靴租借 Boot Rental（尺碼數量有限）", venue: "Mudroom (3)" },
+                { time: "15:30", text: "免費鑽飾清潔（Hubert Jewelry · Frederick）", venue: "The Boutique (5)" },
+                { time: "16:00", text: "全船尋寶遊戲 Scavenger Hunt", venue: "Panorama Lounge (8)" },
+                { time: "16:00", text: "英超：水晶宮 vs 曼聯 (SRP)", venue: "Ch 11 Sport24" },
+                { time: "16:00", text: "當代珠寶展示 Sydney Evan Showcase", venue: "The Boutique (5)" },
+                { time: "16:30", text: "專題講座 · Sam《Art of Subduction》岡瓦納古大陸與南極板塊", venue: "Show Lounge (6)", must: true }
+              ]
+            },
+            {
+              period: "晚間 EVENING（18:00–22:00 · Dress Code: Elegant Casual）",
+              items: [
+                { time: "18:00", text: "雞尾酒時光：結他手 Joshua ＋ 今日特調 Cosmopolitan", venue: "Dolce Vita (5)", must: true },
+                { time: "18:15", text: "船長 Alex 歡迎酒會 Captain's Welcome Reception", venue: "Show Lounge (6)", must: true },
+                { time: "19:00", text: "跨教派禮拜 Interdenominational Service (U)", venue: "Conference Room (6)" },
+                { time: "19:00", text: "鋼琴現場演奏（Roelof）", venue: "Panorama Lounge (8)" },
+                { time: "19:00", text: "獨旅者交流聚會 Solo Travelers Get Together (U)", venue: "Dolce Vita (5)", must: true },
+                { time: "20:30", text: "結他器樂演奏（Joshua）｜ 鋼琴演奏（Roelof）", venue: "Dolce Vita (5) / Panorama (8)" },
+                { time: "21:15", text: "現場猜歌音樂夜 What's that Song Live（主持 Eleanor）", venue: "Panorama Lounge (8)", must: true },
+                { time: "21:30", text: "夜間結他演奏（Joshua）", venue: "Dolce Vita (5)" },
+                { time: "22:00", text: "深夜鋼琴演奏（Roelof）", venue: "Panorama Lounge (8)" }
+              ]
+            }
+          ]
+        },
         tips: [
-          "海峽浪況多變（Drake Lake 或 Drake Shake），行船艙要著防滑鞋並善用扶手。",
-          "今日順便確認借用防水靴著埋厚羊毛襪會唔會頂腳，唔啱碼即刻喺 Mudroom 換。"
+          "今日三大必辦：① 14:00 橡皮艇及 IAATO 強制簡報（會點名）② 15:00 聽廣播帶齊所有上岸裝備（帽、頸巾、手套、背囊、行山杖）做生物安全檢疫（全新未用免檢）③ 如需換雪衣記得 08:30–10:00 去 Deck 5 Dolce Vita；換靴／褲就檢疫後去 Deck 3 Mudroom。",
+          "如打算玩南極獨木舟，11:15 嘅 Mandatory Kayak Safety Briefing 全航程只辦一場，千祈唔好錯過。",
+          "今晚 18:00 起服裝要求為 Elegant Casual（優雅休閒），建議換上針織衫／西裝外套配長褲或連身裙參加 18:15 船長歡迎酒會。"
         ],
-        memo: "我學會咗做南極生物安全檢疫，所有帶上岸嘅袋同帽都要吸乾淨塵。",
-        reflection: "原來海上面冇手機訊號成日咁慢，淨係飲茶睇浪同聽講座，個腦靜晒，真好。"
+        memo: "我記低咗所有強制時間：14:00 Clouds 簡報點名、15:00 聽甲板廣播做檢疫、18:15 船長 Alex 酒會著 Elegant Casual。",
+        reflection: "原來喺德雷克海峽上面完全唔會悶，朝早追完信天翁、下晝刷乾淨裝備，夜晚仲喺 Solo Travelers 識到同路人，真好。"
       },
       {
         id: "12/14", chapter: "antarctica", dayNum: "14", month: "12月", weekday: "MON",
@@ -1181,7 +1256,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       ...loadState(), ...(urlLang ? { lang: urlLang } : {})
     };
 
-    const T2S_MAP = {"乾":"干","亂":"乱","亞":"亚","來":"来","係":"系","個":"个","佔":"占","備":"备","價":"价","儲":"储","內":"内","兩":"两","凍":"冻","別":"别","刪":"删","剛":"刚","動":"动","務":"务","區":"区","協":"协","參":"参","員":"员","單":"单","嘆":"叹","嚐":"尝","嚴":"严","園":"园","圓":"圆","圖":"图","團":"团","執":"执","場":"场","塊":"块","壓":"压","夠":"够","夢":"梦","學":"学","宮":"宫","實":"实","寬":"宽","寫":"写","寵":"宠","寶":"宝","將":"将","專":"专","尋":"寻","層":"层","屬":"属","峽":"峡","島":"岛","嶺":"岭","帳":"帐","帶":"带","幾":"几","廚":"厨","廣":"广","廳":"厅","張":"张","強":"强","彈":"弹","歸":"归","後":"后","復":"复","愛":"爱","態":"态","戶":"户","捨":"舍","掃":"扫","掛":"挂","採":"采","揀":"拣","揚":"扬","換":"换","摺":"折","擬":"拟","擁":"拥","斷":"断","於":"于","時":"时","晝":"昼","書":"书","會":"会","條":"条","業":"业","極":"极","楽":"乐","樂":"乐","樓":"楼","標":"标","樣":"样","機":"机","橫":"横","檔":"档","檢":"检","櫥":"橱","歐":"欧","歩":"步","氣":"气","決":"决","況":"况","淨":"净","湊":"凑","湯":"汤","準":"准","溫":"温","滿":"满","潯":"浔","濃":"浓","瀏":"浏","為":"为","烏":"乌","無":"无","熱":"热","燈":"灯","營":"营","爾":"尔","牆":"墙","狀":"状","現":"现","環":"环","畫":"画","當":"当","疊":"叠","發":"发","盜":"盗","盞":"盏","確":"确","礎":"础","禮":"礼","稱":"称","筆":"笔","節":"节","簡":"简","約":"约","紅":"红","納":"纳","紙":"纸","級":"级","細":"细","終":"终","絲":"丝","經":"经","綠":"绿","維":"维","網":"网","綿":"绵","緊":"紧","線":"线","繡":"绣","繪":"绘","羅":"罗","聖":"圣","聽":"听","腦":"脑","腳":"脚","臉":"脸","與":"与","舊":"旧","芸":"艺","莊":"庄","華":"华","著":"着","蓮":"莲","蔥":"葱","藍":"蓝","藝":"艺","螢":"萤","術":"术","衝":"冲","補":"补","裝":"装","製":"制","複":"复","見":"见","視":"视","親":"亲","覺":"觉","覽":"览","觸":"触","訂":"订","計":"计","訊":"讯","記":"记","訪":"访","設":"设","註":"注","試":"试","該":"该","誌":"志","認":"认","誕":"诞","說":"说","調":"调","請":"请","諾":"诺","講":"讲","證":"证","議":"议","讀":"读","變":"变","貪":"贪","買":"买","費":"费","貼":"贴","資":"资","購":"购","賽":"赛","趕":"赶","跡":"迹","車":"车","軟":"软","較":"较","載":"载","輝":"辉","輪":"轮","輸":"输","轉":"转","農":"农","這":"这","進":"进","遊":"游","過":"过","達":"达","遞":"递","遠":"远","遲":"迟","選":"选","還":"还","邊":"边","銅":"铜","鋪":"铺","錢":"钱","錦":"锦","錯":"错","録":"录","鍊":"链","鍋":"锅","鍵":"键","鍾":"钟","鏡":"镜","鐘":"钟","鐵":"铁","長":"长","門":"门","閃":"闪","閉":"闭","開":"开","間":"间","關":"关","陣":"阵","陽":"阳","隊":"队","際":"际","隨":"随","隻":"只","雙":"双","離":"离","電":"电","靈":"灵","靚":"靓","靜":"静","頁":"页","頂":"顶","項":"项","順":"顺","須":"须","預":"预","頭":"头","顯":"显","風":"风","飯":"饭","飲":"饮","飽":"饱","飾":"饰","餅":"饼","館":"馆","馬":"马","駝":"驼","騰":"腾","體":"体","鬆":"松","鬧":"闹","鮮":"鲜","麵":"面","黃":"黄","點":"点","裏":"里","裡":"里","臺":"台","週":"周","盧":"卢","賣":"卖","億":"亿","萬":"万","號":"号","國":"国","語":"语","話":"话","東":"东","對":"对","應":"应","從":"从","讓":"让","給":"给","嗎":"吗","麼":"么","們":"们","沒":"没","飛":"飞","銀":"银","儀":"仪","啟":"启","艦":"舰","艙":"舱","郵":"邮","陸":"陆","險":"险","灣":"湾","鯨":"鲸","鵝":"鹅","鳥":"鸟","鳴":"鸣","濕":"湿","輻":"辐","匯":"汇","銳":"锐","緩":"缓","駛":"驶","纜":"缆","錨":"锚","礫":"砾","碼":"码","築":"筑","種":"种","總":"总","結":"结","歡":"欢","舉":"举","棄":"弃","曬":"晒","盡":"尽","歷":"历","棲":"栖","塵":"尘","縫":"缝","褲":"裤","襪":"袜","絨":"绒","護":"护","膚":"肤","塗":"涂","藥":"药","暈":"晕","勵":"励","圍":"围","欄":"栏","桿":"杆","櫃":"柜","領":"领","贈":"赠","類":"类","魚":"鱼","鄰":"邻","檯":"台","籬":"篱","暢":"畅","絕":"绝","連":"连","續":"续","錄":"录","釋":"释","響":"响","麗":"丽","統":"统","織":"织","獨":"独","優":"优","勢":"势","衛":"卫","潔":"洁","聯":"联","絡":"络","紀":"纪","慣":"惯","暫":"暂","僅":"仅","構":"构","測":"测","產":"产","異":"异","監":"监","眾":"众","穩":"稳","窩":"窝","競":"竞","範":"范","籌":"筹","簽":"签","糧":"粮","純":"纯","紛":"纷","組":"组","綜":"综","練":"练","編":"编","締":"缔","緣":"缘","縮":"缩","績":"绩","繞":"绕","繩":"绳","繫":"系","繼":"继","習":"习","聲":"声","職":"职","脫":"脱","臘":"腊","艱":"艰","豔":"艳","葉":"叶","蓋":"盖","蔣":"蒋","處":"处","襲":"袭","規":"规","觀":"观","討":"讨","許":"许","論":"论","評":"评","識":"识","訴":"诉","詞":"词","詩":"诗","詳":"详","誤":"误","誰":"谁","課":"课","談":"谈","諒":"谅","諸":"诸","謀":"谋","謂":"谓","謝":"谢","讚":"赞","豐":"丰","負":"负","財":"财","貢":"贡","貧":"贫","貨":"货","貫":"贯","責":"责","貴":"贵","貸":"贷","貿":"贸","賀":"贺","賞":"赏","賢":"贤","質":"质","賭":"赌","賴":"赖","賺":"赚","贊":"赞","贏":"赢","趙":"赵","踐":"践","躍":"跃","軌":"轨","軍":"军","軒":"轩","軸":"轴","輔":"辅","輕":"轻","輛":"辆","輩":"辈","輯":"辑","辦":"办","辭":"辞","運":"运","違":"违","遙":"遥","適":"适","遷":"迁","遺":"遗","邁":"迈","邏":"逻","鄉":"乡","鄭":"郑","醫":"医","針":"针","釣":"钓","鈣":"钙","鈍":"钝","鈔":"钞","鋼":"钢","欽":"钦","錫":"锡","鎖":"锁","鎮":"镇","鑑":"鉴","閏":"闰","閒":"闲","閘":"闸","閣":"阁","閱":"阅","闊":"阔","陰":"阴","陳":"陈","階":"阶","隱":"隐","雜":"杂","雞":"鸡","難":"难","雲":"云","霧":"雾","頑":"顽","頒":"颁","頓":"顿","頗":"颇","頻":"频","顆":"颗","題":"题","額":"额","顏":"颜","願":"愿","顧":"顾","飄":"飘","養":"养","餘":"余","駐":"驻","駕":"驾","驗":"验","驚":"惊","驛":"驿","髮":"发","鬱":"郁","魯":"鲁","鳳":"凤","鴨":"鸭","鴻":"鸿","鹽":"盐","麥":"麦","黨":"党","齊":"齐","齡":"龄","龍":"龙","龜":"龟","並":"并","佈":"布","側":"侧","傳":"传","傾":"倾","償":"偿","則":"则","厭":"厌","報":"报","壯":"壮","師":"师","帰":"归","幫":"帮","憶":"忆","搖":"摇","擊":"击","擺":"摆","攝":"摄","攤":"摊","枱":"台","檳":"槟","權":"权","氷":"冰","涼":"凉","潛":"潜","潤":"润","澱":"淀","灘":"滩","獲":"获","療":"疗","癒":"愈","簾":"帘","緯":"纬","臨":"临","蘭":"兰","覓":"觅","諗":"谂","謹":"谨","銜":"衔","頸":"颈","驟":"骤","睜":"睁","懶":"懒","噴":"喷","濺":"溅","顫":"颤","緻":"致","殘":"残","膠":"胶","捲":"卷","韻":"韵","蝕":"蚀","銷":"销","瞇":"眯","綁":"绑","吶":"呐","慶":"庆","夾":"夹","傑":"杰","傷":"伤","劇":"剧","奮":"奋","導":"导","屜":"屉","帯":"带","庫":"库","彎":"弯","徑":"径","悶":"闷","愜":"惬","慮":"虑","慳":"悭","戀":"恋","戲":"戏","撳":"揿","擾":"扰","數":"数","晩":"晚","沖":"冲","狹":"狭","瘋":"疯","盤":"盘","聞":"闻","聳":"耸","脈":"脉","膽":"胆","興":"兴","褸":"褛","謐":"谧","趨":"趋","鋒":"锋","駁":"驳","騙":"骗","鰭":"鳍"};
+    const T2S_MAP = {"乾":"干","亂":"乱","亞":"亚","來":"来","係":"系","個":"个","佔":"占","備":"备","價":"价","儲":"储","內":"内","兩":"两","凍":"冻","別":"别","刪":"删","剛":"刚","動":"动","務":"务","區":"区","協":"协","參":"参","員":"员","單":"单","嘆":"叹","嚐":"尝","嚴":"严","園":"园","圓":"圆","圖":"图","團":"团","執":"执","場":"场","塊":"块","壓":"压","夠":"够","夢":"梦","學":"学","宮":"宫","實":"实","寬":"宽","寫":"写","寵":"宠","寶":"宝","將":"将","專":"专","尋":"寻","層":"层","屬":"属","峽":"峡","島":"岛","嶺":"岭","帳":"帐","帶":"带","幾":"几","廚":"厨","廣":"广","廳":"厅","張":"张","強":"强","彈":"弹","歸":"归","後":"后","復":"复","愛":"爱","態":"态","戶":"户","捨":"舍","掃":"扫","掛":"挂","採":"采","揀":"拣","揚":"扬","換":"换","摺":"折","擬":"拟","擁":"拥","斷":"断","於":"于","時":"时","晝":"昼","書":"书","會":"会","條":"条","業":"业","極":"极","楽":"乐","樂":"乐","樓":"楼","標":"标","樣":"样","機":"机","橫":"横","檔":"档","檢":"检","櫥":"橱","歐":"欧","歩":"步","氣":"气","決":"决","況":"况","淨":"净","湊":"凑","湯":"汤","準":"准","溫":"温","滿":"满","潯":"浔","濃":"浓","瀏":"浏","為":"为","烏":"乌","無":"无","熱":"热","燈":"灯","營":"营","爾":"尔","牆":"墙","狀":"状","現":"现","環":"环","畫":"画","當":"当","疊":"叠","發":"发","盜":"盗","盞":"盏","確":"确","礎":"础","禮":"礼","稱":"称","筆":"笔","節":"节","簡":"简","約":"约","紅":"红","納":"纳","紙":"纸","級":"级","細":"细","終":"终","絲":"丝","經":"经","綠":"绿","維":"维","網":"网","綿":"绵","緊":"紧","線":"线","繡":"绣","繪":"绘","羅":"罗","聖":"圣","聽":"听","腦":"脑","腳":"脚","臉":"脸","與":"与","舊":"旧","芸":"艺","莊":"庄","華":"华","著":"着","蓮":"莲","蔥":"葱","藍":"蓝","藝":"艺","螢":"萤","術":"术","衝":"冲","補":"补","裝":"装","製":"制","複":"复","見":"见","視":"视","親":"亲","覺":"觉","覽":"览","觸":"触","訂":"订","計":"计","訊":"讯","記":"记","訪":"访","設":"设","註":"注","試":"试","該":"该","誌":"志","認":"认","誕":"诞","說":"说","調":"调","請":"请","諾":"诺","講":"讲","證":"证","議":"议","讀":"读","變":"变","貪":"贪","買":"买","費":"费","貼":"贴","資":"资","購":"购","賽":"赛","趕":"赶","跡":"迹","車":"车","軟":"软","較":"较","載":"载","輝":"辉","輪":"轮","輸":"输","轉":"转","農":"农","這":"这","進":"进","遊":"游","過":"过","達":"达","遞":"递","遠":"远","遲":"迟","選":"选","還":"还","邊":"边","銅":"铜","鋪":"铺","錢":"钱","錦":"锦","錯":"错","録":"录","鍊":"链","鍋":"锅","鍵":"键","鍾":"钟","鏡":"镜","鐘":"钟","鐵":"铁","長":"长","門":"门","閃":"闪","閉":"闭","開":"开","間":"间","關":"关","陣":"阵","陽":"阳","隊":"队","際":"际","隨":"随","隻":"只","雙":"双","離":"离","電":"电","靈":"灵","靚":"靓","靜":"静","頁":"页","頂":"顶","項":"项","順":"顺","須":"须","預":"预","頭":"头","顯":"显","風":"风","飯":"饭","飲":"饮","飽":"饱","飾":"饰","餅":"饼","館":"馆","馬":"马","駝":"驼","騰":"腾","體":"体","鬆":"松","鬧":"闹","鮮":"鲜","麵":"面","黃":"黄","點":"点","裏":"里","裡":"里","臺":"台","週":"周","盧":"卢","賣":"卖","億":"亿","萬":"万","號":"号","國":"国","語":"语","話":"话","東":"东","對":"对","應":"应","從":"从","讓":"让","給":"给","嗎":"吗","麼":"么","們":"们","沒":"没","飛":"飞","銀":"银","儀":"仪","啟":"启","艦":"舰","艙":"舱","郵":"邮","陸":"陆","險":"险","灣":"湾","鯨":"鲸","鵝":"鹅","鳥":"鸟","鳴":"鸣","濕":"湿","輻":"辐","匯":"汇","銳":"锐","緩":"缓","駛":"驶","纜":"缆","錨":"锚","礫":"砾","碼":"码","築":"筑","種":"种","總":"总","結":"结","歡":"欢","舉":"举","棄":"弃","曬":"晒","盡":"尽","歷":"历","棲":"栖","塵":"尘","縫":"缝","褲":"裤","襪":"袜","絨":"绒","護":"护","膚":"肤","塗":"涂","藥":"药","暈":"晕","勵":"励","圍":"围","欄":"栏","桿":"杆","櫃":"柜","領":"领","贈":"赠","類":"类","魚":"鱼","鄰":"邻","檯":"台","籬":"篱","暢":"畅","絕":"绝","連":"连","續":"续","錄":"录","釋":"释","響":"响","麗":"丽","統":"统","織":"织","獨":"独","優":"优","勢":"势","衛":"卫","潔":"洁","聯":"联","絡":"络","紀":"纪","慣":"惯","暫":"暂","僅":"仅","構":"构","測":"测","產":"产","異":"异","監":"监","眾":"众","穩":"稳","窩":"窝","競":"竞","範":"范","籌":"筹","簽":"签","糧":"粮","純":"纯","紛":"纷","組":"组","綜":"综","練":"练","編":"编","締":"缔","緣":"缘","縮":"缩","績":"绩","繞":"绕","繩":"绳","繫":"系","繼":"继","習":"习","聲":"声","職":"职","脫":"脱","臘":"腊","艱":"艰","豔":"艳","葉":"叶","蓋":"盖","蔣":"蒋","處":"处","襲":"袭","規":"规","觀":"观","討":"讨","許":"许","論":"论","評":"评","識":"识","訴":"诉","詞":"词","詩":"诗","詳":"详","誤":"误","誰":"谁","課":"课","談":"谈","諒":"谅","諸":"诸","謀":"谋","謂":"谓","謝":"谢","讚":"赞","豐":"丰","負":"负","財":"财","貢":"贡","貧":"贫","貨":"货","貫":"贯","責":"责","貴":"贵","貸":"贷","貿":"贸","賀":"贺","賞":"赏","賢":"贤","質":"质","賭":"赌","賴":"赖","賺":"赚","贊":"赞","贏":"赢","趙":"赵","踐":"践","躍":"跃","軌":"轨","軍":"军","軒":"轩","軸":"轴","輔":"辅","輕":"轻","輛":"辆","輩":"辈","輯":"辑","辦":"办","辭":"辞","運":"运","違":"违","遙":"遥","適":"适","遷":"迁","遺":"遗","邁":"迈","邏":"逻","鄉":"乡","鄭":"郑","醫":"医","針":"针","釣":"钓","鈣":"钙","鈍":"钝","鈔":"钞","鋼":"钢","欽":"钦","錫":"锡","鎖":"锁","鎮":"镇","鑑":"鉴","閏":"闰","閒":"闲","閘":"闸","閣":"阁","閱":"阅","闊":"阔","陰":"阴","陳":"陈","階":"阶","隱":"隐","雜":"杂","雞":"鸡","難":"难","雲":"云","霧":"雾","頑":"顽","頒":"颁","頓":"顿","頗":"颇","頻":"频","顆":"颗","題":"题","額":"额","顏":"颜","願":"愿","顧":"顾","飄":"飘","養":"养","餘":"余","駐":"驻","駕":"驾","驗":"验","驚":"惊","驛":"驿","髮":"发","鬱":"郁","魯":"鲁","鳳":"凤","鴨":"鸭","鴻":"鸿","鹽":"盐","麥":"麦","黨":"党","齊":"齐","齡":"龄","龍":"龙","龜":"龟","並":"并","佈":"布","側":"侧","傳":"传","傾":"倾","償":"偿","則":"则","厭":"厌","報":"报","壯":"壮","師":"师","帰":"归","幫":"帮","憶":"忆","搖":"摇","擊":"击","擺":"摆","攝":"摄","攤":"摊","枱":"台","檳":"槟","權":"权","氷":"冰","涼":"凉","潛":"潜","潤":"润","澱":"淀","灘":"滩","獲":"获","療":"疗","癒":"愈","簾":"帘","緯":"纬","臨":"临","蘭":"兰","覓":"觅","諗":"谂","謹":"谨","銜":"衔","頸":"颈","驟":"骤","睜":"睁","懶":"懒","噴":"喷","濺":"溅","顫":"颤","緻":"致","殘":"残","膠":"胶","捲":"卷","韻":"韵","蝕":"蚀","銷":"销","瞇":"眯","綁":"绑","吶":"呐","慶":"庆","夾":"夹","傑":"杰","傷":"伤","劇":"剧","奮":"奋","導":"导","屜":"屉","帯":"带","庫":"库","彎":"弯","徑":"径","悶":"闷","愜":"惬","慮":"虑","慳":"悭","戀":"恋","戲":"戏","撳":"揿","擾":"扰","數":"数","晩":"晚","沖":"冲","狹":"狭","瘋":"疯","盤":"盘","聞":"闻","聳":"耸","脈":"脉","膽":"胆","興":"兴","褸":"褛","謐":"谧","趨":"趋","鋒":"锋","駁":"驳","騙":"骗","鰭":"鳍","鋸":"锯","鸌":"鹱","肅":"肃","誼":"谊","賓":"宾","墜":"坠","問":"问","盃":"杯","欖":"榄","獎":"奖","鑽":"钻","劃":"划","據":"据","綱":"纲","岡":"冈","戰":"战","丟":"丢","紹":"绍","蹤":"踪"};
 
     function toSC(str) {
       if (!str) return "";
@@ -1540,6 +1615,36 @@ Check your Browserslist config to be sure that your targets are set up correctly
         `;
       }).join("");
 
+
+      const chronicleHtml = day.chronicle ? `
+        <details open class="rounded border p-3.5 sm:p-4 space-y-3" style="background: color-mix(in srgb, var(--polar-soft) 28%, var(--paper)); border-color: color-mix(in srgb, var(--polar) 38%, var(--line));">
+          <summary class="font-ui text-xs sm:text-sm font-bold cursor-pointer select-none flex flex-wrap items-center justify-between gap-2" style="color: var(--polar);">
+            <span>${day.chronicle.heading}</span>
+            <span class="px-2 py-0.5 rounded text-xs font-semibold" style="background: var(--warn-bg); color: var(--wine);">${day.chronicle.dressCode}</span>
+          </summary>
+          <div class="pt-3 border-t space-y-4 font-ui" style="border-color: var(--line);">
+            ${day.chronicle.sections.map(sec => `
+              <div class="space-y-1.5">
+                <div class="text-xs font-bold tracking-wider px-2.5 py-1 rounded" style="background: color-mix(in srgb, var(--polar) 14%, var(--paper)); color: var(--polar);">${sec.period}</div>
+                <div class="divide-y" style="border-color: color-mix(in srgb, var(--line) 60%, transparent);">
+                  ${sec.items.map(it => `
+                    <div class="py-1.5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 text-xs" style="border-color: color-mix(in srgb, var(--line) 55%, transparent);">
+                      <div class="min-w-0 flex items-baseline gap-2">
+                        <span class="font-bold tabular-nums shrink-0" style="color: ${it.must ? "var(--hanko)" : "var(--polar)"};">${it.time}</span>
+                        <span class="${it.must ? "font-bold" : ""}" style="color: var(--ink);">${it.text}</span>
+                        ${it.must ? `<span class="px-1.5 py-0.5 rounded text-xs font-semibold shrink-0" style="background: var(--warn-bg); color: var(--hanko);">重點</span>` : ""}
+                      </div>
+                      <span class="shrink-0 sm:text-right" style="color: var(--ink2);">${it.venue}</span>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+            `).join("")}
+            <div class="text-xs pt-2 border-t" style="border-color: var(--line); color: var(--ink2);">${day.chronicle.legend}</div>
+          </div>
+        </details>
+      ` : "";
+
       const visualColumnHtml = day.photos.length
         ? day.photos.map((p, i) => renderPhotoCard(p, day.id, i)).join("")
         : (day.sketch && SKETCHES[day.sketch] ? SKETCHES[day.sketch] : "");
@@ -1567,7 +1672,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
                     <div class="flex flex-wrap items-center gap-2 font-ui text-xs">
                       <span class="font-bold px-2 py-0.5 rounded" style="background: ${isPolar ? "var(--polar-soft)" : "var(--card)"}; color: ${accentColor};">${isPolar ? "南極遠征篇" : "巴黎冬日篇"}</span>
                       <span class="font-bold tracking-wider" style="color: ${accentColor};">2026.${day.id.replace("/", ".")} · ${day.weekday}</span>
-                      <span class="preview-stamp">行前預演</span>
+                      <span class="preview-stamp" style="${day.badge ? "border-color: var(--polar); color: var(--polar); background: var(--polar-soft);" : ""}">${day.badge || "行前預演"}</span>
                     </div>
                     <h2 class="text-2xl sm:text-3xl font-bold mt-1.5 leading-snug" style="color: var(--ink);">${day.title}</h2>
                     <div class="mt-2 flex flex-wrap items-center gap-2">
@@ -1579,7 +1684,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
                           ${ICONS.route} 一鍵串連當日 Google Maps 路線
                         </a>
                       ` : ""}
-                      <span class="font-ui text-xs" style="color: var(--ink2);">氣候：${day.weather}</span>
+                      <span class="font-ui text-xs" style="color: var(--ink2);">氣候：${day.weather}</span>${day.dressCode ? `<span class="font-ui text-xs px-2 py-0.5 rounded font-semibold" style="background: var(--warn-bg); color: var(--wine); border: 1px solid color-mix(in srgb, var(--wine) 30%, transparent);">${day.dressCode}</span>` : ""}
                     </div>
                   </div>
                 </div>
@@ -1628,6 +1733,8 @@ Check your Browserslist config to be sure that your targets are set up correctly
                   </div>
                 </div>
               </details>
+
+              ${chronicleHtml}
 
               <!-- Real-Trip Handwritten Space -->
               <details class="no-print rounded border p-3.5" style="background: var(--bg); border-color: var(--line);">
